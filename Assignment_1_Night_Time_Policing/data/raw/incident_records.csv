@@ -1,0 +1,1509 @@
+incident_id,incident_date,incident_time,hour,shift,zone_id,incident_type,severity,patrol_units,patrol_distance_km,response_time_min,weather,reporting_channel,resolution_status
+INC00001,2025-02-05,22:46,22,Late Night,Z03,Harassment,Low,4.0,2.67,16.83,Rainy,Police Patrol,Resolved
+INC00002,2025-06-11,23:10,23,Late Night,Z01,Traffic,Low,2.0,3.62,16.24,Clear,Mobile App,Pending
+INC00003,2025-06-07,20:39,20,Evening,Z01,Disturbance,Low,1.0,,,Foggy,Mobile App,Under Investigation
+INC00004,2025-01-05,00:11,0,Late Night,Z03,Theft,Medium,2.0,2.7,15.82,Rainy,Police Patrol,Resolved
+INC00005,2025-10-06,23:27,23,Late Night,Z03,Traffic,High,0.0,6.82,29.09,Rainy,Mobile App,Under Investigation
+INC00006,2025-10-27,21:16,21,Evening,Z02,Disturbance,Low,1.0,6.9,13.34,Rainy,Phone,Resolved
+INC00007,2025-12-04,18:26,18,Evening,Z01,Burglary,Medium,4.0,1.97,17.46,Rainy,Phone,Resolved
+INC00008,2025-05-14,22:54,22,Late Night,Z02,Theft,Low,0.0,2.58,19.81,Foggy,Police Patrol,Under Investigation
+INC00009,2025-03-02,03:23,3,Early Morning,Z03,Disturbance,Low,5.0,10.77,34.94,Clear,Phone,Resolved
+INC00010,2025-04-06,02:00,2,Early Morning,Z01,Traffic,High,0.0,6.31,28.63,Foggy,Police Patrol,Resolved
+INC00011,2025-07-14,23:17,23,Late Night,Z05,Theft,Medium,2.0,7.12,26.66,Foggy,Phone,Resolved
+INC00012,2025-11-09,18:42,18,Evening,Z05,Disturbance,High,1.0,5.01,30.17,Clear,Phone,Pending
+INC00013,2025-05-05,18:13,18,Evening,Z01,Theft,Low,3.0,8.0,24.05,Clear,Phone,Resolved
+INC00014,2025-07-03,22:22,22,Late Night,Z02,Harassment,Medium,,3.8,20.74,Clear,Phone,Under Investigation
+INC00015,2025-01-05,22:23,22,Late Night,Z05,Harassment,Low,4.0,10.31,30.57,Clear,Phone,Pending
+INC00016,2025-09-04,23:58,23,Late Night,Z01,Harassment,Medium,3.0,7.5,21.74,Foggy,Phone,Pending
+INC00017,2025-07-13,02:36,2,Early Morning,Z04,Traffic,Medium,3.0,4.19,,Clear,Mobile App,Resolved
+INC00018,2025-09-06,22:27,22,Late Night,Z01,Traffic,Low,1.0,1.81,21.27,Foggy,Mobile App,Resolved
+INC00019,2025-06-01,23:29,23,Late Night,Z01,Traffic,Low,4.0,10.42,21.78,Clear,Phone,Resolved
+INC00020,2025-11-07,19:32,19,Evening,Z05,Traffic,High,1.0,7.55,44.27,Rainy,Police Patrol,Resolved
+INC00021,2025-01-07,19:34,19,Evening,Z01,Theft,Low,1.0,11.67,33.55,Rainy,Phone,Pending
+INC00022,2025-04-29,22:09,22,Late Night,Z04,Traffic,Medium,0.0,5.43,23.77,Clear,Police Patrol,Resolved
+INC00023,2025-09-03,23:34,23,Late Night,Z04,Traffic,Low,2.0,7.63,26.59,Rainy,Police Patrol,Under Investigation
+INC00024,2025-09-21,20:19,20,Evening,Z01,Disturbance,Low,4.0,2.37,12.09,Foggy,Phone,Resolved
+INC00025,2025-07-25,21:07,21,Evening,Z05,Burglary,Medium,3.0,11.38,32.22,Foggy,Phone,Resolved
+INC00026,2025-07-28,18:48,18,Evening,Z05,Traffic,Low,0.0,3.03,22.83,Rainy,Mobile App,Resolved
+INC00027,2025-11-11,22:27,22,Late Night,Z05,Traffic,Medium,0.0,8.22,34.41,Rainy,Police Patrol,Pending
+INC00028,2025-02-04,23:05,23,Late Night,Z03,Harassment,Medium,1.0,11.11,33.52,Rainy,Police Patrol,Resolved
+INC00029,2025-11-24,19:50,19,Evening,Z04,Theft,Medium,5.0,2.87,20.23,Clear,Phone,Resolved
+INC00030,2025-12-26,18:51,18,Evening,Z02,Harassment,Medium,5.0,3.53,22.41,Rainy,Phone,Under Investigation
+INC00031,2025-03-19,19:54,19,Evening,Z02,Disturbance,Low,1.0,10.25,30.93,Rainy,Mobile App,Resolved
+INC00032,2025-12-04,22:42,22,Late Night,Z02,Burglary,Low,2.0,4.7,17.83,Foggy,Phone,Resolved
+INC00033,2025-06-25,22:43,22,Late Night,Z04,Harassment,Low,5.0,10.96,36.62,Clear,Police Patrol,Pending
+INC00034,2025-10-07,23:27,23,Late Night,Z05,Theft,Low,0.0,3.09,21.07,Rainy,Phone,Pending
+INC00035,2025-03-22,18:27,18,Evening,Z04,Harassment,Low,3.0,4.37,17.6,Rainy,Phone,Under Investigation
+INC00036,2025-03-02,19:38,19,Evening,Z03,Theft,Medium,4.0,1.69,9.32,Foggy,Phone,Pending
+INC00037,2025-04-09,22:14,22,Late Night,Z05,Burglary,High,,9.32,45.59,Clear,Mobile App,Under Investigation
+INC00038,2025-06-26,23:55,23,Late Night,Z05,Traffic,Low,2.0,1.29,16.68,Rainy,Mobile App,Resolved
+INC00039,2025-10-30,23:02,23,Late Night,Z04,Traffic,Low,0.0,6.41,26.88,Rainy,Police Patrol,Resolved
+INC00040,2025-03-21,18:17,18,Evening,Z04,Harassment,Low,4.0,9.14,33.68,Clear,Phone,Resolved
+INC00041,2025-07-16,18:35,18,Evening,Z03,Theft,Low,1.0,7.31,24.48,Foggy,Mobile App,Resolved
+INC00042,2025-01-07,21:34,21,Evening,Z03,Burglary,Low,0.0,1.94,9.14,Foggy,Phone,Resolved
+INC00043,2025-02-15,22:50,22,Late Night,Z03,Traffic,Low,4.0,1.55,,Rainy,Mobile App,Under Investigation
+INC00044,2025-04-29,19:21,19,Evening,Z05,Harassment,Low,5.0,1.53,,Clear,Phone,Under Investigation
+INC00045,2025-01-19,20:08,20,Evening,Z03,Disturbance,Medium,2.0,1.28,19.56,Rainy,Mobile App,Resolved
+INC00046,2025-11-16,01:57,1,Late Night,Z01,Theft,Low,0.0,10.66,34.76,Foggy,Phone,Under Investigation
+INC00047,2025-02-12,00:59,0,Late Night,Z05,Disturbance,Medium,0.0,6.46,27.49,Rainy,Mobile App,Resolved
+INC00048,2025-05-05,00:03,0,Late Night,Z01,Traffic,High,1.0,9.71,35.12,Rainy,Police Patrol,Resolved
+INC00049,2025-06-20,03:41,3,Early Morning,Z01,Theft,Medium,4.0,5.95,12.78,Foggy,Mobile App,Pending
+INC00050,2025-06-27,19:42,19,Evening,Z01,Harassment,Low,3.0,4.16,21.47,Clear,Police Patrol,Under Investigation
+INC00051,2025-05-08,19:30,19,Evening,Z03,Traffic,Low,1.0,4.94,20.45,Clear,Police Patrol,Under Investigation
+INC00052,2025-06-02,22:58,22,Late Night,Z04,Harassment,Low,5.0,11.03,35.54,Rainy,Mobile App,Resolved
+INC00053,2025-06-21,20:40,20,Evening,Z04,Theft,Medium,2.0,2.83,17.72,Clear,Phone,Resolved
+INC00054,2025-08-17,21:18,21,Evening,Z02,Disturbance,Medium,1.0,0.85,,Clear,Phone,Resolved
+INC00055,2025-07-11,04:59,4,Early Morning,Z02,Disturbance,Low,4.0,1.92,14.48,Rainy,Mobile App,Under Investigation
+INC00056,2025-08-13,21:19,21,Evening,Z02,Burglary,Low,2.0,7.3,24.9,Rainy,Police Patrol,Resolved
+INC00057,2025-02-18,21:29,21,Evening,Z02,Harassment,Medium,1.0,10.28,40.96,Clear,Mobile App,Pending
+INC00058,2025-03-05,00:36,0,Late Night,Z03,Burglary,Low,1.0,8.81,,Foggy,Mobile App,Resolved
+INC00059,2025-02-20,18:30,18,Evening,Z03,Burglary,Low,5.0,3.39,14.78,Foggy,Police Patrol,Resolved
+INC00060,2025-07-03,21:10,21,Evening,Z03,Harassment,Low,4.0,2.95,14.49,Foggy,Police Patrol,Resolved
+INC00061,2025-04-13,20:24,20,Evening,Z02,Traffic,Low,4.0,10.49,24.74,Foggy,Police Patrol,Resolved
+INC00062,2025-10-30,23:34,23,Late Night,Z03,Disturbance,High,,8.5,30.52,Rainy,Phone,Under Investigation
+INC00063,2025-03-01,18:49,18,Evening,Z04,Traffic,Medium,3.0,3.38,24.52,Clear,Police Patrol,Resolved
+INC00064,2025-06-14,01:16,1,Late Night,Z02,Disturbance,Medium,1.0,10.61,37.05,Clear,Phone,Resolved
+INC00065,2025-11-19,18:51,18,Evening,Z04,Disturbance,Medium,1.0,,30.3,Rainy,Mobile App,Under Investigation
+INC00066,2025-12-25,02:22,2,Early Morning,Z04,Theft,High,5.0,,33.72,Clear,Mobile App,Resolved
+INC00067,2025-11-07,21:07,21,Evening,Z05,Harassment,Low,3.0,1.69,18.77,Clear,Mobile App,Under Investigation
+INC00068,2025-05-13,20:19,20,Evening,Z01,Traffic,Medium,4.0,5.47,16.93,Rainy,Police Patrol,Resolved
+INC00069,2025-10-15,19:41,19,Evening,Z04,Theft,High,5.0,5.05,22.65,Clear,Phone,Resolved
+INC00070,2025-03-01,21:48,21,Evening,Z03,Theft,Low,2.0,1.68,6.75,Clear,Phone,Resolved
+INC00071,2025-01-19,22:08,22,Late Night,Z01,Traffic,Low,4.0,9.29,20.17,Rainy,Mobile App,Resolved
+INC00072,2025-12-25,23:43,23,Late Night,Z03,Harassment,Medium,2.0,5.63,23.98,Clear,Phone,Resolved
+INC00073,2025-07-27,23:42,23,Late Night,Z01,Traffic,Low,4.0,1.22,5.99,Clear,Mobile App,Resolved
+INC00074,2025-12-10,20:40,20,Evening,Z05,Theft,Medium,4.0,2.37,,Clear,Mobile App,Resolved
+INC00075,2025-11-06,22:43,22,Late Night,Z03,Traffic,Low,5.0,5.5,20.04,Foggy,Police Patrol,Resolved
+INC00076,2025-06-13,19:32,19,Evening,Z04,Disturbance,Medium,0.0,1.83,,Foggy,Phone,Resolved
+INC00077,2025-01-04,19:57,19,Evening,Z01,Disturbance,Low,5.0,5.48,12.21,Foggy,Police Patrol,Resolved
+INC00078,2025-02-22,19:24,19,Evening,Z01,Disturbance,High,4.0,10.55,29.99,Foggy,Mobile App,Resolved
+INC00079,2025-07-08,19:38,19,Evening,Z05,Disturbance,Medium,4.0,7.61,27.36,Rainy,Phone,Resolved
+INC00080,2025-02-16,21:02,21,Evening,Z02,Traffic,Medium,5.0,3.28,24.09,Foggy,Mobile App,Under Investigation
+INC00081,2025-04-13,19:07,19,Evening,Z02,Traffic,Medium,2.0,2.05,18.99,Clear,Police Patrol,Resolved
+INC00082,2025-11-28,22:12,22,Late Night,Z02,Traffic,Medium,5.0,11.13,95.58,Foggy,Police Patrol,Resolved
+INC00083,2025-09-02,20:21,20,Evening,Z05,Traffic,High,1.0,2.71,30.38,Rainy,Mobile App,Resolved
+INC00084,2025-08-10,21:32,21,Evening,Z04,Disturbance,Medium,5.0,4.28,15.03,Foggy,Police Patrol,Pending
+INC00085,2025-10-11,21:59,21,Evening,Z05,Theft,Low,0.0,10.71,43.48,Clear,Phone,Resolved
+INC00086,2025-03-27,18:05,18,Evening,Z03,Theft,Medium,2.0,9.14,24.46,Foggy,Mobile App,Resolved
+INC00087,2025-05-18,18:23,18,Evening,Z02,Theft,Low,4.0,6.9,18.43,Foggy,Phone,Resolved
+INC00088,2025-10-16,23:35,23,Late Night,Z05,Harassment,Medium,5.0,6.54,28.97,Foggy,Police Patrol,Pending
+INC00089,2025-10-23,20:41,20,Evening,Z01,Theft,Low,5.0,4.89,17.25,Foggy,Phone,Under Investigation
+INC00090,2025-01-04,21:42,21,Evening,Z02,Theft,Medium,3.0,6.6,31.97,Foggy,Police Patrol,Resolved
+INC00091,2025-07-29,23:35,23,Late Night,Z05,Theft,Low,3.0,11.81,25.68,Rainy,Phone,Under Investigation
+INC00092,2025-11-09,23:58,23,Late Night,Z05,Burglary,Medium,0.0,11.46,42.69,Foggy,Phone,Under Investigation
+INC00093,2025-02-24,21:34,21,Evening,Z01,Burglary,Low,1.0,1.35,7.87,Foggy,Mobile App,Pending
+INC00094,2025-01-26,18:38,18,Evening,Z01,Burglary,Medium,0.0,2.33,16.85,Foggy,Phone,Under Investigation
+INC00095,2025-08-06,22:38,22,Late Night,Z02,Theft,Low,5.0,3.66,2.0,Clear,Phone,Resolved
+INC00096,2025-03-28,00:35,0,Late Night,Z02,Theft,Low,4.0,4.06,14.98,Rainy,Mobile App,Resolved
+INC00097,2025-09-23,23:32,23,Late Night,Z05,Harassment,Medium,1.0,7.92,31.34,Foggy,Mobile App,Resolved
+INC00098,2025-06-08,20:19,20,Evening,Z03,Theft,Low,0.0,,24.56,Foggy,Phone,Resolved
+INC00099,2025-02-05,19:57,19,Evening,Z03,Disturbance,Low,3.0,1.2,5.94,Clear,Phone,Resolved
+INC00100,2025-10-25,18:30,18,Evening,Z03,Burglary,Low,5.0,8.44,13.56,Foggy,Phone,Resolved
+INC00101,2025-07-23,21:23,21,Evening,Z02,Traffic,Medium,2.0,2.88,24.22,Rainy,Phone,Resolved
+INC00102,2025-03-02,20:32,20,Evening,Z01,Harassment,Medium,3.0,4.34,12.04,Foggy,Police Patrol,Pending
+INC00103,2025-02-25,21:51,21,Evening,Z05,Traffic,Medium,4.0,7.06,21.95,Rainy,Phone,Resolved
+INC00104,2025-09-17,04:29,4,Early Morning,Z04,Harassment,Low,0.0,7.12,30.36,Clear,Phone,Pending
+INC00105,2025-03-18,02:07,2,Early Morning,Z02,Traffic,Low,3.0,1.02,12.91,Clear,Phone,Under Investigation
+INC00106,2025-11-28,19:30,19,Evening,Z04,Theft,High,1.0,3.59,30.03,Rainy,Mobile App,Resolved
+INC00107,2025-02-23,23:42,23,Late Night,Z02,Disturbance,Medium,3.0,8.0,104.6,Clear,Mobile App,Under Investigation
+INC00108,2025-01-08,00:08,0,Late Night,Z04,Burglary,Medium,1.0,4.96,27.44,Clear,Police Patrol,Resolved
+INC00109,2025-10-01,21:24,21,Evening,Z05,Disturbance,Low,4.0,6.99,18.57,Rainy,Mobile App,Resolved
+INC00110,2025-01-24,21:31,21,Evening,Z04,Disturbance,Medium,4.0,2.35,13.87,Rainy,Police Patrol,Under Investigation
+INC00111,2025-04-03,23:02,23,Late Night,Z03,Harassment,Low,4.0,1.84,10.24,Clear,Mobile App,Under Investigation
+INC00112,2025-07-23,03:55,3,Early Morning,Z01,Disturbance,Low,2.0,6.72,13.59,Foggy,Police Patrol,Resolved
+INC00113,2025-07-29,21:25,21,Evening,Z03,Burglary,Medium,0.0,11.41,31.09,Clear,Mobile App,Pending
+INC00114,2025-03-24,20:00,20,Evening,Z03,Theft,Low,1.0,9.3,22.19,Rainy,Mobile App,Resolved
+INC00115,2025-07-17,21:24,21,Evening,Z02,Theft,Low,,9.03,28.89,Rainy,Police Patrol,Resolved
+INC00116,2025-10-05,21:27,21,Evening,Z05,Traffic,Medium,0.0,,32.16,Clear,Police Patrol,Under Investigation
+INC00117,2025-01-05,21:27,21,Evening,Z05,Traffic,High,2.0,4.04,24.96,Rainy,Mobile App,Pending
+INC00118,2025-05-20,03:05,3,Early Morning,Z02,Burglary,Medium,2.0,10.71,45.19,Clear,Phone,Under Investigation
+INC00119,2025-08-09,18:48,18,Evening,Z04,Theft,Medium,4.0,11.52,29.38,Foggy,Police Patrol,Resolved
+INC00120,2025-11-30,00:33,0,Late Night,Z02,Traffic,Medium,3.0,10.74,32.55,Foggy,Phone,Resolved
+INC00121,2025-07-09,23:28,23,Late Night,Z05,Traffic,High,0.0,7.09,43.73,Foggy,Phone,Pending
+INC00122,2025-09-13,19:59,19,Evening,Z04,Burglary,Low,3.0,1.81,16.57,Rainy,Police Patrol,Under Investigation
+INC00123,2025-04-22,20:33,20,Evening,Z03,Disturbance,High,3.0,10.3,40.83,Foggy,Mobile App,Resolved
+INC00124,2025-02-21,20:48,20,Evening,Z01,Harassment,Low,2.0,4.73,15.83,Foggy,Phone,Resolved
+INC00125,2025-11-17,00:32,0,Late Night,Z05,Burglary,Low,3.0,3.74,11.54,Clear,Police Patrol,Resolved
+INC00126,2025-01-12,04:28,4,Early Morning,Z02,Theft,Low,1.0,6.62,30.68,Rainy,Mobile App,Resolved
+INC00127,2025-06-09,20:42,20,Evening,Z05,Harassment,Low,0.0,3.39,25.49,Rainy,Phone,Resolved
+INC00128,2025-08-23,18:12,18,Evening,Z01,Disturbance,Medium,4.0,11.34,35.4,Clear,Phone,Resolved
+INC00129,2025-12-15,22:21,22,Late Night,Z03,Harassment,Low,2.0,7.24,22.41,Clear,Mobile App,Resolved
+INC00130,2025-11-06,23:53,23,Late Night,Z05,Disturbance,Low,2.0,11.76,27.48,Clear,Mobile App,Resolved
+INC00131,2025-04-24,22:47,22,Late Night,Z03,Disturbance,Low,,2.7,8.59,Clear,Mobile App,Resolved
+INC00132,2025-03-21,22:09,22,Late Night,Z02,Harassment,Medium,4.0,8.81,25.42,Foggy,Mobile App,Pending
+INC00133,2025-02-14,21:02,21,Evening,Z04,Traffic,Low,5.0,3.34,13.93,Foggy,Police Patrol,Under Investigation
+INC00134,2025-08-01,21:55,21,Evening,Z05,Disturbance,High,3.0,11.88,48.44,Clear,Mobile App,Under Investigation
+INC00135,2025-03-15,23:46,23,Late Night,Z01,Theft,Low,4.0,0.64,7.45,Rainy,Police Patrol,Under Investigation
+INC00136,2025-09-26,18:12,18,Evening,Z05,Theft,Medium,2.0,5.13,34.24,Clear,Mobile App,Resolved
+INC00137,2025-12-03,23:29,23,Late Night,Z02,Disturbance,Medium,3.0,7.32,27.76,Rainy,Phone,Pending
+INC00138,2025-02-04,22:38,22,Late Night,Z03,Theft,High,0.0,5.56,36.42,Foggy,Police Patrol,Resolved
+INC00139,2025-03-20,19:46,19,Evening,Z03,Disturbance,Low,2.0,0.54,10.96,Clear,Phone,Pending
+INC00140,2025-04-01,22:10,22,Late Night,Z02,Disturbance,Low,3.0,6.89,18.59,Clear,Phone,Pending
+INC00141,2025-09-07,18:06,18,Evening,Z02,Traffic,Medium,4.0,6.33,20.03,Rainy,Phone,Under Investigation
+INC00142,2025-05-21,23:34,23,Late Night,Z01,Theft,Medium,5.0,6.72,13.26,Rainy,Phone,Pending
+INC00143,2025-11-23,21:25,21,Evening,Z01,Disturbance,High,5.0,2.47,18.69,Foggy,Phone,Under Investigation
+INC00144,2025-09-24,19:31,19,Evening,Z01,Theft,High,2.0,11.4,46.92,Foggy,Phone,Under Investigation
+INC00145,2025-02-21,21:58,21,Evening,Z05,Disturbance,Low,3.0,4.82,18.59,Rainy,Mobile App,Resolved
+INC00146,2025-11-25,18:52,18,Evening,Z02,Harassment,Low,5.0,3.13,5.63,Rainy,Police Patrol,Resolved
+INC00147,2025-04-12,22:29,22,Late Night,Z02,Disturbance,Low,1.0,9.64,26.0,Clear,Mobile App,Pending
+INC00148,2025-06-13,01:39,1,Late Night,Z05,Disturbance,Low,5.0,9.64,35.05,Clear,Phone,Under Investigation
+INC00149,2025-05-14,04:46,4,Early Morning,Z04,Disturbance,Medium,3.0,9.23,32.97,Clear,Police Patrol,Resolved
+INC00150,2025-11-18,20:05,20,Evening,Z04,Harassment,Low,1.0,1.73,9.26,Foggy,Phone,Under Investigation
+INC00151,2025-07-01,00:26,0,Late Night,Z02,Harassment,Medium,4.0,8.54,18.12,Clear,Mobile App,Resolved
+INC00152,2025-05-07,23:57,23,Late Night,Z01,Burglary,High,5.0,4.03,29.05,Clear,Phone,Pending
+INC00153,2025-01-26,20:04,20,Evening,Z05,Disturbance,Medium,1.0,,26.19,Clear,Phone,Resolved
+INC00154,2025-02-24,21:41,21,Evening,Z03,Theft,Low,1.0,9.66,31.02,Clear,Police Patrol,Resolved
+INC00155,2025-09-10,00:41,0,Late Night,Z04,Theft,Medium,0.0,7.2,42.3,Foggy,Police Patrol,Under Investigation
+INC00156,2025-06-09,23:42,23,Late Night,Z03,Theft,Low,3.0,10.74,29.12,Clear,Mobile App,Under Investigation
+INC00157,2025-03-12,18:17,18,Evening,Z03,Disturbance,Medium,4.0,9.87,31.42,Foggy,Phone,Resolved
+INC00158,2025-05-14,20:26,20,Evening,Z01,Theft,High,1.0,8.48,33.03,Foggy,Mobile App,Under Investigation
+INC00159,2025-11-09,22:40,22,Late Night,Z05,Burglary,High,3.0,7.09,30.02,Foggy,Police Patrol,Under Investigation
+INC00160,2025-06-17,04:41,4,Early Morning,Z01,Disturbance,Low,4.0,0.68,4.67,Rainy,Phone,Resolved
+INC00161,2025-06-13,20:23,20,Evening,Z04,Traffic,Low,2.0,6.2,20.11,Rainy,Mobile App,Under Investigation
+INC00162,2025-02-08,00:56,0,Late Night,Z03,Harassment,Medium,3.0,11.25,34.05,Foggy,Phone,Resolved
+INC00163,2025-12-29,18:44,18,Evening,Z05,Burglary,High,2.0,4.97,32.01,Foggy,Mobile App,Resolved
+INC00164,2025-07-30,18:29,18,Evening,Z01,Traffic,Low,0.0,5.45,12.84,Clear,Mobile App,Resolved
+INC00165,2025-09-09,20:49,20,Evening,Z04,Theft,Low,5.0,8.55,24.23,Clear,Mobile App,Resolved
+INC00166,2025-11-08,19:27,19,Evening,Z05,Burglary,Low,2.0,8.76,28.56,Clear,Police Patrol,Under Investigation
+INC00167,2025-06-08,20:33,20,Evening,Z01,Traffic,Low,4.0,12.0,34.77,Foggy,Phone,Pending
+INC00168,2025-10-26,22:30,22,Late Night,Z02,Harassment,Medium,4.0,6.5,26.69,Foggy,Phone,Resolved
+INC00169,2025-05-07,18:29,18,Evening,Z05,Disturbance,Low,1.0,9.55,26.2,Clear,Phone,Pending
+INC00170,2025-07-03,20:26,20,Evening,Z03,Burglary,Medium,,10.57,37.05,Foggy,Phone,Under Investigation
+INC00171,2025-08-02,18:33,18,Evening,Z04,Burglary,Low,2.0,1.38,15.17,Foggy,Police Patrol,Under Investigation
+INC00172,2025-10-02,23:00,23,Late Night,Z05,Disturbance,High,0.0,3.34,38.51,Foggy,Police Patrol,Pending
+INC00173,2025-08-25,19:58,19,Evening,Z02,Disturbance,Medium,1.0,9.15,35.31,Clear,Police Patrol,Under Investigation
+INC00174,2025-12-03,20:27,20,Evening,Z04,Traffic,Medium,,10.4,38.14,Rainy,Mobile App,Resolved
+INC00175,2025-09-08,03:03,3,Early Morning,Z01,Traffic,High,0.0,2.88,18.89,Rainy,Mobile App,Under Investigation
+INC00176,2025-08-01,01:55,1,Late Night,Z01,Harassment,Low,4.0,9.77,21.15,Clear,Police Patrol,Resolved
+INC00177,2025-05-19,18:42,18,Evening,Z04,Traffic,Low,,9.07,26.4,Clear,Police Patrol,Resolved
+INC00178,2025-04-24,20:04,20,Evening,Z02,Theft,Low,2.0,8.82,20.51,Foggy,Phone,Resolved
+INC00179,2025-12-21,19:13,19,Evening,Z05,Theft,Low,5.0,4.91,17.33,Foggy,Phone,Resolved
+INC00180,2025-03-18,18:12,18,Evening,Z01,Traffic,Low,5.0,10.77,28.79,Clear,Mobile App,Under Investigation
+INC00181,2025-03-13,02:58,2,Early Morning,Z01,Burglary,Low,1.0,6.0,16.03,,Phone,Under Investigation
+INC00182,2025-08-12,22:15,22,Late Night,Z02,Traffic,Low,4.0,11.19,19.55,Foggy,Mobile App,Under Investigation
+INC00183,2025-12-02,18:05,18,Evening,Z02,Burglary,High,2.0,10.55,37.6,Clear,Police Patrol,Under Investigation
+INC00184,2025-10-26,00:07,0,Late Night,Z05,Disturbance,Low,2.0,5.64,23.33,Foggy,Phone,Resolved
+INC00185,2025-05-30,20:07,20,Evening,Z05,Harassment,Low,4.0,5.33,27.15,Rainy,Phone,Under Investigation
+INC00186,2025-09-17,21:44,21,Evening,Z01,Theft,Low,2.0,2.28,20.31,Foggy,Phone,Resolved
+INC00187,2025-03-02,21:09,21,Evening,Z03,Burglary,Low,0.0,0.52,13.45,Foggy,Police Patrol,Under Investigation
+INC00188,2025-01-07,21:44,21,Evening,Z03,Theft,Low,1.0,3.61,16.49,Foggy,Phone,Resolved
+INC00189,2025-08-04,19:07,19,Evening,Z02,Burglary,Medium,5.0,0.93,,Foggy,Phone,Under Investigation
+INC00190,2025-08-08,05:41,5,Early Morning,Z01,Traffic,Medium,2.0,10.98,29.4,Foggy,Mobile App,Under Investigation
+INC00191,2025-11-21,21:34,21,Evening,Z03,Disturbance,Low,1.0,9.71,15.94,Rainy,Police Patrol,Pending
+INC00192,2025-04-25,04:20,4,Early Morning,Z01,Theft,Medium,,3.06,8.94,Rainy,Phone,Pending
+INC00193,2025-12-10,04:40,4,Early Morning,Z01,Theft,Low,0.0,4.22,24.89,Rainy,Phone,Resolved
+INC00194,2025-11-27,00:05,0,Late Night,Z02,Theft,Low,2.0,11.43,27.8,Foggy,Mobile App,Resolved
+INC00195,2025-01-01,22:53,22,Late Night,Z03,Theft,Medium,4.0,11.53,24.4,Clear,Phone,Resolved
+INC00196,2025-06-08,19:09,19,Evening,Z05,Traffic,Medium,2.0,1.11,26.3,Rainy,Phone,Under Investigation
+INC00197,2025-02-11,23:26,23,Late Night,Z01,Harassment,High,4.0,8.81,19.23,Clear,Mobile App,Resolved
+INC00198,2025-08-15,19:54,19,Evening,Z03,Theft,Low,3.0,5.11,32.07,Foggy,Police Patrol,Resolved
+INC00199,2025-10-15,20:57,20,Evening,Z05,Traffic,Low,4.0,3.95,23.79,Clear,Mobile App,Under Investigation
+INC00200,2025-08-12,18:19,18,Evening,Z03,Disturbance,Low,0.0,3.21,14.69,Foggy,Phone,Under Investigation
+INC00201,2025-04-14,22:33,22,Late Night,Z01,Traffic,Low,2.0,5.09,12.64,Rainy,Phone,Resolved
+INC00202,2025-03-12,20:46,20,Evening,Z01,Theft,Low,4.0,2.42,11.71,Rainy,Police Patrol,Resolved
+INC00203,2025-05-01,19:58,19,Evening,Z04,Burglary,Medium,4.0,2.52,23.06,Foggy,Mobile App,Resolved
+INC00204,2025-03-23,22:18,22,Late Night,Z05,Disturbance,Low,2.0,10.27,32.94,Foggy,Phone,Pending
+INC00205,2025-06-24,02:13,2,Early Morning,Z04,Theft,High,3.0,5.89,35.21,Foggy,Police Patrol,Resolved
+INC00206,2025-06-26,21:35,21,Evening,Z02,Disturbance,Low,2.0,,40.08,Foggy,Phone,Resolved
+INC00207,2025-06-13,18:53,18,Evening,Z02,Burglary,Medium,1.0,3.75,23.25,Foggy,Police Patrol,Resolved
+INC00208,2025-08-20,20:33,20,Evening,Z02,Traffic,Low,4.0,6.49,18.32,Foggy,Police Patrol,Resolved
+INC00209,2025-11-20,22:51,22,Late Night,Z04,Traffic,Medium,,1.83,21.32,Clear,Phone,Under Investigation
+INC00210,2025-01-29,19:33,19,Evening,Z05,Harassment,Low,0.0,7.17,25.96,Foggy,Phone,Resolved
+INC00211,2025-04-21,00:11,0,Late Night,Z03,Traffic,Low,2.0,1.15,5.45,Clear,Phone,Under Investigation
+INC00212,2025-03-26,00:24,0,Late Night,Z04,Harassment,Medium,3.0,5.65,23.53,Rainy,Phone,Resolved
+INC00213,2025-05-02,21:53,21,Evening,Z02,Disturbance,High,1.0,7.56,36.61,Foggy,Police Patrol,Under Investigation
+INC00214,2025-07-18,23:51,23,Late Night,Z03,Harassment,Low,0.0,10.03,31.28,Foggy,Mobile App,Under Investigation
+INC00215,2025-06-03,20:33,20,Evening,Z03,Disturbance,Low,1.0,8.2,29.91,Clear,Phone,Under Investigation
+INC00216,2025-03-14,00:01,0,Late Night,Z05,Burglary,Medium,,7.41,34.58,Clear,Phone,Pending
+INC00217,2025-09-13,21:04,21,Evening,Z01,Traffic,Medium,2.0,2.91,2.8,Foggy,Mobile App,Under Investigation
+INC00218,2025-03-06,01:44,1,Late Night,Z04,Disturbance,Low,1.0,3.09,25.74,Foggy,Mobile App,Resolved
+INC00219,2025-08-10,18:32,18,Evening,Z01,Disturbance,Low,3.0,7.16,20.31,Rainy,Mobile App,Resolved
+INC00220,2025-10-22,18:19,18,Evening,Z02,Theft,Low,5.0,9.47,15.49,Rainy,Mobile App,Resolved
+INC00221,2025-12-03,19:07,19,Evening,Z03,Theft,High,1.0,10.21,33.31,Rainy,Mobile App,Resolved
+INC00222,2025-02-04,21:15,21,Evening,Z01,Harassment,Medium,5.0,9.62,29.74,Foggy,Phone,Resolved
+INC00223,2025-06-28,22:25,22,Late Night,Z03,Disturbance,Low,5.0,5.47,9.41,Rainy,Phone,Resolved
+INC00224,2025-08-08,21:54,21,Evening,Z02,Theft,Medium,2.0,4.31,25.57,Rainy,Mobile App,Pending
+INC00225,2025-02-05,21:36,21,Evening,Z01,Theft,Low,3.0,5.86,19.96,Foggy,Police Patrol,Under Investigation
+INC00226,2025-11-16,00:11,0,Late Night,Z03,Disturbance,Low,0.0,8.78,33.71,Clear,Mobile App,Resolved
+INC00227,2025-06-14,22:39,22,Late Night,Z04,Traffic,Medium,0.0,0.83,24.37,Clear,Police Patrol,Resolved
+INC00228,2025-01-19,20:33,20,Evening,Z02,Theft,Low,3.0,10.55,23.88,Clear,Phone,Resolved
+INC00229,2025-12-03,01:31,1,Late Night,Z04,Traffic,Medium,1.0,4.46,22.08,Clear,Mobile App,Under Investigation
+INC00230,2025-08-07,21:02,21,Evening,Z03,Disturbance,Low,2.0,1.94,16.73,Clear,Phone,Resolved
+INC00231,2025-12-30,23:19,23,Late Night,Z04,Traffic,Low,0.0,3.86,19.12,Rainy,Police Patrol,Under Investigation
+INC00232,2025-10-05,21:26,21,Evening,Z04,Theft,Medium,5.0,4.38,,Foggy,Mobile App,Resolved
+INC00233,2025-01-17,20:28,20,Evening,Z04,Theft,Medium,2.0,2.6,25.09,Rainy,Phone,Pending
+INC00234,2025-02-25,20:45,20,Evening,Z03,Theft,Medium,2.0,3.27,25.4,Rainy,Police Patrol,Resolved
+INC00235,2025-09-03,00:43,0,Late Night,Z05,Harassment,Low,2.0,2.28,20.73,Foggy,Mobile App,Resolved
+INC00236,2025-01-01,05:22,5,Early Morning,Z01,Traffic,Low,2.0,11.53,22.73,Clear,Phone,Under Investigation
+INC00237,2025-07-20,03:36,3,Early Morning,Z03,Burglary,Medium,2.0,4.84,23.29,Foggy,Police Patrol,Under Investigation
+INC00238,2025-12-16,02:52,2,Early Morning,Z05,Traffic,Low,2.0,7.78,22.93,Rainy,Police Patrol,Resolved
+INC00239,2025-12-10,22:36,22,Late Night,Z01,Disturbance,Low,5.0,0.66,7.12,Rainy,Mobile App,Pending
+INC00240,2025-10-12,20:54,20,Evening,Z03,Theft,Low,5.0,3.58,15.02,Clear,Mobile App,Resolved
+INC00241,2025-10-06,22:49,22,Late Night,Z04,Disturbance,Low,5.0,9.22,19.75,Rainy,Police Patrol,Resolved
+INC00242,2025-06-15,19:23,19,Evening,Z04,Burglary,Medium,2.0,5.96,23.45,Foggy,Mobile App,Under Investigation
+INC00243,2025-07-31,23:47,23,Late Night,Z01,Theft,High,4.0,2.22,20.24,Rainy,Police Patrol,Under Investigation
+INC00244,2025-04-15,23:29,23,Late Night,Z05,Theft,Low,3.0,4.89,11.84,Foggy,Mobile App,Under Investigation
+INC00245,2025-08-05,22:27,22,Late Night,Z04,Harassment,Low,2.0,9.36,35.73,Foggy,Police Patrol,Under Investigation
+INC00246,2025-10-31,18:56,18,Evening,Z01,Disturbance,Low,0.0,11.91,29.21,Clear,Phone,Resolved
+INC00247,2025-12-23,19:20,19,Evening,Z04,Traffic,High,1.0,7.26,29.21,Rainy,Mobile App,Resolved
+INC00248,2025-08-25,20:48,20,Evening,Z02,Burglary,Medium,4.0,4.2,15.34,Clear,Mobile App,Resolved
+INC00249,2025-07-22,03:38,3,Early Morning,Z01,Harassment,Medium,3.0,4.34,22.29,Rainy,Mobile App,Resolved
+INC00250,2025-01-09,22:05,22,Late Night,Z03,Disturbance,High,2.0,7.26,29.33,Rainy,Police Patrol,Resolved
+INC00251,2025-02-25,23:55,23,Late Night,Z05,Theft,Medium,5.0,6.7,30.77,Clear,Police Patrol,Pending
+INC00252,2025-06-18,21:23,21,Evening,Z04,Disturbance,Low,2.0,5.6,18.29,Rainy,Mobile App,Pending
+INC00253,2025-06-07,22:47,22,Late Night,Z01,Disturbance,Low,0.0,10.88,35.23,Clear,Mobile App,Under Investigation
+INC00254,2025-09-17,20:22,20,Evening,Z02,Theft,Medium,5.0,9.2,28.97,Rainy,Phone,Under Investigation
+INC00255,2025-05-30,21:01,21,Evening,Z05,Disturbance,Low,2.0,4.02,22.66,Foggy,Phone,Pending
+INC00256,2025-09-29,22:13,22,Late Night,Z01,Theft,Low,5.0,2.04,,Clear,Police Patrol,Resolved
+INC00257,2025-10-29,00:01,0,Late Night,Z05,Disturbance,Medium,2.0,8.96,,Foggy,Police Patrol,Resolved
+INC00258,2025-01-07,23:33,23,Late Night,Z03,Burglary,Medium,2.0,8.25,22.16,Rainy,Police Patrol,Under Investigation
+INC00259,2025-06-06,18:47,18,Evening,Z03,Disturbance,Medium,3.0,4.22,12.83,Clear,Phone,Resolved
+INC00260,2025-03-06,21:53,21,Evening,Z01,Traffic,Low,4.0,5.99,22.7,Rainy,Phone,Under Investigation
+INC00261,2025-08-20,00:11,0,Late Night,Z01,Harassment,Medium,1.0,9.12,33.0,Foggy,Mobile App,Resolved
+INC00262,2025-01-19,02:31,2,Early Morning,Z02,Traffic,Low,2.0,5.9,24.11,Clear,Police Patrol,Resolved
+INC00263,2025-06-24,23:43,23,Late Night,Z04,Disturbance,High,4.0,5.66,22.86,Clear,Phone,Resolved
+INC00264,2025-05-16,23:11,23,Late Night,Z01,Burglary,Medium,2.0,1.26,14.6,Foggy,Phone,Resolved
+INC00265,2025-04-02,19:55,19,Evening,Z02,Theft,Medium,5.0,10.79,34.85,Foggy,Phone,Resolved
+INC00266,2025-07-23,21:15,21,Evening,Z01,Traffic,Low,0.0,3.66,21.62,Clear,Phone,Resolved
+INC00267,2025-01-27,23:15,23,Late Night,Z02,Traffic,Low,3.0,3.88,19.96,Foggy,Phone,Pending
+INC00268,2025-08-15,20:42,20,Evening,Z03,Traffic,Medium,4.0,10.01,36.67,Rainy,Phone,Pending
+INC00269,2025-09-22,18:01,18,Evening,Z02,Theft,Medium,5.0,9.03,29.52,Clear,Phone,Under Investigation
+INC00270,2025-09-04,19:13,19,Evening,Z04,Theft,Low,4.0,3.98,19.45,Clear,Phone,Resolved
+INC00271,2025-06-12,18:35,18,Evening,Z03,Theft,High,3.0,4.46,30.9,Clear,Police Patrol,Resolved
+INC00272,2025-04-11,21:57,21,Evening,Z01,Burglary,Low,,11.97,24.4,Foggy,Mobile App,Under Investigation
+INC00273,2025-08-10,21:06,21,Evening,Z02,Theft,Low,5.0,11.51,27.49,Foggy,Phone,Under Investigation
+INC00274,2025-01-07,19:12,19,Evening,Z02,Disturbance,Medium,2.0,2.7,16.95,Rainy,Mobile App,Under Investigation
+INC00275,2025-06-07,22:57,22,Late Night,Z01,Harassment,Low,2.0,1.39,7.69,Rainy,Mobile App,Resolved
+INC00276,2025-11-30,22:27,22,Late Night,Z04,Disturbance,High,0.0,,35.96,Clear,Police Patrol,Resolved
+INC00277,2025-05-17,20:29,20,Evening,Z04,Burglary,Low,4.0,4.29,7.52,Rainy,Police Patrol,Resolved
+INC00278,2025-05-23,22:32,22,Late Night,Z01,Disturbance,Low,4.0,2.65,9.03,Clear,Police Patrol,Resolved
+INC00279,2025-04-10,21:48,21,Evening,Z04,Theft,Low,2.0,6.34,,Rainy,Phone,Under Investigation
+INC00280,2025-03-21,21:48,21,Evening,Z02,Disturbance,High,0.0,11.59,48.53,Rainy,Mobile App,Resolved
+INC00281,2025-12-04,20:02,20,Evening,Z04,Theft,Low,5.0,0.72,4.54,Foggy,Mobile App,Resolved
+INC00282,2025-11-29,23:22,23,Late Night,Z03,Burglary,Medium,4.0,9.38,,Clear,Phone,Resolved
+INC00283,2025-09-12,01:19,1,Late Night,Z02,Theft,Low,4.0,7.04,17.67,Rainy,Mobile App,Under Investigation
+INC00284,2025-08-31,01:53,1,Late Night,Z03,Harassment,Medium,0.0,7.7,30.21,Rainy,Phone,Resolved
+INC00285,2025-12-28,21:57,21,Evening,Z01,Traffic,Medium,4.0,4.96,22.05,Clear,Mobile App,Resolved
+INC00286,2025-05-13,20:01,20,Evening,Z03,Theft,Low,4.0,9.44,23.37,Clear,Mobile App,Under Investigation
+INC00287,2025-10-01,19:12,19,Evening,Z04,Theft,Medium,4.0,0.86,14.91,Rainy,Phone,Under Investigation
+INC00288,2025-04-28,23:51,23,Late Night,Z05,Theft,Low,5.0,4.77,17.21,Clear,Mobile App,Resolved
+INC00289,2025-04-01,19:46,19,Evening,Z01,Disturbance,High,4.0,3.45,33.52,Rainy,Phone,Resolved
+INC00290,2025-12-12,00:36,0,Late Night,Z02,Traffic,Medium,5.0,1.54,8.34,Rainy,Phone,Under Investigation
+INC00291,2025-10-27,20:28,20,Evening,Z03,Burglary,Low,3.0,0.79,20.26,Rainy,Police Patrol,Under Investigation
+INC00292,2025-08-23,22:14,22,Late Night,Z01,Harassment,High,5.0,2.15,24.76,Clear,Police Patrol,Resolved
+INC00293,2025-12-10,20:44,20,Evening,Z04,Traffic,Low,2.0,,21.59,Foggy,Phone,Resolved
+INC00294,2025-01-11,21:17,21,Evening,Z03,Harassment,Low,3.0,0.53,7.57,Rainy,Police Patrol,Resolved
+INC00295,2025-04-21,00:39,0,Late Night,Z03,Burglary,Medium,1.0,7.81,32.83,Foggy,Mobile App,Under Investigation
+INC00296,2025-12-10,19:44,19,Evening,Z05,Harassment,Medium,5.0,7.21,32.78,Foggy,Mobile App,Under Investigation
+INC00297,2025-06-04,01:04,1,Late Night,Z02,Traffic,Low,0.0,8.78,26.23,Clear,Police Patrol,Under Investigation
+INC00298,2025-05-30,19:26,19,Evening,Z03,Traffic,Low,4.0,7.12,17.39,Rainy,Police Patrol,Resolved
+INC00299,2025-07-15,18:22,18,Evening,Z01,Harassment,Low,4.0,9.19,21.74,Foggy,Police Patrol,Resolved
+INC00300,2025-07-26,21:41,21,Evening,Z03,Burglary,Medium,3.0,2.66,10.74,Clear,Phone,Resolved
+INC00301,2025-03-20,19:18,19,Evening,Z03,Theft,Low,1.0,9.91,35.08,Clear,Mobile App,Under Investigation
+INC00302,2025-08-05,01:59,1,Late Night,Z01,Traffic,High,2.0,6.55,17.96,Rainy,Mobile App,Resolved
+INC00303,2025-08-03,21:59,21,Evening,Z03,Traffic,Low,3.0,0.88,6.95,Rainy,Mobile App,Resolved
+INC00304,2025-12-30,22:56,22,Late Night,Z04,Traffic,Low,2.0,,,Foggy,Police Patrol,Resolved
+INC00305,2025-07-08,22:15,22,Late Night,Z05,Burglary,Medium,1.0,3.63,25.36,Rainy,Police Patrol,Resolved
+INC00306,2025-10-17,02:57,2,Early Morning,Z01,Burglary,Medium,4.0,6.07,16.42,Clear,Phone,Resolved
+INC00307,2025-11-22,05:11,5,Early Morning,Z02,Traffic,Low,5.0,5.52,17.77,Foggy,Phone,Resolved
+INC00308,2025-06-22,20:07,20,Evening,Z04,Disturbance,Low,,4.26,24.97,Foggy,Phone,Resolved
+INC00309,2025-08-06,20:53,20,Evening,Z04,Theft,High,3.0,0.74,15.42,Clear,Police Patrol,Resolved
+INC00310,2025-12-27,18:00,18,Evening,Z05,Harassment,Medium,2.0,4.3,30.86,Clear,Mobile App,Pending
+INC00311,2025-05-16,01:01,1,Late Night,Z03,Theft,Medium,3.0,2.03,16.55,Rainy,Phone,Under Investigation
+INC00312,2025-04-11,22:09,22,Late Night,Z05,Harassment,Low,2.0,9.31,20.08,Clear,Police Patrol,Pending
+INC00313,2025-07-17,19:12,19,Evening,Z02,Theft,Medium,4.0,7.27,21.54,Foggy,Mobile App,Resolved
+INC00314,2025-08-03,19:54,19,Evening,Z04,Disturbance,Low,2.0,9.73,37.78,Rainy,Phone,Under Investigation
+INC00315,2025-09-04,19:45,19,Evening,Z04,Burglary,Low,1.0,4.81,,Foggy,Mobile App,Resolved
+INC00316,2025-10-09,18:59,18,Evening,Z03,Traffic,Low,0.0,11.05,38.03,Foggy,Mobile App,Resolved
+INC00317,2025-10-06,23:51,23,Late Night,Z05,Theft,High,4.0,4.54,31.79,Foggy,Mobile App,Resolved
+INC00318,2025-08-08,21:42,21,Evening,Z01,Burglary,High,2.0,10.27,33.82,Foggy,Police Patrol,Resolved
+INC00319,2025-04-05,22:39,22,Late Night,Z04,Theft,Medium,5.0,9.64,26.6,,Police Patrol,Resolved
+INC00320,2025-01-14,22:01,22,Late Night,Z01,Theft,Low,4.0,4.66,12.07,Rainy,Police Patrol,Resolved
+INC00321,2025-02-02,21:20,21,Evening,Z04,Theft,Medium,2.0,2.91,22.8,Rainy,Phone,Resolved
+INC00322,2025-12-24,18:53,18,Evening,Z05,Traffic,Low,1.0,5.5,21.77,Foggy,Phone,Resolved
+INC00323,2025-12-16,00:31,0,Late Night,Z01,Disturbance,High,,10.68,37.63,Clear,Police Patrol,Pending
+INC00324,2025-08-05,21:37,21,Evening,Z01,Harassment,Low,5.0,6.15,14.49,Foggy,Police Patrol,Resolved
+INC00325,2025-11-13,18:48,18,Evening,Z01,Harassment,Medium,5.0,10.86,20.12,Rainy,Mobile App,Resolved
+INC00326,2025-04-06,22:44,22,Late Night,Z02,Traffic,Low,2.0,9.36,25.68,Clear,Mobile App,Under Investigation
+INC00327,2025-08-12,21:52,21,Evening,Z03,Theft,Low,1.0,4.79,12.77,Rainy,Mobile App,Under Investigation
+INC00328,2025-01-20,19:38,19,Evening,Z01,Traffic,Low,3.0,2.74,8.38,Clear,Mobile App,Resolved
+INC00329,2025-05-06,21:39,21,Evening,Z02,Traffic,Low,3.0,2.1,5.36,Rainy,Phone,Under Investigation
+INC00330,2025-09-29,03:00,3,Early Morning,Z05,Theft,High,4.0,8.71,37.51,,Mobile App,Resolved
+INC00331,2025-03-16,23:22,23,Late Night,Z05,Traffic,Medium,1.0,6.14,29.28,Rainy,Mobile App,Pending
+INC00332,2025-02-11,23:25,23,Late Night,Z02,Disturbance,Low,3.0,6.27,19.59,Foggy,Mobile App,Resolved
+INC00333,2025-07-27,21:36,21,Evening,Z05,Theft,Medium,4.0,5.35,15.84,Foggy,Mobile App,Resolved
+INC00334,2025-06-11,21:46,21,Evening,Z03,Disturbance,Low,4.0,2.66,,Clear,Police Patrol,Pending
+INC00335,2025-11-11,20:43,20,Evening,Z04,Theft,Medium,0.0,10.46,30.38,,Police Patrol,Under Investigation
+INC00336,2025-06-16,22:29,22,Late Night,Z03,Burglary,Low,2.0,7.1,32.86,Rainy,Phone,Resolved
+INC00337,2025-10-19,23:09,23,Late Night,Z02,Theft,Medium,2.0,5.31,27.51,Foggy,Phone,Resolved
+INC00338,2025-04-18,18:43,18,Evening,Z01,Theft,Medium,0.0,0.8,8.08,Clear,Phone,Resolved
+INC00339,2025-02-04,18:40,18,Evening,Z04,Disturbance,Low,0.0,5.88,24.94,Rainy,Police Patrol,Resolved
+INC00340,2025-09-24,22:18,22,Late Night,Z05,Theft,Medium,5.0,1.4,22.6,Clear,Phone,Resolved
+INC00341,2025-07-31,20:47,20,Evening,Z03,Harassment,Low,0.0,4.82,13.0,Clear,Police Patrol,Resolved
+INC00342,2025-10-20,19:56,19,Evening,Z03,Burglary,Low,2.0,6.08,17.37,Foggy,Mobile App,Resolved
+INC00343,2025-03-16,02:17,2,Early Morning,Z04,Harassment,Medium,5.0,0.58,12.84,Foggy,Mobile App,Resolved
+INC00344,2025-12-09,22:23,22,Late Night,Z01,Harassment,Low,2.0,10.28,25.5,Foggy,Police Patrol,Resolved
+INC00345,2025-07-28,18:31,18,Evening,Z05,Harassment,Low,4.0,8.52,119.61,Clear,Police Patrol,Resolved
+INC00346,2025-09-23,18:14,18,Evening,Z02,Harassment,Low,3.0,3.56,17.63,Foggy,Mobile App,Under Investigation
+INC00347,2025-04-19,19:30,19,Evening,Z03,Disturbance,Low,1.0,8.54,21.82,Rainy,Police Patrol,Resolved
+INC00348,2025-03-25,23:28,23,Late Night,Z05,Traffic,Medium,5.0,0.83,21.46,Foggy,Phone,Pending
+INC00349,2025-09-02,23:29,23,Late Night,Z02,Disturbance,Low,1.0,4.27,15.23,Foggy,Phone,Resolved
+INC00350,2025-03-03,18:04,18,Evening,Z01,Burglary,High,0.0,4.74,33.17,Foggy,Mobile App,Under Investigation
+INC00351,2025-07-24,18:49,18,Evening,Z05,Traffic,Low,2.0,9.39,39.88,Foggy,Phone,Resolved
+INC00352,2025-07-02,22:03,22,Late Night,Z01,Traffic,High,5.0,10.42,31.17,Clear,Phone,Resolved
+INC00353,2025-08-15,23:49,23,Late Night,Z04,Disturbance,Low,5.0,9.95,21.82,Clear,Phone,Resolved
+INC00354,2025-06-13,21:05,21,Evening,Z03,Theft,Low,4.0,7.44,29.34,Foggy,Police Patrol,Under Investigation
+INC00355,2025-02-08,20:19,20,Evening,Z02,Traffic,Low,4.0,3.4,9.62,Rainy,Police Patrol,Resolved
+INC00356,2025-06-15,02:12,2,Early Morning,Z02,Traffic,High,2.0,11.61,,Rainy,Police Patrol,Resolved
+INC00357,2025-06-11,05:34,5,Early Morning,Z03,Disturbance,Low,2.0,10.06,29.56,Rainy,Phone,Resolved
+INC00358,2025-01-02,21:15,21,Evening,Z03,Burglary,Low,0.0,4.79,24.46,Clear,Phone,Under Investigation
+INC00359,2025-02-25,19:32,19,Evening,Z04,Traffic,Low,,5.19,9.73,Foggy,Phone,Under Investigation
+INC00360,2025-02-25,00:59,0,Late Night,Z03,Harassment,Low,3.0,3.35,9.21,Clear,Police Patrol,Under Investigation
+INC00361,2025-01-08,21:31,21,Evening,Z04,Harassment,Low,1.0,10.73,31.84,Clear,Phone,Resolved
+INC00362,2025-04-15,21:57,21,Evening,Z03,Theft,High,3.0,2.76,,Clear,Mobile App,Resolved
+INC00363,2025-07-10,21:47,21,Evening,Z01,Burglary,Low,2.0,4.39,,Clear,Police Patrol,Pending
+INC00364,2025-02-11,18:02,18,Evening,Z05,Burglary,Medium,2.0,7.28,28.35,Clear,Mobile App,Pending
+INC00365,2025-04-21,00:49,0,Late Night,Z02,Theft,Medium,0.0,1.89,24.0,Foggy,Phone,Pending
+INC00366,2025-04-20,20:45,20,Evening,Z04,Theft,Low,5.0,8.95,28.95,Foggy,Police Patrol,Resolved
+INC00367,2025-06-16,22:57,22,Late Night,Z05,Theft,Medium,1.0,5.24,26.9,,Mobile App,Resolved
+INC00368,2025-05-17,19:41,19,Evening,Z05,Traffic,High,5.0,1.38,19.79,Clear,Phone,Under Investigation
+INC00369,2025-08-17,02:21,2,Early Morning,Z01,Burglary,Low,2.0,10.78,25.62,Rainy,Phone,Under Investigation
+INC00370,2025-12-10,03:53,3,Early Morning,Z04,Theft,High,5.0,1.88,16.91,Rainy,Police Patrol,Under Investigation
+INC00371,2025-05-08,20:36,20,Evening,Z01,Disturbance,High,1.0,6.07,,Clear,Mobile App,Under Investigation
+INC00372,2025-10-18,22:17,22,Late Night,Z01,Traffic,Low,1.0,2.14,7.49,Foggy,Police Patrol,Resolved
+INC00373,2025-04-11,18:03,18,Evening,Z03,Traffic,Low,1.0,4.85,21.52,Clear,Police Patrol,Resolved
+INC00374,2025-10-07,21:11,21,Evening,Z02,Theft,Medium,0.0,3.24,25.14,Foggy,Phone,Resolved
+INC00375,2025-09-02,21:13,21,Evening,Z05,Theft,Low,2.0,7.85,28.98,Clear,Mobile App,Under Investigation
+INC00376,2025-07-23,02:23,2,Early Morning,Z02,Traffic,Medium,0.0,8.88,34.8,Clear,Mobile App,Pending
+INC00377,2025-07-23,02:33,2,Early Morning,Z04,Theft,Low,0.0,6.83,21.62,Foggy,Police Patrol,Resolved
+INC00378,2025-07-11,04:06,4,Early Morning,Z05,Burglary,Medium,1.0,1.86,21.01,Clear,Police Patrol,Under Investigation
+INC00379,2025-10-26,20:42,20,Evening,Z05,Theft,Low,1.0,2.21,12.54,Foggy,Phone,Resolved
+INC00380,2025-06-11,20:15,20,Evening,Z01,Theft,Medium,1.0,3.7,26.06,Foggy,Mobile App,Resolved
+INC00381,2025-06-23,19:49,19,Evening,Z01,Burglary,Medium,0.0,8.52,38.64,Rainy,Phone,Resolved
+INC00382,2025-06-23,00:32,0,Late Night,Z04,Disturbance,High,1.0,5.06,34.8,Foggy,Phone,Resolved
+INC00383,2025-11-04,23:54,23,Late Night,Z03,Disturbance,Low,0.0,0.95,20.97,Clear,Phone,Resolved
+INC00384,2025-12-08,22:55,22,Late Night,Z03,Harassment,Medium,1.0,0.91,23.34,Clear,Police Patrol,Resolved
+INC00385,2025-05-01,00:24,0,Late Night,Z02,Harassment,High,1.0,4.54,31.07,Foggy,Police Patrol,Resolved
+INC00386,2025-07-26,00:38,0,Late Night,Z03,Disturbance,Low,4.0,4.37,9.92,Rainy,Phone,Resolved
+INC00387,2025-07-26,01:51,1,Late Night,Z04,Theft,Low,2.0,11.34,35.65,Rainy,Police Patrol,Resolved
+INC00388,2025-08-16,03:17,3,Early Morning,Z05,Burglary,Medium,0.0,9.8,38.26,Rainy,Mobile App,Resolved
+INC00389,2025-03-31,03:45,3,Early Morning,Z05,Harassment,Low,4.0,7.87,29.49,Rainy,Phone,Resolved
+INC00390,2025-07-17,22:36,22,Late Night,Z02,Traffic,Low,0.0,5.73,23.33,Foggy,Police Patrol,Resolved
+INC00391,2025-02-25,02:15,2,Early Morning,Z02,Burglary,Low,1.0,3.1,17.77,Foggy,Police Patrol,Pending
+INC00392,2025-04-14,23:25,23,Late Night,Z05,Disturbance,Medium,2.0,7.77,34.42,Rainy,Phone,Resolved
+INC00393,2025-07-26,20:32,20,Evening,Z04,Burglary,Low,3.0,1.31,14.95,Rainy,Mobile App,Under Investigation
+INC00394,2025-10-02,21:39,21,Evening,Z05,Harassment,Medium,,11.23,31.41,Clear,Phone,Pending
+INC00395,2025-01-11,18:07,18,Evening,Z01,Traffic,High,1.0,3.16,24.57,Foggy,Phone,Resolved
+INC00396,2025-09-16,21:08,21,Evening,Z03,Disturbance,High,4.0,4.3,22.02,Rainy,Police Patrol,Under Investigation
+INC00397,2025-04-13,18:32,18,Evening,Z02,Disturbance,Medium,3.0,5.72,24.3,Rainy,Police Patrol,Pending
+INC00398,2025-10-24,19:19,19,Evening,Z01,Disturbance,Low,0.0,9.09,32.71,Foggy,Mobile App,Resolved
+INC00399,2025-08-24,22:45,22,Late Night,Z04,Harassment,Low,,2.76,9.75,Foggy,Phone,Resolved
+INC00400,2025-06-16,21:39,21,Evening,Z03,Harassment,Medium,2.0,4.06,11.2,Foggy,Mobile App,Resolved
+INC00401,2025-07-05,22:38,22,Late Night,Z02,Harassment,Low,4.0,1.41,2.01,Foggy,Mobile App,Resolved
+INC00402,2025-05-05,22:11,22,Late Night,Z03,Burglary,Medium,2.0,1.28,,Foggy,Phone,Resolved
+INC00403,2025-02-27,00:02,0,Late Night,Z01,Disturbance,Low,5.0,8.62,11.92,Rainy,Phone,Resolved
+INC00404,2025-03-31,23:31,23,Late Night,Z05,Burglary,High,5.0,1.65,30.1,Clear,Police Patrol,Resolved
+INC00405,2025-07-25,03:05,3,Early Morning,Z02,Theft,Low,5.0,11.51,27.0,Foggy,Police Patrol,Resolved
+INC00406,2025-10-15,01:06,1,Late Night,Z01,Harassment,Low,2.0,3.16,,Clear,Mobile App,Resolved
+INC00407,2025-02-05,18:06,18,Evening,Z04,Harassment,Low,3.0,2.12,13.28,Foggy,Phone,Resolved
+INC00408,2025-06-06,21:14,21,Evening,Z01,Disturbance,Low,4.0,5.39,12.53,Clear,Phone,Pending
+INC00409,2025-07-23,20:31,20,Evening,Z04,Disturbance,Low,4.0,,13.84,Foggy,Phone,Resolved
+INC00410,2025-05-24,20:43,20,Evening,Z05,Disturbance,Medium,0.0,11.64,47.25,Rainy,Police Patrol,Resolved
+INC00411,2025-06-08,22:12,22,Late Night,Z03,Harassment,Low,3.0,0.9,9.43,Clear,Mobile App,Resolved
+INC00412,2025-02-22,00:44,0,Late Night,Z05,Harassment,Low,2.0,3.15,20.72,Foggy,Mobile App,Pending
+INC00413,2025-12-30,21:03,21,Evening,Z03,Harassment,Medium,1.0,9.09,27.95,Rainy,Mobile App,Resolved
+INC00414,2025-11-05,04:15,4,Early Morning,Z05,Disturbance,High,1.0,7.72,40.1,Foggy,Police Patrol,Pending
+INC00415,2025-11-25,21:41,21,Evening,Z05,Burglary,Low,5.0,10.95,29.41,,Police Patrol,Pending
+INC00416,2025-06-05,18:35,18,Evening,Z04,Traffic,Medium,0.0,9.38,34.49,Foggy,Phone,Pending
+INC00417,2025-06-19,22:09,22,Late Night,Z01,Burglary,Medium,5.0,2.24,14.08,Rainy,Mobile App,Resolved
+INC00418,2025-05-06,21:13,21,Evening,Z04,Burglary,Medium,0.0,6.93,41.63,Rainy,Mobile App,Resolved
+INC00419,2025-12-15,03:37,3,Early Morning,Z01,Burglary,High,1.0,2.25,31.36,Rainy,Police Patrol,Resolved
+INC00420,2025-07-15,21:13,21,Evening,Z02,Theft,Medium,5.0,0.54,11.29,Clear,Phone,Under Investigation
+INC00421,2025-04-15,23:15,23,Late Night,Z02,Burglary,Medium,5.0,7.82,30.62,Rainy,Police Patrol,Under Investigation
+INC00422,2025-02-21,23:02,23,Late Night,Z01,Harassment,Low,2.0,5.6,23.95,Foggy,Mobile App,Resolved
+INC00423,2025-08-13,01:12,1,Late Night,Z02,Disturbance,Medium,5.0,2.76,11.16,Foggy,Mobile App,Resolved
+INC00424,2025-05-02,01:05,1,Late Night,Z03,Theft,High,1.0,3.82,21.82,Rainy,Police Patrol,Under Investigation
+INC00425,2025-08-20,22:36,22,Late Night,Z02,Burglary,High,5.0,9.16,27.66,Foggy,Mobile App,Under Investigation
+INC00426,2025-02-23,23:20,23,Late Night,Z03,Harassment,Low,3.0,1.82,13.52,Foggy,Phone,Under Investigation
+INC00427,2025-11-05,19:15,19,Evening,Z05,Traffic,High,0.0,1.19,36.76,Rainy,Phone,Resolved
+INC00428,2025-08-08,21:43,21,Evening,Z02,Theft,Low,4.0,3.32,22.83,Clear,Police Patrol,Under Investigation
+INC00429,2025-05-15,20:50,20,Evening,Z01,Harassment,Medium,1.0,1.79,17.68,,Mobile App,Pending
+INC00430,2025-12-24,23:31,23,Late Night,Z03,Disturbance,Low,4.0,11.98,38.51,Foggy,Phone,Resolved
+INC00431,2025-12-20,22:35,22,Late Night,Z04,Harassment,High,3.0,10.24,43.86,Rainy,Mobile App,Resolved
+INC00432,2025-11-21,21:06,21,Evening,Z05,Traffic,High,1.0,10.13,40.35,,Phone,Pending
+INC00433,2025-06-19,18:53,18,Evening,Z01,Disturbance,Low,4.0,4.32,6.56,Clear,Mobile App,Resolved
+INC00434,2025-03-10,19:12,19,Evening,Z04,Theft,Low,1.0,1.78,17.67,Clear,Mobile App,Under Investigation
+INC00435,2025-03-07,02:43,2,Early Morning,Z05,Theft,High,0.0,5.66,41.22,Clear,Mobile App,Under Investigation
+INC00436,2025-07-15,02:35,2,Early Morning,Z05,Disturbance,Low,1.0,1.6,13.49,Foggy,Phone,Resolved
+INC00437,2025-09-24,22:13,22,Late Night,Z01,Burglary,Medium,2.0,3.44,20.89,Clear,Mobile App,Resolved
+INC00438,2025-06-07,23:13,23,Late Night,Z02,Burglary,High,5.0,6.81,22.72,Foggy,Police Patrol,Resolved
+INC00439,2025-03-24,21:48,21,Evening,Z05,Traffic,Low,2.0,9.52,28.46,Clear,Mobile App,Resolved
+INC00440,2025-10-24,18:15,18,Evening,Z04,Burglary,High,5.0,6.29,30.2,Rainy,Phone,Resolved
+INC00441,2025-04-01,22:24,22,Late Night,Z05,Harassment,High,0.0,3.31,44.89,Clear,Police Patrol,Resolved
+INC00442,2025-09-15,23:57,23,Late Night,Z03,Traffic,High,5.0,2.89,22.46,Foggy,Police Patrol,Under Investigation
+INC00443,2025-12-09,19:06,19,Evening,Z03,Traffic,Medium,1.0,4.33,29.56,Clear,Phone,Under Investigation
+INC00444,2025-04-29,23:25,23,Late Night,Z04,Traffic,Medium,2.0,4.94,25.66,Rainy,Mobile App,Under Investigation
+INC00445,2025-06-01,18:04,18,Evening,Z05,Theft,Medium,4.0,4.56,23.4,Foggy,Phone,Resolved
+INC00446,2025-05-11,23:14,23,Late Night,Z02,Disturbance,Low,1.0,1.67,4.56,Foggy,Police Patrol,Resolved
+INC00447,2025-04-30,22:05,22,Late Night,Z03,Disturbance,Low,5.0,10.01,25.3,Rainy,Mobile App,Resolved
+INC00448,2025-09-02,23:39,23,Late Night,Z03,Theft,Low,2.0,11.71,,Clear,Phone,Resolved
+INC00449,2025-04-12,02:02,2,Early Morning,Z03,Disturbance,Medium,2.0,3.83,20.09,Foggy,Mobile App,Resolved
+INC00450,2025-11-15,22:42,22,Late Night,Z04,Traffic,Low,3.0,1.45,5.64,Rainy,Mobile App,Resolved
+INC00451,2025-01-02,02:55,2,Early Morning,Z01,Disturbance,Low,4.0,2.8,17.36,Foggy,Police Patrol,Under Investigation
+INC00452,2025-09-03,02:17,2,Early Morning,Z01,Theft,High,4.0,3.34,19.78,Foggy,Police Patrol,Resolved
+INC00453,2025-01-27,02:40,2,Early Morning,Z04,Burglary,Low,2.0,10.44,36.35,Clear,Mobile App,Resolved
+INC00454,2025-01-30,01:41,1,Late Night,Z04,Disturbance,Low,0.0,3.17,16.63,Clear,Police Patrol,Pending
+INC00455,2025-03-20,23:01,23,Late Night,Z05,Burglary,Medium,1.0,11.65,37.8,Foggy,Police Patrol,Resolved
+INC00456,2025-09-27,20:28,20,Evening,Z02,Theft,Medium,3.0,3.2,23.82,Rainy,Mobile App,Resolved
+INC00457,2025-05-20,21:53,21,Evening,Z02,Burglary,Low,2.0,3.57,14.97,Rainy,Mobile App,Resolved
+INC00458,2025-10-19,19:04,19,Evening,Z04,Traffic,High,5.0,3.74,26.05,Clear,Phone,Resolved
+INC00459,2025-02-11,02:17,2,Early Morning,Z05,Theft,Low,4.0,6.96,16.84,Rainy,Phone,Resolved
+INC00460,2025-10-29,03:38,3,Early Morning,Z01,Traffic,Low,3.0,7.33,16.2,Rainy,Mobile App,Under Investigation
+INC00461,2025-09-01,21:30,21,Evening,Z03,Harassment,Low,4.0,8.78,27.81,Clear,Police Patrol,Resolved
+INC00462,2025-06-30,00:47,0,Late Night,Z05,Theft,Low,0.0,4.52,18.3,Clear,Mobile App,Resolved
+INC00463,2025-07-28,01:53,1,Late Night,Z05,Theft,Low,3.0,10.97,,Foggy,Police Patrol,Under Investigation
+INC00464,2025-03-03,18:35,18,Evening,Z01,Traffic,Medium,2.0,5.3,21.56,Foggy,Phone,Resolved
+INC00465,2025-06-08,21:01,21,Evening,Z03,Theft,High,0.0,5.84,24.1,Foggy,Police Patrol,Pending
+INC00466,2025-07-27,00:04,0,Late Night,Z01,Burglary,Low,0.0,2.6,18.1,Foggy,Phone,Pending
+INC00467,2025-09-24,21:29,21,Evening,Z03,Traffic,Low,0.0,2.42,18.03,Foggy,Phone,Resolved
+INC00468,2025-12-15,01:10,1,Late Night,Z03,Disturbance,Medium,4.0,3.48,19.8,Foggy,Mobile App,Pending
+INC00469,2025-12-12,23:31,23,Late Night,Z01,Disturbance,Medium,2.0,7.78,28.81,Foggy,Police Patrol,Resolved
+INC00470,2025-12-15,22:23,22,Late Night,Z01,Disturbance,Low,4.0,6.09,13.66,Rainy,Police Patrol,Resolved
+INC00471,2025-08-10,22:25,22,Late Night,Z05,Disturbance,Low,0.0,6.62,22.78,Rainy,Phone,Under Investigation
+INC00472,2025-08-18,19:49,19,Evening,Z03,Harassment,Low,4.0,3.32,8.18,Rainy,Phone,Resolved
+INC00473,2025-08-06,23:23,23,Late Night,Z02,Disturbance,High,3.0,8.68,28.28,Rainy,Mobile App,Under Investigation
+INC00474,2025-12-15,19:03,19,Evening,Z05,Burglary,Medium,5.0,8.57,23.52,Rainy,Police Patrol,Resolved
+INC00475,2025-11-16,23:10,23,Late Night,Z02,Harassment,Low,3.0,3.65,10.41,Clear,Phone,Resolved
+INC00476,2025-04-07,20:16,20,Evening,Z04,Traffic,High,2.0,6.02,,Rainy,Mobile App,Resolved
+INC00477,2025-02-11,23:13,23,Late Night,Z03,Burglary,Medium,3.0,0.85,11.78,Rainy,Police Patrol,Resolved
+INC00478,2025-01-10,18:31,18,Evening,Z05,Disturbance,Low,5.0,1.91,13.55,Clear,Mobile App,Resolved
+INC00479,2025-02-20,20:41,20,Evening,Z02,Traffic,Low,0.0,2.37,21.24,Foggy,Police Patrol,Resolved
+INC00480,2025-01-13,18:15,18,Evening,Z04,Burglary,Medium,5.0,3.23,19.99,Rainy,Mobile App,Pending
+INC00481,2025-03-30,18:36,18,Evening,Z05,Traffic,Low,0.0,7.12,29.4,Rainy,Mobile App,Resolved
+INC00482,2025-11-23,23:27,23,Late Night,Z05,Disturbance,Low,2.0,11.61,35.51,Rainy,Phone,Resolved
+INC00483,2025-10-24,22:17,22,Late Night,Z02,Burglary,Low,0.0,6.07,26.59,Rainy,Police Patrol,Under Investigation
+INC00484,2025-12-20,20:57,20,Evening,Z01,Disturbance,Medium,1.0,10.56,39.91,Clear,Phone,Pending
+INC00485,2025-10-06,00:58,0,Late Night,Z05,Theft,Low,4.0,3.73,6.42,Clear,Phone,Resolved
+INC00486,2025-12-04,20:10,20,Evening,Z02,Harassment,Low,1.0,11.52,29.97,Clear,Phone,Under Investigation
+INC00487,2025-10-04,20:55,20,Evening,Z04,Disturbance,Low,0.0,2.89,27.44,Foggy,Mobile App,Under Investigation
+INC00488,2025-02-26,20:40,20,Evening,Z03,Harassment,Medium,,4.1,28.18,,Phone,Resolved
+INC00489,2025-03-29,21:03,21,Evening,Z02,Harassment,Low,5.0,3.49,2.0,Foggy,Mobile App,Under Investigation
+INC00490,2025-06-29,22:37,22,Late Night,Z01,Traffic,Low,5.0,4.65,,Clear,Phone,Resolved
+INC00491,2025-04-18,21:12,21,Evening,Z05,Harassment,High,5.0,10.44,144.65,Rainy,Mobile App,Resolved
+INC00492,2025-03-05,05:28,5,Early Morning,Z04,Traffic,High,1.0,2.51,27.26,Foggy,Police Patrol,Under Investigation
+INC00493,2025-06-20,20:26,20,Evening,Z03,Theft,Low,1.0,5.04,21.55,Rainy,Mobile App,Resolved
+INC00494,2025-03-07,20:02,20,Evening,Z02,Traffic,Low,4.0,3.46,16.55,Rainy,Mobile App,Under Investigation
+INC00495,2025-09-21,22:27,22,Late Night,Z01,Theft,Low,0.0,4.5,21.72,Rainy,Mobile App,Resolved
+INC00496,2025-09-03,19:39,19,Evening,Z04,Theft,Medium,4.0,1.41,19.65,Rainy,Police Patrol,Resolved
+INC00497,2025-11-07,04:11,4,Early Morning,Z04,Theft,High,0.0,4.03,41.84,Rainy,Police Patrol,Resolved
+INC00498,2025-11-29,23:31,23,Late Night,Z02,Burglary,Medium,3.0,7.52,21.99,Clear,Phone,Pending
+INC00499,2025-06-13,20:11,20,Evening,Z02,Burglary,Low,1.0,11.39,32.55,Rainy,Police Patrol,Resolved
+INC00500,2025-08-22,23:42,23,Late Night,Z02,Traffic,Medium,4.0,3.12,12.44,Foggy,Police Patrol,Resolved
+INC00501,2025-12-16,19:49,19,Evening,Z04,Burglary,Low,2.0,4.43,15.45,Rainy,Phone,Resolved
+INC00502,2025-01-09,20:16,20,Evening,Z05,Disturbance,Medium,4.0,8.27,30.73,Clear,Phone,Resolved
+INC00503,2025-12-11,23:42,23,Late Night,Z02,Disturbance,Low,4.0,4.27,11.74,Clear,Police Patrol,Pending
+INC00504,2025-01-10,22:08,22,Late Night,Z04,Burglary,Low,1.0,1.58,13.88,Rainy,Police Patrol,Resolved
+INC00505,2025-04-07,23:14,23,Late Night,Z04,Theft,Low,4.0,2.36,8.63,Rainy,Mobile App,Pending
+INC00506,2025-09-07,04:21,4,Early Morning,Z01,Disturbance,High,1.0,7.88,,Foggy,Mobile App,Resolved
+INC00507,2025-03-26,22:56,22,Late Night,Z02,Traffic,Low,5.0,0.56,2.36,Clear,Police Patrol,Resolved
+INC00508,2025-03-22,04:33,4,Early Morning,Z05,Burglary,Low,3.0,4.33,12.19,Clear,Police Patrol,Resolved
+INC00509,2025-07-12,18:20,18,Evening,Z03,Disturbance,High,0.0,3.9,26.32,Clear,Mobile App,Under Investigation
+INC00510,2025-05-08,00:20,0,Late Night,Z05,Harassment,Low,5.0,10.35,25.51,Foggy,Phone,Resolved
+INC00511,2025-10-26,23:22,23,Late Night,Z03,Burglary,High,2.0,9.66,38.55,Foggy,Phone,Resolved
+INC00512,2025-08-15,22:29,22,Late Night,Z04,Traffic,Medium,3.0,2.32,11.92,Clear,Phone,Resolved
+INC00513,2025-10-27,03:21,3,Early Morning,Z04,Traffic,High,3.0,11.36,49.04,Foggy,Phone,Resolved
+INC00514,2025-09-16,18:04,18,Evening,Z02,Theft,Low,2.0,1.75,4.82,Rainy,Mobile App,Under Investigation
+INC00515,2025-02-22,23:17,23,Late Night,Z05,Disturbance,Low,4.0,9.49,23.77,Rainy,Police Patrol,Under Investigation
+INC00516,2025-04-07,20:02,20,Evening,Z02,Traffic,Medium,0.0,3.43,13.53,Clear,Mobile App,Under Investigation
+INC00517,2025-06-23,22:01,22,Late Night,Z05,Theft,Low,5.0,7.96,22.96,Clear,Mobile App,Resolved
+INC00518,2025-04-25,22:05,22,Late Night,Z01,Traffic,Medium,4.0,10.4,31.79,Clear,Mobile App,Resolved
+INC00519,2025-06-09,18:32,18,Evening,Z01,Burglary,Low,5.0,8.6,15.26,Foggy,Phone,Resolved
+INC00520,2025-06-03,05:49,5,Early Morning,Z05,Theft,Medium,4.0,1.7,19.92,Foggy,Phone,Under Investigation
+INC00521,2025-04-29,22:48,22,Late Night,Z02,Burglary,Low,5.0,10.54,22.9,Foggy,Mobile App,Under Investigation
+INC00522,2025-01-03,20:39,20,Evening,Z04,Theft,Medium,2.0,11.01,35.14,Foggy,Mobile App,Resolved
+INC00523,2025-09-15,21:20,21,Evening,Z01,Harassment,High,3.0,6.53,29.41,Rainy,Phone,Under Investigation
+INC00524,2025-04-18,22:45,22,Late Night,Z05,Disturbance,Medium,0.0,6.34,34.3,Clear,Phone,Resolved
+INC00525,2025-09-18,00:41,0,Late Night,Z02,Disturbance,Low,4.0,1.04,12.63,Clear,Police Patrol,Resolved
+INC00526,2025-08-17,04:38,4,Early Morning,Z04,Burglary,Low,4.0,9.58,33.86,Rainy,Police Patrol,Pending
+INC00527,2025-06-07,18:10,18,Evening,Z04,Burglary,Medium,0.0,4.65,26.91,Clear,Phone,Under Investigation
+INC00528,2025-10-21,23:05,23,Late Night,Z03,Disturbance,Low,4.0,,31.75,Foggy,Mobile App,Resolved
+INC00529,2025-05-20,23:38,23,Late Night,Z05,Traffic,Low,0.0,8.07,28.36,Foggy,Phone,Resolved
+INC00530,2025-05-06,04:56,4,Early Morning,Z03,Burglary,Low,,6.87,33.94,Rainy,Police Patrol,Resolved
+INC00531,2025-07-09,18:48,18,Evening,Z02,Harassment,Low,5.0,6.6,29.69,Rainy,Phone,Under Investigation
+INC00532,2025-05-17,20:08,20,Evening,Z04,Burglary,Low,2.0,4.63,17.83,Clear,Mobile App,Resolved
+INC00533,2025-10-16,22:14,22,Late Night,Z05,Harassment,Low,3.0,2.86,7.52,Clear,Police Patrol,Under Investigation
+INC00534,2025-08-16,22:25,22,Late Night,Z04,Harassment,Medium,1.0,11.29,27.42,Rainy,Police Patrol,Resolved
+INC00535,2025-11-19,22:21,22,Late Night,Z04,Disturbance,Low,0.0,3.21,25.14,Clear,Mobile App,Under Investigation
+INC00536,2025-08-20,00:33,0,Late Night,Z01,Burglary,Low,5.0,5.07,10.21,Rainy,Police Patrol,Resolved
+INC00537,2025-03-28,00:43,0,Late Night,Z04,Theft,Medium,0.0,10.22,42.2,Clear,Phone,Resolved
+INC00538,2025-10-12,21:52,21,Evening,Z01,Traffic,Low,2.0,1.02,3.77,Foggy,Phone,Resolved
+INC00539,2025-05-06,18:02,18,Evening,Z01,Harassment,Medium,0.0,10.69,30.82,Rainy,Police Patrol,Resolved
+INC00540,2025-06-02,19:32,19,Evening,Z02,Theft,Low,3.0,3.52,13.87,Foggy,Mobile App,Resolved
+INC00541,2025-11-15,01:24,1,Late Night,Z01,Theft,Medium,5.0,2.66,6.72,Foggy,Mobile App,Resolved
+INC00542,2025-09-03,20:48,20,Evening,Z03,Harassment,High,4.0,5.57,31.62,Rainy,Police Patrol,Resolved
+INC00543,2025-12-23,22:08,22,Late Night,Z03,Traffic,Medium,3.0,1.78,23.49,Rainy,Phone,Resolved
+INC00544,2025-09-16,18:52,18,Evening,Z01,Disturbance,Low,2.0,2.9,7.88,Clear,Phone,Resolved
+INC00545,2025-11-23,18:45,18,Evening,Z02,Theft,Medium,2.0,2.88,28.03,Foggy,Mobile App,Resolved
+INC00546,2025-06-01,20:12,20,Evening,Z03,Traffic,Medium,4.0,2.83,9.77,Foggy,Mobile App,Pending
+INC00547,2025-05-30,18:44,18,Evening,Z01,Burglary,Medium,0.0,3.11,16.24,Rainy,Phone,Resolved
+INC00548,2025-09-14,21:13,21,Evening,Z01,Traffic,Medium,2.0,9.35,34.07,Foggy,Police Patrol,Pending
+INC00549,2025-11-17,00:02,0,Late Night,Z02,Burglary,Low,4.0,1.54,19.36,Rainy,Mobile App,Pending
+INC00550,2025-07-29,01:13,1,Late Night,Z05,Theft,Low,2.0,3.07,,Rainy,Phone,Resolved
+INC00551,2025-09-23,21:08,21,Evening,Z04,Theft,High,5.0,3.67,29.87,Rainy,Mobile App,Resolved
+INC00552,2025-11-19,03:09,3,Early Morning,Z05,Harassment,Low,4.0,5.82,20.5,Foggy,Phone,Resolved
+INC00553,2025-05-01,23:09,23,Late Night,Z05,Theft,Low,2.0,3.77,23.13,Rainy,Phone,Under Investigation
+INC00554,2025-07-18,19:09,19,Evening,Z01,Burglary,Low,1.0,4.98,21.12,Clear,Mobile App,Resolved
+INC00555,2025-03-07,00:32,0,Late Night,Z03,Disturbance,Medium,1.0,10.78,36.11,Rainy,Police Patrol,Under Investigation
+INC00556,2025-01-04,00:14,0,Late Night,Z02,Burglary,Medium,3.0,3.09,19.59,Clear,Mobile App,Resolved
+INC00557,2025-07-20,20:08,20,Evening,Z01,Theft,Medium,0.0,6.56,31.86,Clear,Mobile App,Under Investigation
+INC00558,2025-12-04,03:18,3,Early Morning,Z04,Traffic,High,5.0,11.28,39.5,Clear,Mobile App,Pending
+INC00559,2025-06-30,21:16,21,Evening,Z04,Harassment,High,0.0,0.81,24.99,Clear,Police Patrol,Resolved
+INC00560,2025-06-22,04:57,4,Early Morning,Z04,Traffic,Medium,5.0,6.01,,Clear,Phone,Pending
+INC00561,2025-12-21,19:31,19,Evening,Z04,Theft,Medium,3.0,9.07,36.13,Foggy,Phone,Resolved
+INC00562,2025-05-29,22:49,22,Late Night,Z03,Theft,Medium,1.0,1.06,19.4,Rainy,Mobile App,Resolved
+INC00563,2025-10-24,21:06,21,Evening,Z03,Traffic,High,0.0,5.38,35.09,Foggy,Mobile App,Resolved
+INC00564,2025-12-01,23:16,23,Late Night,Z02,Theft,Low,4.0,11.58,23.04,Rainy,Mobile App,Under Investigation
+INC00565,2025-03-08,23:19,23,Late Night,Z02,Disturbance,Medium,3.0,3.88,19.3,Rainy,Mobile App,Pending
+INC00566,2025-12-14,23:37,23,Late Night,Z02,Disturbance,Low,2.0,2.26,10.2,Rainy,Phone,Resolved
+INC00567,2025-07-14,19:53,19,Evening,Z01,Disturbance,Low,3.0,0.6,6.08,Rainy,Police Patrol,Under Investigation
+INC00568,2025-01-17,20:03,20,Evening,Z03,Theft,Low,0.0,5.25,24.75,Clear,Police Patrol,Pending
+INC00569,2025-11-30,22:04,22,Late Night,Z03,Traffic,Low,0.0,3.24,,Rainy,Phone,Under Investigation
+INC00570,2025-09-08,22:30,22,Late Night,Z01,Theft,Low,0.0,11.18,30.9,Clear,Police Patrol,Under Investigation
+INC00571,2025-03-30,04:37,4,Early Morning,Z05,Harassment,Medium,2.0,,22.76,Clear,Police Patrol,Pending
+INC00572,2025-01-22,18:55,18,Evening,Z05,Disturbance,Medium,5.0,6.39,,Rainy,Mobile App,Under Investigation
+INC00573,2025-11-18,21:11,21,Evening,Z05,Traffic,Low,4.0,6.75,20.29,Foggy,Mobile App,Under Investigation
+INC00574,2025-01-22,19:00,19,Evening,Z04,Theft,Medium,5.0,7.57,18.37,Clear,Mobile App,Resolved
+INC00575,2025-12-29,00:25,0,Late Night,Z01,Theft,High,4.0,1.23,21.19,,Phone,Under Investigation
+INC00576,2025-05-12,18:35,18,Evening,Z05,Traffic,Medium,3.0,7.26,27.73,Rainy,Police Patrol,Under Investigation
+INC00577,2025-05-23,01:53,1,Late Night,Z04,Theft,High,0.0,,38.05,Rainy,Police Patrol,Under Investigation
+INC00578,2025-01-13,01:51,1,Late Night,Z03,Burglary,Medium,0.0,1.25,21.4,Rainy,Mobile App,Resolved
+INC00579,2025-03-17,19:54,19,Evening,Z05,Traffic,Low,5.0,2.47,12.06,Rainy,Phone,Pending
+INC00580,2025-02-09,23:00,23,Late Night,Z02,Burglary,Low,5.0,7.8,26.86,Foggy,Mobile App,Resolved
+INC00581,2025-11-12,02:55,2,Early Morning,Z02,Burglary,Low,4.0,4.38,14.13,Foggy,Police Patrol,Resolved
+INC00582,2025-11-14,19:09,19,Evening,Z04,Harassment,Medium,1.0,8.18,29.06,Clear,Phone,Under Investigation
+INC00583,2025-09-26,23:27,23,Late Night,Z01,Theft,Low,1.0,3.72,25.82,Foggy,Phone,Resolved
+INC00584,2025-09-12,21:18,21,Evening,Z02,Harassment,Low,4.0,7.44,15.78,Foggy,Police Patrol,Under Investigation
+INC00585,2025-11-04,22:51,22,Late Night,Z04,Disturbance,Medium,5.0,2.14,16.45,Clear,Police Patrol,Under Investigation
+INC00586,2025-08-15,00:20,0,Late Night,Z05,Theft,Low,0.0,6.22,28.06,Rainy,Phone,Pending
+INC00587,2025-06-11,21:44,21,Evening,Z02,Theft,Low,0.0,5.87,33.73,Foggy,Mobile App,Resolved
+INC00588,2025-03-20,18:12,18,Evening,Z03,Theft,Medium,2.0,7.9,18.65,Foggy,Police Patrol,Resolved
+INC00589,2025-07-03,01:45,1,Late Night,Z05,Traffic,High,2.0,2.42,35.19,Foggy,Mobile App,Pending
+INC00590,2025-08-22,20:21,20,Evening,Z02,Traffic,Medium,3.0,7.76,24.98,Rainy,Phone,Pending
+INC00591,2025-12-31,19:49,19,Evening,Z05,Burglary,Medium,5.0,4.17,21.29,Clear,Mobile App,Resolved
+INC00592,2025-10-26,18:49,18,Evening,Z02,Disturbance,Low,5.0,0.92,2.0,Clear,Mobile App,Pending
+INC00593,2025-03-25,19:10,19,Evening,Z02,Theft,Medium,0.0,9.44,39.64,Rainy,Police Patrol,Pending
+INC00594,2025-10-03,18:43,18,Evening,Z04,Disturbance,Low,,10.17,30.09,Clear,Phone,Pending
+INC00595,2025-02-14,21:33,21,Evening,Z02,Harassment,Medium,2.0,7.02,31.65,Rainy,Mobile App,Under Investigation
+INC00596,2025-09-08,18:35,18,Evening,Z01,Theft,Low,1.0,5.87,24.06,,Mobile App,Resolved
+INC00597,2025-04-18,22:22,22,Late Night,Z01,Burglary,Low,5.0,2.71,13.43,Rainy,Mobile App,Resolved
+INC00598,2025-11-11,22:26,22,Late Night,Z02,Harassment,High,0.0,8.41,34.21,Rainy,Mobile App,Resolved
+INC00599,2025-03-08,00:08,0,Late Night,Z02,Traffic,Low,5.0,3.74,15.46,Clear,Phone,Under Investigation
+INC00600,2025-01-19,22:20,22,Late Night,Z02,Harassment,Low,5.0,9.89,26.66,Rainy,Mobile App,Resolved
+INC00601,2025-08-26,18:06,18,Evening,Z03,Theft,Medium,2.0,7.1,29.18,Rainy,Police Patrol,Under Investigation
+INC00602,2025-07-27,03:10,3,Early Morning,Z01,Theft,Low,5.0,1.01,3.15,Foggy,Mobile App,Resolved
+INC00603,2025-06-19,22:09,22,Late Night,Z05,Traffic,Low,,4.69,31.42,Clear,Police Patrol,Under Investigation
+INC00604,2025-01-19,01:55,1,Late Night,Z01,Harassment,Medium,0.0,10.29,37.2,Foggy,Phone,Under Investigation
+INC00605,2025-05-29,21:24,21,Evening,Z03,Theft,Medium,0.0,2.6,18.73,Rainy,Mobile App,Resolved
+INC00606,2025-07-03,20:41,20,Evening,Z04,Burglary,Medium,3.0,7.09,28.6,Foggy,Phone,Pending
+INC00607,2025-12-28,20:35,20,Evening,Z01,Theft,Medium,3.0,8.11,28.75,Foggy,Police Patrol,Resolved
+INC00608,2025-03-19,23:10,23,Late Night,Z04,Theft,Medium,0.0,11.52,39.38,Clear,Mobile App,Pending
+INC00609,2025-12-06,19:02,19,Evening,Z05,Burglary,Medium,2.0,9.08,40.22,Clear,Mobile App,Pending
+INC00610,2025-03-11,19:33,19,Evening,Z05,Traffic,High,3.0,2.08,14.91,Foggy,Mobile App,Under Investigation
+INC00611,2025-03-12,20:22,20,Evening,Z05,Theft,Medium,3.0,7.05,28.09,Rainy,Phone,Resolved
+INC00612,2025-09-02,21:07,21,Evening,Z04,Traffic,High,0.0,5.91,26.71,Foggy,Police Patrol,Resolved
+INC00613,2025-03-14,00:00,0,Late Night,Z05,Theft,Low,5.0,11.53,33.48,Foggy,Police Patrol,Resolved
+INC00614,2025-08-05,19:42,19,Evening,Z03,Harassment,Medium,1.0,7.53,41.94,Foggy,Mobile App,Under Investigation
+INC00615,2025-04-01,19:52,19,Evening,Z03,Traffic,Medium,4.0,6.59,,Foggy,Police Patrol,Resolved
+INC00616,2025-01-10,21:34,21,Evening,Z05,Traffic,Low,2.0,10.83,30.73,Foggy,Police Patrol,Resolved
+INC00617,2025-04-12,23:10,23,Late Night,Z04,Disturbance,Medium,5.0,6.19,15.87,Clear,Police Patrol,Pending
+INC00618,2025-03-11,22:01,22,Late Night,Z01,Harassment,Medium,0.0,,20.93,Clear,Mobile App,Resolved
+INC00619,2025-02-09,22:19,22,Late Night,Z05,Theft,Medium,5.0,2.38,,Clear,Police Patrol,Resolved
+INC00620,2025-02-25,21:18,21,Evening,Z05,Theft,Medium,1.0,7.53,33.4,Clear,Phone,Under Investigation
+INC00621,2025-07-15,22:28,22,Late Night,Z04,Harassment,Low,0.0,5.99,14.59,Foggy,Police Patrol,Resolved
+INC00622,2025-04-02,23:03,23,Late Night,Z01,Harassment,Low,3.0,10.67,21.71,Clear,Phone,Under Investigation
+INC00623,2025-06-27,02:44,2,Early Morning,Z01,Harassment,High,3.0,1.8,16.57,Foggy,Police Patrol,Pending
+INC00624,2025-12-22,18:36,18,Evening,Z05,Harassment,Medium,3.0,11.15,38.06,Rainy,Police Patrol,Resolved
+INC00625,2025-03-28,18:09,18,Evening,Z02,Burglary,Low,5.0,3.03,14.69,Clear,Police Patrol,Resolved
+INC00626,2025-07-10,19:49,19,Evening,Z05,Traffic,Low,1.0,3.44,17.69,Clear,Phone,Resolved
+INC00627,2025-05-03,22:33,22,Late Night,Z04,Theft,Low,2.0,6.14,27.05,Rainy,Police Patrol,Under Investigation
+INC00628,2025-07-23,05:14,5,Early Morning,Z04,Disturbance,Medium,0.0,2.71,22.01,Rainy,Police Patrol,Under Investigation
+INC00629,2025-01-25,20:34,20,Evening,Z02,Theft,Medium,1.0,5.43,26.22,Foggy,Police Patrol,Pending
+INC00630,2025-12-08,02:05,2,Early Morning,Z03,Traffic,Medium,2.0,7.19,33.3,Rainy,Mobile App,Under Investigation
+INC00631,2025-11-06,22:10,22,Late Night,Z05,Disturbance,Low,4.0,9.35,29.97,Clear,Police Patrol,Under Investigation
+INC00632,2025-11-15,20:08,20,Evening,Z02,Burglary,Low,3.0,0.7,14.7,Rainy,Phone,Pending
+INC00633,2025-04-09,01:49,1,Late Night,Z02,Traffic,High,,8.28,29.84,Rainy,Mobile App,Resolved
+INC00634,2025-07-01,21:51,21,Evening,Z05,Traffic,Low,5.0,3.56,4.49,Rainy,Police Patrol,Under Investigation
+INC00635,2025-06-09,18:05,18,Evening,Z03,Harassment,Low,0.0,6.88,26.67,Foggy,Police Patrol,Resolved
+INC00636,2025-01-29,21:47,21,Evening,Z01,Theft,Low,5.0,0.55,5.53,Clear,Mobile App,Pending
+INC00637,2025-07-27,21:26,21,Evening,Z05,Disturbance,Medium,4.0,3.25,25.07,Foggy,Phone,Under Investigation
+INC00638,2025-04-21,22:44,22,Late Night,Z05,Disturbance,Low,3.0,2.35,18.43,Rainy,Police Patrol,Under Investigation
+INC00639,2025-02-11,22:47,22,Late Night,Z04,Harassment,Medium,4.0,9.01,29.71,Clear,Police Patrol,Resolved
+INC00640,2025-11-10,01:41,1,Late Night,Z04,Disturbance,High,0.0,8.45,37.54,Foggy,Mobile App,Resolved
+INC00641,2025-07-08,21:36,21,Evening,Z01,Disturbance,High,0.0,2.03,105.51,Rainy,Police Patrol,Under Investigation
+INC00642,2025-03-23,21:23,21,Evening,Z03,Harassment,High,3.0,11.13,37.15,Rainy,Mobile App,Resolved
+INC00643,2025-07-01,20:31,20,Evening,Z04,Traffic,Medium,0.0,8.52,39.55,Rainy,Mobile App,Resolved
+INC00644,2025-08-16,21:32,21,Evening,Z05,Theft,Medium,5.0,3.25,29.35,Clear,Police Patrol,Resolved
+INC00645,2025-08-25,23:49,23,Late Night,Z04,Burglary,High,2.0,10.59,35.34,Rainy,Police Patrol,Resolved
+INC00646,2025-06-12,19:21,19,Evening,Z05,Traffic,Low,1.0,9.37,32.4,Rainy,Police Patrol,Pending
+INC00647,2025-03-30,22:07,22,Late Night,Z01,Disturbance,Low,1.0,4.96,19.64,Clear,Mobile App,Resolved
+INC00648,2025-12-21,23:35,23,Late Night,Z05,Traffic,Low,4.0,3.2,14.23,Rainy,Mobile App,Resolved
+INC00649,2025-12-05,19:53,19,Evening,Z02,Traffic,Low,0.0,4.3,21.69,Rainy,Phone,Resolved
+INC00650,2025-12-02,21:06,21,Evening,Z05,Harassment,Low,4.0,11.51,29.67,Foggy,Police Patrol,Resolved
+INC00651,2025-12-24,22:16,22,Late Night,Z04,Disturbance,Low,,4.62,13.28,Foggy,Police Patrol,Resolved
+INC00652,2025-04-18,22:39,22,Late Night,Z03,Traffic,Low,1.0,7.6,32.0,Rainy,Phone,Resolved
+INC00653,2025-05-08,21:43,21,Evening,Z03,Theft,Low,5.0,5.43,9.66,Clear,Police Patrol,Resolved
+INC00654,2025-05-17,21:39,21,Evening,Z03,Theft,Low,1.0,7.22,21.32,Foggy,Phone,Resolved
+INC00655,2025-12-26,01:30,1,Late Night,Z04,Harassment,Medium,0.0,7.01,32.64,Foggy,Phone,Under Investigation
+INC00656,2025-05-20,18:32,18,Evening,Z02,Disturbance,Low,5.0,5.41,12.56,Foggy,Phone,Resolved
+INC00657,2025-02-25,03:17,3,Early Morning,Z01,Theft,Low,4.0,11.64,25.19,Rainy,Mobile App,Under Investigation
+INC00658,2025-11-11,18:13,18,Evening,Z02,Disturbance,Low,5.0,11.23,14.67,Rainy,Phone,Under Investigation
+INC00659,2025-09-08,20:15,20,Evening,Z02,Burglary,Medium,0.0,4.58,14.23,Rainy,Phone,Pending
+INC00660,2025-05-18,18:34,18,Evening,Z02,Traffic,High,0.0,1.64,25.61,Clear,Mobile App,Pending
+INC00661,2025-06-26,23:10,23,Late Night,Z01,Traffic,Medium,3.0,7.45,26.92,Foggy,Police Patrol,Under Investigation
+INC00662,2025-11-16,21:50,21,Evening,Z01,Theft,Low,1.0,6.29,24.64,Clear,Phone,Pending
+INC00663,2025-06-20,21:52,21,Evening,Z01,Theft,Low,3.0,3.66,9.98,Clear,Phone,Under Investigation
+INC00664,2025-02-16,20:35,20,Evening,Z03,Theft,Low,2.0,8.7,29.38,Foggy,Phone,Resolved
+INC00665,2025-08-05,19:59,19,Evening,Z03,Burglary,Low,4.0,8.84,23.58,Clear,Mobile App,Under Investigation
+INC00666,2025-04-28,21:18,21,Evening,Z03,Theft,Medium,4.0,4.85,,Rainy,Phone,Resolved
+INC00667,2025-09-11,21:20,21,Evening,Z04,Burglary,Medium,2.0,8.6,32.64,Clear,Mobile App,Under Investigation
+INC00668,2025-02-19,21:12,21,Evening,Z05,Harassment,High,1.0,7.22,35.99,Clear,Police Patrol,Resolved
+INC00669,2025-08-25,18:57,18,Evening,Z02,Burglary,Medium,2.0,2.59,7.99,Rainy,Mobile App,Pending
+INC00670,2025-01-26,02:00,2,Early Morning,Z04,Theft,Medium,3.0,6.46,21.35,Rainy,Mobile App,Resolved
+INC00671,2025-02-25,21:19,21,Evening,Z01,Traffic,Low,1.0,4.63,21.53,,Phone,Resolved
+INC00672,2025-08-15,21:00,21,Evening,Z02,Theft,Low,5.0,7.38,21.16,Clear,Mobile App,Resolved
+INC00673,2025-10-28,21:24,21,Evening,Z01,Traffic,Medium,0.0,7.29,36.87,Rainy,Police Patrol,Under Investigation
+INC00674,2025-03-26,23:01,23,Late Night,Z03,Traffic,Medium,5.0,3.78,7.44,Foggy,Phone,Resolved
+INC00675,2025-08-16,21:02,21,Evening,Z02,Disturbance,High,3.0,0.72,,,Phone,Resolved
+INC00676,2025-11-15,23:29,23,Late Night,Z04,Disturbance,Medium,1.0,9.51,34.76,Rainy,Mobile App,Under Investigation
+INC00677,2025-07-19,18:20,18,Evening,Z02,Disturbance,High,5.0,,,Clear,Phone,Under Investigation
+INC00678,2025-03-04,21:35,21,Evening,Z05,Theft,Low,3.0,3.92,17.38,Foggy,Police Patrol,Under Investigation
+INC00679,2025-11-06,22:46,22,Late Night,Z01,Harassment,Low,0.0,11.06,32.25,Clear,Mobile App,Resolved
+INC00680,2025-06-09,19:04,19,Evening,Z05,Harassment,Low,3.0,7.83,29.48,Clear,Mobile App,Resolved
+INC00681,2025-12-13,20:09,20,Evening,Z03,Theft,Low,5.0,10.3,30.23,Clear,Phone,Resolved
+INC00682,2025-05-19,04:22,4,Early Morning,Z04,Theft,Medium,0.0,11.94,39.35,Foggy,Police Patrol,Under Investigation
+INC00683,2025-07-25,23:14,23,Late Night,Z05,Burglary,Low,5.0,10.81,25.33,Rainy,Phone,Resolved
+INC00684,2025-12-17,22:42,22,Late Night,Z04,Harassment,Low,2.0,4.71,21.43,Foggy,Police Patrol,Resolved
+INC00685,2025-12-23,18:46,18,Evening,Z01,Harassment,Medium,5.0,8.91,21.25,Foggy,Police Patrol,Pending
+INC00686,2025-12-23,00:09,0,Late Night,Z05,Traffic,High,1.0,2.17,28.09,Foggy,Phone,Pending
+INC00687,2025-07-04,00:46,0,Late Night,Z04,Disturbance,Medium,5.0,5.84,20.63,,Phone,Pending
+INC00688,2025-11-21,22:01,22,Late Night,Z02,Traffic,Low,4.0,1.12,5.32,Clear,Phone,Resolved
+INC00689,2025-07-09,18:49,18,Evening,Z05,Theft,Low,1.0,2.95,21.11,Clear,Phone,Under Investigation
+INC00690,2025-12-11,20:21,20,Evening,Z05,Theft,High,4.0,11.87,51.0,Rainy,Police Patrol,Pending
+INC00691,2025-05-21,21:07,21,Evening,Z04,Traffic,Low,2.0,5.5,13.95,Rainy,Police Patrol,Pending
+INC00692,2025-09-30,23:01,23,Late Night,Z02,Traffic,Low,0.0,8.09,26.09,Foggy,Police Patrol,Resolved
+INC00693,2025-11-14,22:48,22,Late Night,Z01,Traffic,Low,4.0,6.22,22.36,Clear,Phone,Resolved
+INC00694,2025-09-09,02:02,2,Early Morning,Z02,Traffic,Low,4.0,,5.65,Clear,Police Patrol,Under Investigation
+INC00695,2025-06-16,22:02,22,Late Night,Z04,Disturbance,High,0.0,11.73,,Foggy,Mobile App,Pending
+INC00696,2025-07-08,21:57,21,Evening,Z05,Harassment,High,3.0,3.09,19.85,Foggy,Phone,Resolved
+INC00697,2025-03-02,22:50,22,Late Night,Z01,Disturbance,Low,4.0,1.37,7.36,Foggy,Mobile App,Under Investigation
+INC00698,2025-08-21,19:27,19,Evening,Z04,Disturbance,Low,4.0,6.96,29.01,Clear,Police Patrol,Resolved
+INC00699,2025-03-14,23:24,23,Late Night,Z02,Disturbance,Low,2.0,7.9,19.55,,Phone,Under Investigation
+INC00700,2025-03-11,00:26,0,Late Night,Z05,Theft,Low,2.0,2.67,10.22,Rainy,Police Patrol,Under Investigation
+INC00701,2025-03-17,23:54,23,Late Night,Z05,Traffic,Low,2.0,9.63,23.94,Clear,Police Patrol,Under Investigation
+INC00702,2025-03-18,00:40,0,Late Night,Z05,Harassment,High,3.0,5.92,40.25,Clear,Mobile App,Resolved
+INC00703,2025-04-05,22:05,22,Late Night,Z03,Traffic,Low,2.0,10.61,29.65,Clear,Police Patrol,Resolved
+INC00704,2025-02-26,04:47,4,Early Morning,Z02,Traffic,Low,3.0,4.98,12.71,Clear,Phone,Resolved
+INC00705,2025-07-07,20:06,20,Evening,Z02,Burglary,Low,5.0,11.83,25.36,Clear,Phone,Resolved
+INC00706,2025-01-03,22:06,22,Late Night,Z03,Disturbance,Low,4.0,4.45,15.62,Clear,Mobile App,Resolved
+INC00707,2025-11-06,20:06,20,Evening,Z05,Burglary,Low,1.0,0.52,13.64,Rainy,Phone,Under Investigation
+INC00708,2025-03-28,22:40,22,Late Night,Z01,Traffic,Low,0.0,9.65,25.07,Foggy,Police Patrol,Under Investigation
+INC00709,2025-12-30,23:26,23,Late Night,Z01,Traffic,Low,4.0,1.92,11.61,Clear,Police Patrol,Pending
+INC00710,2025-08-18,22:22,22,Late Night,Z01,Traffic,Low,3.0,0.64,12.48,Clear,Mobile App,Under Investigation
+INC00711,2025-12-16,02:30,2,Early Morning,Z02,Burglary,Low,4.0,1.36,6.7,Clear,Phone,Under Investigation
+INC00712,2025-07-02,21:08,21,Evening,Z01,Traffic,Medium,0.0,5.78,29.04,Foggy,Police Patrol,Resolved
+INC00713,2025-04-10,21:09,21,Evening,Z01,Burglary,Low,1.0,6.09,22.84,Rainy,Police Patrol,Resolved
+INC00714,2025-11-19,02:35,2,Early Morning,Z04,Traffic,High,4.0,11.42,40.99,Clear,Mobile App,Under Investigation
+INC00715,2025-07-27,20:22,20,Evening,Z05,Traffic,Medium,5.0,6.79,30.13,Rainy,Mobile App,Resolved
+INC00716,2025-04-29,23:55,23,Late Night,Z02,Theft,Medium,1.0,8.86,26.62,Clear,Mobile App,Resolved
+INC00717,2025-11-19,18:55,18,Evening,Z02,Disturbance,Low,4.0,9.6,116.72,Foggy,Phone,Under Investigation
+INC00718,2025-01-14,21:32,21,Evening,Z01,Harassment,Low,5.0,6.35,12.04,Rainy,Police Patrol,Resolved
+INC00719,2025-12-21,00:06,0,Late Night,Z01,Traffic,Low,5.0,9.1,17.89,Foggy,Mobile App,Under Investigation
+INC00720,2025-07-20,22:51,22,Late Night,Z02,Theft,Low,5.0,9.16,4.17,Rainy,Phone,Resolved
+INC00721,2025-06-16,20:06,20,Evening,Z01,Disturbance,Medium,0.0,11.43,31.69,Rainy,Phone,Under Investigation
+INC00722,2025-05-12,00:41,0,Late Night,Z01,Disturbance,Low,4.0,4.24,21.72,Foggy,Phone,Resolved
+INC00723,2025-12-05,21:28,21,Evening,Z04,Burglary,Medium,0.0,8.9,33.36,Foggy,Police Patrol,Resolved
+INC00724,2025-02-22,23:56,23,Late Night,Z02,Theft,High,1.0,5.3,40.13,Rainy,Police Patrol,Under Investigation
+INC00725,2025-05-26,23:16,23,Late Night,Z03,Traffic,Low,1.0,5.1,24.85,Foggy,Mobile App,Resolved
+INC00726,2025-05-25,00:53,0,Late Night,Z01,Burglary,Low,3.0,3.21,11.12,Foggy,Police Patrol,Resolved
+INC00727,2025-01-10,23:50,23,Late Night,Z01,Traffic,Low,4.0,4.3,8.73,Foggy,Mobile App,Resolved
+INC00728,2025-01-09,19:35,19,Evening,Z03,Disturbance,Low,3.0,8.48,18.48,Foggy,Police Patrol,Under Investigation
+INC00729,2025-08-27,20:05,20,Evening,Z03,Harassment,Low,2.0,6.72,22.07,,Phone,Pending
+INC00730,2025-11-29,22:00,22,Late Night,Z03,Theft,High,1.0,2.02,,Rainy,Police Patrol,Pending
+INC00731,2025-11-17,22:59,22,Late Night,Z01,Harassment,Low,5.0,9.24,23.85,Rainy,Phone,Resolved
+INC00732,2025-09-25,20:11,20,Evening,Z02,Burglary,Low,2.0,8.33,20.05,Rainy,Phone,Resolved
+INC00733,2025-03-25,19:55,19,Evening,Z02,Theft,Medium,0.0,7.77,25.13,Clear,Police Patrol,Under Investigation
+INC00734,2025-06-06,01:42,1,Late Night,Z05,Theft,Medium,5.0,7.47,34.2,Rainy,Mobile App,Resolved
+INC00735,2025-07-06,00:56,0,Late Night,Z03,Theft,Low,1.0,9.55,31.39,Rainy,Phone,Resolved
+INC00736,2025-10-06,20:26,20,Evening,Z01,Traffic,Medium,4.0,7.72,22.0,Rainy,Police Patrol,Under Investigation
+INC00737,2025-04-30,20:09,20,Evening,Z05,Disturbance,Low,4.0,4.72,24.78,Clear,Police Patrol,Under Investigation
+INC00738,2025-11-06,21:49,21,Evening,Z03,Burglary,Medium,5.0,8.85,26.69,Rainy,Police Patrol,Under Investigation
+INC00739,2025-03-01,18:10,18,Evening,Z05,Traffic,Medium,5.0,2.82,32.35,Rainy,Police Patrol,Resolved
+INC00740,2025-03-18,20:19,20,Evening,Z03,Theft,Medium,2.0,1.11,17.64,Clear,Police Patrol,Pending
+INC00741,2025-05-26,22:25,22,Late Night,Z03,Harassment,Medium,0.0,0.59,17.45,Clear,Phone,Resolved
+INC00742,2025-08-10,18:35,18,Evening,Z03,Burglary,Low,0.0,10.79,29.74,Clear,Phone,Resolved
+INC00743,2025-09-20,21:59,21,Evening,Z05,Burglary,Low,4.0,8.17,23.08,Rainy,Police Patrol,Resolved
+INC00744,2025-05-09,18:13,18,Evening,Z01,Traffic,Low,3.0,5.58,21.43,Clear,Police Patrol,Under Investigation
+INC00745,2025-04-24,00:33,0,Late Night,Z02,Disturbance,Low,0.0,8.61,23.85,Rainy,Phone,Resolved
+INC00746,2025-09-13,18:44,18,Evening,Z01,Harassment,Medium,5.0,11.63,32.6,Clear,Police Patrol,Under Investigation
+INC00747,2025-05-06,20:27,20,Evening,Z01,Disturbance,Low,2.0,7.39,12.99,Rainy,Mobile App,Resolved
+INC00748,2025-07-07,21:07,21,Evening,Z04,Harassment,High,0.0,8.42,34.31,Clear,Police Patrol,Resolved
+INC00749,2025-03-04,20:59,20,Evening,Z03,Theft,Medium,1.0,2.3,,Foggy,Phone,Under Investigation
+INC00750,2025-11-25,02:47,2,Early Morning,Z01,Traffic,Medium,0.0,,27.56,Rainy,Phone,Under Investigation
+INC00751,2025-11-21,18:48,18,Evening,Z01,Harassment,Low,0.0,7.73,25.05,Rainy,Police Patrol,Pending
+INC00752,2025-06-21,00:47,0,Late Night,Z05,Traffic,Low,2.0,11.21,31.12,Clear,Mobile App,Pending
+INC00753,2025-01-01,04:46,4,Early Morning,Z03,Disturbance,High,0.0,11.0,46.08,Clear,Phone,Under Investigation
+INC00754,2025-03-13,02:27,2,Early Morning,Z02,Disturbance,Low,0.0,2.17,20.67,Foggy,Police Patrol,Under Investigation
+INC00755,2025-08-06,22:18,22,Late Night,Z05,Burglary,Low,4.0,5.02,13.26,Rainy,Mobile App,Resolved
+INC00756,2025-02-12,18:05,18,Evening,Z02,Harassment,Medium,3.0,4.45,19.06,Rainy,Phone,Resolved
+INC00757,2025-08-01,19:47,19,Evening,Z04,Burglary,Medium,1.0,6.7,,,Mobile App,Resolved
+INC00758,2025-02-12,23:25,23,Late Night,Z04,Harassment,Medium,2.0,9.15,24.46,Clear,Phone,Pending
+INC00759,2025-01-02,02:43,2,Early Morning,Z03,Burglary,Medium,2.0,11.31,37.78,Foggy,Mobile App,Under Investigation
+INC00760,2025-12-28,00:45,0,Late Night,Z02,Theft,Medium,5.0,4.19,18.05,Rainy,Mobile App,Under Investigation
+INC00761,2025-03-19,21:09,21,Evening,Z01,Theft,Medium,5.0,1.26,7.26,Rainy,Mobile App,Under Investigation
+INC00762,2025-07-15,04:30,4,Early Morning,Z01,Traffic,Medium,5.0,8.9,21.53,Clear,Mobile App,Resolved
+INC00763,2025-11-19,21:00,21,Evening,Z05,Harassment,Medium,0.0,0.81,30.17,Rainy,Mobile App,Under Investigation
+INC00764,2025-05-11,19:19,19,Evening,Z04,Theft,Low,1.0,,29.14,Foggy,Mobile App,Resolved
+INC00765,2025-02-13,20:52,20,Evening,Z01,Theft,Low,2.0,3.45,19.88,Foggy,Police Patrol,Pending
+INC00766,2025-09-27,20:51,20,Evening,Z04,Disturbance,Low,5.0,4.1,18.2,Rainy,Police Patrol,Resolved
+INC00767,2025-02-03,21:06,21,Evening,Z03,Disturbance,Low,3.0,7.46,17.94,Rainy,Phone,Pending
+INC00768,2025-02-18,03:46,3,Early Morning,Z04,Traffic,Low,5.0,1.88,7.8,Clear,Mobile App,Under Investigation
+INC00769,2025-11-14,22:25,22,Late Night,Z05,Traffic,Medium,1.0,11.58,37.63,Foggy,Police Patrol,Under Investigation
+INC00770,2025-04-30,20:37,20,Evening,Z05,Burglary,Low,1.0,7.65,30.99,Clear,Mobile App,Resolved
+INC00771,2025-07-03,19:16,19,Evening,Z03,Disturbance,High,4.0,6.89,,Rainy,Mobile App,Pending
+INC00772,2025-06-28,21:10,21,Evening,Z01,Traffic,Medium,4.0,8.4,25.16,Rainy,Police Patrol,Under Investigation
+INC00773,2025-07-14,20:18,20,Evening,Z04,Theft,Low,3.0,6.63,18.01,Rainy,Mobile App,Resolved
+INC00774,2025-07-01,23:42,23,Late Night,Z05,Traffic,Low,1.0,0.76,27.24,Foggy,Police Patrol,Under Investigation
+INC00775,2025-10-27,22:03,22,Late Night,Z01,Theft,Medium,4.0,5.63,34.15,Foggy,Phone,Resolved
+INC00776,2025-05-17,23:48,23,Late Night,Z05,Theft,Low,4.0,11.72,23.57,Clear,Phone,Resolved
+INC00777,2025-09-27,23:47,23,Late Night,Z04,Harassment,Medium,2.0,7.99,25.98,Clear,Mobile App,Resolved
+INC00778,2025-07-18,03:33,3,Early Morning,Z03,Traffic,High,,9.66,40.77,Clear,Police Patrol,Pending
+INC00779,2025-03-10,04:45,4,Early Morning,Z05,Harassment,Low,3.0,11.76,40.0,Rainy,Phone,Under Investigation
+INC00780,2025-10-11,22:41,22,Late Night,Z03,Disturbance,Medium,4.0,3.77,21.63,Rainy,Phone,Resolved
+INC00781,2025-07-09,21:19,21,Evening,Z01,Theft,Medium,4.0,4.02,13.08,Clear,Phone,Resolved
+INC00782,2025-08-03,19:04,19,Evening,Z04,Disturbance,High,2.0,8.82,40.72,Rainy,Phone,Resolved
+INC00783,2025-12-24,18:23,18,Evening,Z04,Disturbance,High,0.0,10.55,50.39,Foggy,Phone,Under Investigation
+INC00784,2025-04-26,23:58,23,Late Night,Z02,Theft,Medium,1.0,11.2,37.84,Foggy,Police Patrol,Resolved
+INC00785,2025-02-04,22:04,22,Late Night,Z02,Burglary,Low,1.0,4.61,4.1,Rainy,Phone,Under Investigation
+INC00786,2025-12-19,02:04,2,Early Morning,Z03,Theft,Medium,3.0,7.96,21.8,Rainy,Mobile App,Resolved
+INC00787,2025-06-02,04:08,4,Early Morning,Z05,Harassment,Low,0.0,7.66,27.96,Clear,Police Patrol,Under Investigation
+INC00788,2025-11-16,18:11,18,Evening,Z01,Disturbance,Low,2.0,6.65,18.14,Clear,Mobile App,Pending
+INC00789,2025-02-02,03:03,3,Early Morning,Z04,Theft,Low,1.0,3.4,16.8,Foggy,Mobile App,Resolved
+INC00790,2025-08-06,22:43,22,Late Night,Z03,Disturbance,High,0.0,7.16,33.62,Rainy,Phone,Resolved
+INC00791,2025-07-07,21:39,21,Evening,Z03,Harassment,Low,4.0,3.87,16.93,Clear,Police Patrol,Resolved
+INC00792,2025-05-05,23:54,23,Late Night,Z04,Theft,Low,3.0,11.94,27.15,Rainy,Mobile App,Resolved
+INC00793,2025-04-25,21:59,21,Evening,Z03,Theft,Low,0.0,3.14,28.84,Rainy,Phone,Resolved
+INC00794,2025-07-31,02:23,2,Early Morning,Z04,Traffic,Medium,4.0,2.84,15.23,Clear,Mobile App,Resolved
+INC00795,2025-10-01,02:33,2,Early Morning,Z03,Disturbance,Medium,0.0,11.01,40.12,Foggy,Mobile App,Under Investigation
+INC00796,2025-04-10,21:46,21,Evening,Z05,Harassment,Low,,5.18,24.0,Foggy,Phone,Resolved
+INC00797,2025-04-26,19:19,19,Evening,Z05,Traffic,Medium,3.0,0.89,22.83,Clear,Phone,Under Investigation
+INC00798,2025-05-04,23:26,23,Late Night,Z03,Harassment,Medium,3.0,10.37,37.15,Foggy,Mobile App,Pending
+INC00799,2025-11-05,04:35,4,Early Morning,Z01,Burglary,Medium,5.0,10.34,28.19,Foggy,Police Patrol,Pending
+INC00800,2025-01-24,19:59,19,Evening,Z04,Traffic,Low,3.0,2.48,19.52,Clear,Police Patrol,Under Investigation
+INC00801,2025-07-10,22:17,22,Late Night,Z04,Theft,High,1.0,7.74,46.26,Clear,Mobile App,Resolved
+INC00802,2025-08-24,03:36,3,Early Morning,Z03,Burglary,Low,3.0,0.75,4.06,Rainy,Phone,Resolved
+INC00803,2025-01-21,22:44,22,Late Night,Z05,Traffic,Medium,,9.81,44.16,Clear,Police Patrol,Resolved
+INC00804,2025-05-21,02:54,2,Early Morning,Z01,Theft,Low,5.0,1.08,10.72,Clear,Mobile App,Under Investigation
+INC00805,2025-12-04,19:09,19,Evening,Z01,Traffic,Medium,2.0,1.33,15.94,Clear,Mobile App,Under Investigation
+INC00806,2025-03-25,04:43,4,Early Morning,Z03,Disturbance,Low,4.0,9.78,20.51,Foggy,Mobile App,Under Investigation
+INC00807,2025-04-04,20:03,20,Evening,Z02,Theft,High,5.0,7.58,28.82,Foggy,Mobile App,Under Investigation
+INC00808,2025-05-18,23:02,23,Late Night,Z01,Theft,Medium,1.0,10.62,36.87,Rainy,Police Patrol,Under Investigation
+INC00809,2025-01-01,23:26,23,Late Night,Z01,Burglary,Low,1.0,7.7,5.8,Foggy,Phone,Resolved
+INC00810,2025-11-29,03:26,3,Early Morning,Z02,Harassment,Low,3.0,11.72,27.18,Rainy,Phone,Under Investigation
+INC00811,2025-06-16,23:18,23,Late Night,Z02,Theft,Low,0.0,11.14,33.34,Rainy,Police Patrol,Resolved
+INC00812,2025-06-20,20:37,20,Evening,Z02,Disturbance,Low,0.0,6.23,26.67,Rainy,Mobile App,Under Investigation
+INC00813,2025-01-01,20:27,20,Evening,Z04,Disturbance,Medium,4.0,1.76,11.26,Clear,Mobile App,Pending
+INC00814,2025-10-27,21:53,21,Evening,Z03,Burglary,Low,1.0,1.49,16.05,Rainy,Mobile App,Resolved
+INC00815,2025-12-28,02:37,2,Early Morning,Z01,Theft,Low,4.0,2.19,,Foggy,Mobile App,Pending
+INC00816,2025-11-25,19:45,19,Evening,Z02,Harassment,Low,0.0,5.25,17.03,Rainy,Police Patrol,Resolved
+INC00817,2025-09-14,18:02,18,Evening,Z04,Traffic,Low,1.0,9.94,21.27,Rainy,Police Patrol,Resolved
+INC00818,2025-02-26,19:11,19,Evening,Z01,Traffic,High,3.0,8.11,41.23,Clear,Phone,Under Investigation
+INC00819,2025-08-19,23:15,23,Late Night,Z05,Disturbance,Low,3.0,10.08,30.84,Clear,Phone,Resolved
+INC00820,2025-08-08,00:04,0,Late Night,Z03,Theft,Medium,2.0,2.85,16.16,Clear,Police Patrol,Pending
+INC00821,2025-09-08,05:47,5,Early Morning,Z05,Harassment,Medium,4.0,2.22,12.76,Clear,Police Patrol,Resolved
+INC00822,2025-08-28,20:43,20,Evening,Z03,Theft,Low,,1.63,11.53,Rainy,Mobile App,Under Investigation
+INC00823,2025-11-10,23:29,23,Late Night,Z04,Theft,Medium,4.0,1.33,20.18,Rainy,Mobile App,Under Investigation
+INC00824,2025-09-15,20:15,20,Evening,Z05,Traffic,Low,3.0,3.59,12.01,Foggy,Police Patrol,Under Investigation
+INC00825,2025-07-17,18:25,18,Evening,Z04,Disturbance,Low,3.0,6.17,9.02,Clear,Phone,Pending
+INC00826,2025-01-06,20:45,20,Evening,Z02,Traffic,Low,0.0,1.82,13.69,Clear,Mobile App,Resolved
+INC00827,2025-11-09,21:39,21,Evening,Z05,Burglary,Medium,4.0,3.37,26.07,Foggy,Mobile App,Resolved
+INC00828,2025-10-23,20:58,20,Evening,Z02,Theft,Medium,4.0,5.67,24.38,Clear,Phone,Under Investigation
+INC00829,2025-01-14,19:31,19,Evening,Z05,Theft,Low,5.0,4.24,8.6,Foggy,Mobile App,Resolved
+INC00830,2025-07-26,20:20,20,Evening,Z01,Disturbance,Medium,1.0,0.9,,Clear,Police Patrol,Resolved
+INC00831,2025-10-13,22:17,22,Late Night,Z04,Theft,Low,3.0,2.84,16.45,Clear,Phone,Under Investigation
+INC00832,2025-11-10,23:04,23,Late Night,Z04,Burglary,Low,3.0,3.54,12.74,Foggy,Mobile App,Resolved
+INC00833,2025-03-27,18:33,18,Evening,Z05,Disturbance,Medium,1.0,3.51,27.11,Rainy,Phone,Under Investigation
+INC00834,2025-10-05,19:43,19,Evening,Z04,Disturbance,Medium,2.0,6.26,25.32,Rainy,Mobile App,Resolved
+INC00835,2025-10-24,22:38,22,Late Night,Z04,Theft,Medium,4.0,9.01,34.34,Clear,Phone,Under Investigation
+INC00836,2025-10-14,03:16,3,Early Morning,Z05,Theft,Medium,0.0,5.64,38.8,Clear,Phone,Resolved
+INC00837,2025-03-27,21:16,21,Evening,Z05,Theft,Medium,5.0,9.8,38.38,Rainy,Mobile App,Resolved
+INC00838,2025-05-19,23:56,23,Late Night,Z04,Traffic,High,2.0,10.26,40.63,Clear,Mobile App,Under Investigation
+INC00839,2025-05-10,21:18,21,Evening,Z05,Burglary,High,3.0,9.08,46.38,Rainy,Police Patrol,Resolved
+INC00840,2025-01-30,20:55,20,Evening,Z02,Disturbance,Medium,,2.15,10.82,Rainy,Phone,Under Investigation
+INC00841,2025-03-01,00:48,0,Late Night,Z05,Burglary,High,0.0,6.8,30.78,Foggy,Police Patrol,Pending
+INC00842,2025-06-07,18:48,18,Evening,Z03,Theft,Medium,2.0,9.31,,Rainy,Police Patrol,Under Investigation
+INC00843,2025-05-22,19:44,19,Evening,Z04,Theft,High,5.0,3.44,27.29,Rainy,Mobile App,Pending
+INC00844,2025-11-26,05:29,5,Early Morning,Z01,Theft,Low,3.0,9.73,28.97,Foggy,Police Patrol,Under Investigation
+INC00845,2025-05-22,02:28,2,Early Morning,Z04,Burglary,Medium,2.0,5.76,19.29,Rainy,Phone,Resolved
+INC00846,2025-03-07,21:20,21,Evening,Z02,Theft,Low,1.0,11.47,39.35,Clear,Mobile App,Resolved
+INC00847,2025-08-17,23:43,23,Late Night,Z03,Theft,Low,4.0,0.91,5.58,Foggy,Phone,Resolved
+INC00848,2025-12-18,23:23,23,Late Night,Z01,Theft,Medium,5.0,9.28,34.78,Clear,Police Patrol,Pending
+INC00849,2025-12-08,23:07,23,Late Night,Z05,Disturbance,Low,0.0,2.62,7.94,Clear,Phone,Resolved
+INC00850,2025-02-21,22:56,22,Late Night,Z01,Burglary,Medium,2.0,11.82,30.07,Rainy,Mobile App,Resolved
+INC00851,2025-01-12,01:02,1,Late Night,Z01,Disturbance,Low,2.0,8.04,21.79,Foggy,Police Patrol,Under Investigation
+INC00852,2025-04-03,20:18,20,Evening,Z05,Theft,Low,1.0,5.09,24.67,Rainy,Police Patrol,Resolved
+INC00853,2025-03-21,21:05,21,Evening,Z01,Traffic,Medium,1.0,1.78,13.65,Clear,Mobile App,Resolved
+INC00854,2025-05-11,20:57,20,Evening,Z03,Traffic,Low,4.0,9.14,22.78,Foggy,Mobile App,Resolved
+INC00855,2025-08-18,22:01,22,Late Night,Z03,Disturbance,Medium,,2.79,20.23,Foggy,Mobile App,Under Investigation
+INC00856,2025-08-14,02:13,2,Early Morning,Z05,Harassment,Low,5.0,11.38,34.14,Foggy,Phone,Resolved
+INC00857,2025-02-14,23:58,23,Late Night,Z03,Harassment,Medium,1.0,9.14,21.25,Foggy,Police Patrol,Resolved
+INC00858,2025-01-04,01:31,1,Late Night,Z02,Harassment,Medium,5.0,9.17,32.29,Foggy,Mobile App,Resolved
+INC00859,2025-01-29,21:46,21,Evening,Z02,Theft,Low,5.0,7.11,20.97,Rainy,Phone,Resolved
+INC00860,2025-07-17,22:59,22,Late Night,Z01,Traffic,Low,0.0,11.76,30.76,Foggy,Phone,Resolved
+INC00861,2025-07-12,02:40,2,Early Morning,Z03,Traffic,Low,1.0,3.8,11.86,Rainy,Mobile App,Pending
+INC00862,2025-07-17,23:42,23,Late Night,Z04,Harassment,Medium,2.0,2.51,18.15,Clear,Mobile App,Resolved
+INC00863,2025-01-02,19:18,19,Evening,Z05,Burglary,Medium,0.0,4.49,33.26,Rainy,Phone,Resolved
+INC00864,2025-09-21,20:28,20,Evening,Z01,Theft,Medium,0.0,7.53,27.48,Clear,Mobile App,Under Investigation
+INC00865,2025-10-24,23:42,23,Late Night,Z03,Traffic,Medium,5.0,10.76,32.07,Foggy,Police Patrol,Resolved
+INC00866,2025-06-19,19:30,19,Evening,Z01,Traffic,Low,5.0,8.93,13.18,Foggy,Mobile App,Resolved
+INC00867,2025-06-26,20:14,20,Evening,Z02,Harassment,Low,4.0,8.04,,Foggy,Police Patrol,Pending
+INC00868,2025-06-26,22:31,22,Late Night,Z01,Harassment,High,2.0,5.53,145.9,Rainy,Phone,Pending
+INC00869,2025-03-30,23:05,23,Late Night,Z04,Harassment,High,0.0,4.62,,Rainy,Phone,Resolved
+INC00870,2025-11-13,19:50,19,Evening,Z04,Theft,High,4.0,7.5,29.5,Foggy,Police Patrol,Resolved
+INC00871,2025-07-20,20:14,20,Evening,Z03,Theft,High,1.0,7.29,38.45,Rainy,Phone,Resolved
+INC00872,2025-02-10,04:00,4,Early Morning,Z03,Traffic,High,5.0,4.11,13.32,Foggy,Police Patrol,Under Investigation
+INC00873,2025-04-08,20:25,20,Evening,Z05,Traffic,Low,5.0,1.44,8.02,,Phone,Resolved
+INC00874,2025-11-01,22:27,22,Late Night,Z05,Theft,Medium,4.0,11.03,32.48,Foggy,Police Patrol,Pending
+INC00875,2025-07-27,00:00,0,Late Night,Z05,Disturbance,Medium,3.0,11.29,43.09,Foggy,Phone,Under Investigation
+INC00876,2025-02-10,18:12,18,Evening,Z01,Traffic,Medium,2.0,2.06,19.76,Clear,Phone,Under Investigation
+INC00877,2025-11-13,20:22,20,Evening,Z02,Theft,Medium,0.0,4.33,22.66,Clear,Mobile App,Under Investigation
+INC00878,2025-10-19,19:08,19,Evening,Z02,Disturbance,Medium,4.0,10.37,30.93,Foggy,Police Patrol,Resolved
+INC00879,2025-02-28,00:40,0,Late Night,Z01,Disturbance,Medium,5.0,4.61,5.94,Clear,Mobile App,Resolved
+INC00880,2025-04-19,20:22,20,Evening,Z03,Disturbance,Medium,5.0,5.58,11.56,Rainy,Mobile App,Resolved
+INC00881,2025-11-01,22:12,22,Late Night,Z01,Traffic,Low,4.0,10.92,25.6,Clear,Mobile App,Resolved
+INC00882,2025-10-05,22:34,22,Late Night,Z02,Burglary,Medium,5.0,5.93,14.65,Foggy,Mobile App,Resolved
+INC00883,2025-05-11,01:02,1,Late Night,Z02,Disturbance,Medium,5.0,6.3,25.72,Rainy,Police Patrol,Resolved
+INC00884,2025-01-02,18:36,18,Evening,Z05,Burglary,High,4.0,7.15,32.22,Foggy,Police Patrol,Resolved
+INC00885,2025-08-13,18:15,18,Evening,Z03,Burglary,Low,2.0,5.84,25.34,Clear,Mobile App,Resolved
+INC00886,2025-04-15,22:40,22,Late Night,Z05,Burglary,Low,5.0,5.14,17.91,Rainy,Mobile App,Pending
+INC00887,2025-03-03,21:35,21,Evening,Z02,Burglary,Medium,4.0,5.4,22.14,Clear,Police Patrol,Resolved
+INC00888,2025-01-30,19:00,19,Evening,Z01,Burglary,High,4.0,9.26,42.4,Rainy,Phone,Under Investigation
+INC00889,2025-05-05,23:02,23,Late Night,Z04,Harassment,Low,2.0,3.16,11.17,Rainy,Police Patrol,Resolved
+INC00890,2025-08-18,19:32,19,Evening,Z05,Theft,Medium,0.0,8.86,42.02,Rainy,Mobile App,Resolved
+INC00891,2025-10-19,20:54,20,Evening,Z01,Theft,Low,3.0,2.19,3.67,Rainy,Mobile App,Pending
+INC00892,2025-12-08,21:10,21,Evening,Z05,Disturbance,Medium,2.0,4.8,34.22,Foggy,Police Patrol,Resolved
+INC00893,2025-08-03,20:17,20,Evening,Z01,Harassment,Low,2.0,5.2,17.37,Foggy,Phone,Under Investigation
+INC00894,2025-09-23,00:19,0,Late Night,Z02,Theft,Medium,2.0,2.63,20.63,Clear,Phone,Pending
+INC00895,2025-04-08,18:54,18,Evening,Z03,Harassment,High,2.0,6.18,29.72,,Police Patrol,Under Investigation
+INC00896,2025-03-27,18:55,18,Evening,Z05,Theft,Medium,4.0,0.98,27.3,Rainy,Police Patrol,Resolved
+INC00897,2025-07-04,20:48,20,Evening,Z01,Harassment,Low,2.0,0.8,10.36,Rainy,Mobile App,Resolved
+INC00898,2025-04-29,03:30,3,Early Morning,Z04,Disturbance,Low,2.0,6.53,10.35,Foggy,Phone,Pending
+INC00899,2025-07-16,21:25,21,Evening,Z05,Disturbance,Medium,5.0,2.63,23.75,Foggy,Phone,Resolved
+INC00900,2025-12-29,22:26,22,Late Night,Z02,Traffic,High,5.0,7.62,29.09,Rainy,Mobile App,Under Investigation
+INC00901,2025-03-18,21:57,21,Evening,Z01,Harassment,Medium,4.0,2.21,19.45,Foggy,Phone,Resolved
+INC00902,2025-11-11,18:19,18,Evening,Z04,Traffic,Low,1.0,9.59,37.42,Clear,Mobile App,Under Investigation
+INC00903,2025-05-04,02:39,2,Early Morning,Z03,Disturbance,Low,5.0,1.33,8.13,Clear,Phone,Resolved
+INC00904,2025-06-13,00:49,0,Late Night,Z05,Theft,Medium,4.0,9.19,35.58,Clear,Police Patrol,Under Investigation
+INC00905,2025-01-14,19:32,19,Evening,Z05,Burglary,Low,0.0,3.58,19.25,,Mobile App,Resolved
+INC00906,2025-02-15,23:28,23,Late Night,Z02,Traffic,Medium,5.0,3.4,21.02,Rainy,Mobile App,Under Investigation
+INC00907,2025-01-11,20:44,20,Evening,Z04,Burglary,Medium,4.0,8.09,22.2,Rainy,Phone,Resolved
+INC00908,2025-10-27,21:35,21,Evening,Z04,Disturbance,Medium,4.0,11.33,31.37,Rainy,Phone,Resolved
+INC00909,2025-10-11,18:38,18,Evening,Z02,Burglary,Medium,3.0,0.6,6.86,Foggy,Phone,Resolved
+INC00910,2025-02-13,18:18,18,Evening,Z01,Traffic,Low,2.0,5.85,10.83,Clear,Mobile App,Pending
+INC00911,2025-03-16,21:26,21,Evening,Z03,Harassment,Medium,4.0,1.75,14.37,Foggy,Police Patrol,Resolved
+INC00912,2025-10-23,20:01,20,Evening,Z05,Burglary,Low,3.0,2.28,16.63,Rainy,Phone,Resolved
+INC00913,2025-01-01,02:53,2,Early Morning,Z03,Traffic,Medium,1.0,7.5,25.14,Rainy,Police Patrol,Resolved
+INC00914,2025-10-08,00:53,0,Late Night,Z01,Harassment,Low,2.0,8.4,29.24,Clear,Police Patrol,Resolved
+INC00915,2025-11-27,18:06,18,Evening,Z01,Traffic,High,4.0,4.08,18.74,Rainy,Police Patrol,Resolved
+INC00916,2025-05-10,04:38,4,Early Morning,Z01,Traffic,High,0.0,8.99,36.68,Clear,Phone,Under Investigation
+INC00917,2025-08-24,19:05,19,Evening,Z05,Burglary,Low,0.0,10.36,32.25,Rainy,Phone,Under Investigation
+INC00918,2025-02-03,18:51,18,Evening,Z05,Theft,Low,1.0,1.5,23.52,,Phone,Resolved
+INC00919,2025-03-28,21:06,21,Evening,Z03,Disturbance,Medium,4.0,8.34,26.7,Rainy,Mobile App,Under Investigation
+INC00920,2025-12-18,21:37,21,Evening,Z03,Disturbance,Low,0.0,6.69,29.7,Clear,Mobile App,Under Investigation
+INC00921,2025-03-18,23:52,23,Late Night,Z05,Theft,Medium,2.0,2.67,24.12,Foggy,Police Patrol,Resolved
+INC00922,2025-04-11,21:39,21,Evening,Z05,Burglary,Low,0.0,7.84,31.18,Foggy,Phone,Under Investigation
+INC00923,2025-06-23,22:53,22,Late Night,Z05,Traffic,Low,,2.94,13.67,Rainy,Mobile App,Under Investigation
+INC00924,2025-08-22,00:01,0,Late Night,Z03,Traffic,Low,2.0,4.01,14.65,Clear,Police Patrol,Under Investigation
+INC00925,2025-03-26,23:01,23,Late Night,Z03,Theft,Medium,4.0,0.67,5.06,Clear,Police Patrol,Under Investigation
+INC00926,2025-04-26,23:20,23,Late Night,Z03,Traffic,Medium,5.0,5.16,24.34,Clear,Police Patrol,Resolved
+INC00927,2025-08-11,02:46,2,Early Morning,Z02,Traffic,Low,1.0,7.87,27.01,Clear,Police Patrol,Under Investigation
+INC00928,2025-08-14,20:31,20,Evening,Z02,Harassment,Medium,3.0,2.99,10.98,Rainy,Mobile App,Pending
+INC00929,2025-11-02,21:27,21,Evening,Z01,Traffic,Low,,2.83,12.26,Rainy,Police Patrol,Under Investigation
+INC00930,2025-12-02,03:12,3,Early Morning,Z04,Harassment,Low,4.0,2.95,6.91,Rainy,Mobile App,Resolved
+INC00931,2025-11-08,20:54,20,Evening,Z01,Disturbance,Low,5.0,4.42,,Rainy,Mobile App,Under Investigation
+INC00932,2025-06-05,22:35,22,Late Night,Z05,Theft,Medium,0.0,2.13,24.93,Clear,Phone,Resolved
+INC00933,2025-10-07,03:30,3,Early Morning,Z01,Burglary,Low,4.0,1.72,7.36,Clear,Phone,Resolved
+INC00934,2025-03-05,21:59,21,Evening,Z01,Harassment,Medium,1.0,11.64,33.93,Clear,Mobile App,Resolved
+INC00935,2025-08-13,21:53,21,Evening,Z03,Harassment,High,3.0,8.37,31.04,Rainy,Mobile App,Resolved
+INC00936,2025-07-16,21:57,21,Evening,Z04,Traffic,Medium,4.0,7.43,23.74,Rainy,Police Patrol,Pending
+INC00937,2025-10-21,22:13,22,Late Night,Z04,Theft,Medium,4.0,2.45,13.81,Rainy,Phone,Under Investigation
+INC00938,2025-02-02,01:59,1,Late Night,Z01,Traffic,Low,2.0,11.38,32.71,,Police Patrol,Resolved
+INC00939,2025-10-29,22:29,22,Late Night,Z04,Traffic,Low,4.0,5.39,15.89,Clear,Phone,Resolved
+INC00940,2025-11-28,22:48,22,Late Night,Z01,Harassment,Low,3.0,1.81,4.67,Rainy,Mobile App,Under Investigation
+INC00941,2025-09-17,03:35,3,Early Morning,Z04,Disturbance,Medium,4.0,10.55,29.85,Foggy,Phone,Resolved
+INC00942,2025-11-19,20:21,20,Evening,Z04,Traffic,High,5.0,7.94,29.52,Foggy,Phone,Resolved
+INC00943,2025-08-03,18:14,18,Evening,Z05,Traffic,Medium,1.0,7.68,31.93,,Police Patrol,Pending
+INC00944,2025-06-24,23:13,23,Late Night,Z04,Harassment,High,1.0,1.99,32.52,Foggy,Mobile App,Resolved
+INC00945,2025-04-12,23:32,23,Late Night,Z04,Theft,Medium,5.0,,,Rainy,Police Patrol,Resolved
+INC00946,2025-08-16,20:19,20,Evening,Z02,Theft,Medium,1.0,11.09,38.22,Rainy,Mobile App,Under Investigation
+INC00947,2025-08-01,03:36,3,Early Morning,Z02,Harassment,Medium,2.0,5.46,24.41,Foggy,Phone,Resolved
+INC00948,2025-05-24,00:39,0,Late Night,Z02,Traffic,Medium,2.0,10.12,27.32,Clear,Mobile App,Pending
+INC00949,2025-09-08,21:19,21,Evening,Z04,Traffic,High,0.0,1.89,21.13,Clear,Phone,Under Investigation
+INC00950,2025-03-19,02:37,2,Early Morning,Z03,Traffic,Low,4.0,,15.05,Rainy,Mobile App,Resolved
+INC00951,2025-09-19,03:14,3,Early Morning,Z01,Traffic,Low,5.0,5.03,17.36,Rainy,Mobile App,Resolved
+INC00952,2025-06-11,20:00,20,Evening,Z01,Theft,High,0.0,8.48,35.27,Rainy,Mobile App,Under Investigation
+INC00953,2025-05-29,00:59,0,Late Night,Z03,Harassment,Low,5.0,4.47,14.85,Rainy,Police Patrol,Resolved
+INC00954,2025-08-20,21:35,21,Evening,Z02,Traffic,High,5.0,10.35,26.9,Foggy,Phone,Resolved
+INC00955,2025-05-14,18:37,18,Evening,Z05,Traffic,Low,1.0,9.6,34.28,Clear,Police Patrol,Resolved
+INC00956,2025-04-10,21:05,21,Evening,Z03,Theft,Low,1.0,7.72,26.45,Foggy,Phone,Under Investigation
+INC00957,2025-10-20,02:21,2,Early Morning,Z03,Theft,Low,5.0,6.47,13.08,Clear,Phone,Resolved
+INC00958,2025-09-10,20:45,20,Evening,Z04,Disturbance,High,5.0,6.26,31.1,Foggy,Mobile App,Resolved
+INC00959,2025-07-22,18:38,18,Evening,Z04,Burglary,Low,4.0,1.0,14.97,Foggy,Phone,Resolved
+INC00960,2025-11-06,18:45,18,Evening,Z03,Traffic,Medium,0.0,8.61,34.67,Foggy,Phone,Resolved
+INC00961,2025-09-28,20:59,20,Evening,Z01,Disturbance,Medium,2.0,0.7,15.3,Foggy,Phone,Under Investigation
+INC00962,2025-02-22,18:19,18,Evening,Z05,Burglary,Low,3.0,5.72,26.07,Foggy,Police Patrol,Under Investigation
+INC00963,2025-05-12,05:49,5,Early Morning,Z05,Theft,Low,3.0,3.9,25.88,Clear,Mobile App,Under Investigation
+INC00964,2025-09-05,00:28,0,Late Night,Z01,Harassment,High,5.0,7.92,26.25,Rainy,Phone,Under Investigation
+INC00965,2025-06-23,00:20,0,Late Night,Z04,Theft,Medium,5.0,11.81,36.35,Clear,Phone,Resolved
+INC00966,2025-02-24,18:26,18,Evening,Z01,Traffic,Medium,4.0,5.49,23.73,Clear,Mobile App,Resolved
+INC00967,2025-09-29,23:56,23,Late Night,Z01,Burglary,Medium,5.0,0.74,2.68,Clear,Phone,Under Investigation
+INC00968,2025-06-21,00:34,0,Late Night,Z01,Burglary,Medium,2.0,6.52,,Rainy,Phone,Under Investigation
+INC00969,2025-08-13,01:57,1,Late Night,Z02,Harassment,Low,1.0,2.09,8.86,Rainy,Police Patrol,Under Investigation
+INC00970,2025-09-29,20:31,20,Evening,Z03,Theft,Medium,3.0,4.21,11.37,Clear,Mobile App,Under Investigation
+INC00971,2025-08-21,20:00,20,Evening,Z02,Theft,Low,1.0,9.97,30.12,Clear,Mobile App,Pending
+INC00972,2025-07-15,04:01,4,Early Morning,Z01,Theft,Medium,2.0,10.69,33.21,Foggy,Mobile App,Under Investigation
+INC00973,2025-03-22,18:30,18,Evening,Z03,Burglary,Low,3.0,4.55,18.89,Clear,Police Patrol,Pending
+INC00974,2025-06-25,05:27,5,Early Morning,Z05,Theft,Low,1.0,11.03,35.83,Rainy,Phone,Under Investigation
+INC00975,2025-04-18,22:10,22,Late Night,Z01,Theft,Medium,2.0,9.27,31.04,Foggy,Mobile App,Resolved
+INC00976,2025-12-30,21:44,21,Evening,Z01,Disturbance,Low,2.0,2.53,13.13,Rainy,Phone,Under Investigation
+INC00977,2025-01-16,00:17,0,Late Night,Z01,Theft,Low,3.0,8.48,20.52,Foggy,Police Patrol,Resolved
+INC00978,2025-08-19,05:51,5,Early Morning,Z05,Disturbance,Low,4.0,5.87,19.31,Clear,Phone,Pending
+INC00979,2025-07-20,18:52,18,Evening,Z04,Burglary,Low,4.0,8.56,22.1,Clear,Phone,Resolved
+INC00980,2025-04-09,19:31,19,Evening,Z02,Burglary,Medium,4.0,4.57,21.81,Foggy,Phone,Resolved
+INC00981,2025-02-26,19:03,19,Evening,Z02,Theft,Low,3.0,7.76,19.95,Clear,Mobile App,Resolved
+INC00982,2025-10-26,02:15,2,Early Morning,Z02,Traffic,Medium,0.0,5.46,24.1,Foggy,Phone,Pending
+INC00983,2025-07-21,20:08,20,Evening,Z04,Burglary,Medium,4.0,1.57,14.26,Rainy,Phone,Resolved
+INC00984,2025-02-21,21:52,21,Evening,Z04,Harassment,Low,1.0,5.01,18.08,Clear,Mobile App,Pending
+INC00985,2025-05-05,19:40,19,Evening,Z03,Traffic,High,0.0,10.4,34.43,Foggy,Phone,Resolved
+INC00986,2025-07-01,18:23,18,Evening,Z04,Theft,Low,4.0,11.58,28.47,Clear,Phone,Under Investigation
+INC00987,2025-06-09,21:55,21,Evening,Z05,Theft,Low,4.0,8.96,25.57,Rainy,Phone,Under Investigation
+INC00988,2025-12-01,22:40,22,Late Night,Z03,Disturbance,Low,3.0,3.59,13.0,Clear,Police Patrol,Under Investigation
+INC00989,2025-10-15,23:13,23,Late Night,Z05,Disturbance,Medium,5.0,6.44,19.84,Clear,Police Patrol,Resolved
+INC00990,2025-06-09,22:07,22,Late Night,Z01,Harassment,Low,4.0,3.45,5.03,Clear,Phone,Resolved
+INC00991,2025-11-05,21:30,21,Evening,Z04,Harassment,Medium,3.0,2.86,29.89,Rainy,Mobile App,Resolved
+INC00992,2025-09-02,21:18,21,Evening,Z04,Disturbance,Low,1.0,4.67,8.3,Rainy,Police Patrol,Resolved
+INC00993,2025-11-28,01:10,1,Late Night,Z04,Theft,Low,4.0,2.15,11.35,Foggy,Phone,Pending
+INC00994,2025-05-18,01:41,1,Late Night,Z05,Disturbance,Medium,,3.62,20.01,Rainy,Police Patrol,Resolved
+INC00995,2025-06-12,00:45,0,Late Night,Z03,Disturbance,Low,1.0,10.08,31.72,Clear,Phone,Resolved
+INC00996,2025-10-16,19:26,19,Evening,Z04,Burglary,High,1.0,11.14,40.14,Rainy,Police Patrol,Resolved
+INC00997,2025-07-30,21:48,21,Evening,Z02,Disturbance,Low,2.0,2.64,5.59,Clear,Police Patrol,Resolved
+INC00998,2025-03-07,20:44,20,Evening,Z03,Traffic,Low,5.0,1.09,10.8,,Phone,Under Investigation
+INC00999,2025-10-26,02:17,2,Early Morning,Z05,Harassment,Medium,1.0,0.7,19.16,Rainy,Mobile App,Pending
+INC01000,2025-10-09,22:58,22,Late Night,Z05,Harassment,Low,3.0,4.53,19.51,Rainy,Mobile App,Resolved
+INC01001,2025-06-07,00:46,0,Late Night,Z05,Harassment,Low,0.0,0.84,13.58,Foggy,Police Patrol,Resolved
+INC01002,2025-10-23,19:53,19,Evening,Z05,Harassment,Low,3.0,5.75,22.11,Foggy,Phone,Pending
+INC01003,2025-01-27,23:50,23,Late Night,Z05,Disturbance,Low,0.0,2.35,20.62,Clear,Phone,Under Investigation
+INC01004,2025-10-16,04:16,4,Early Morning,Z01,Disturbance,High,2.0,6.64,19.35,Rainy,Police Patrol,Resolved
+INC01005,2025-04-27,22:44,22,Late Night,Z02,Traffic,Medium,5.0,8.99,21.9,Foggy,Phone,Under Investigation
+INC01006,2025-11-02,19:55,19,Evening,Z01,Theft,High,5.0,1.02,9.91,Rainy,Mobile App,Resolved
+INC01007,2025-09-14,20:51,20,Evening,Z02,Theft,Low,3.0,6.01,13.24,Rainy,Police Patrol,Resolved
+INC01008,2025-03-03,23:52,23,Late Night,Z04,Disturbance,Low,5.0,5.02,19.99,Clear,Police Patrol,Resolved
+INC01009,2025-04-17,20:50,20,Evening,Z04,Disturbance,High,0.0,10.63,42.79,Foggy,Mobile App,Resolved
+INC01010,2025-07-29,18:30,18,Evening,Z01,Traffic,Low,1.0,8.26,29.57,Foggy,Police Patrol,Resolved
+INC01011,2025-06-15,18:58,18,Evening,Z04,Traffic,High,0.0,9.08,37.1,Clear,Mobile App,Under Investigation
+INC01012,2025-04-21,19:27,19,Evening,Z03,Traffic,High,5.0,10.12,41.95,Clear,Mobile App,Under Investigation
+INC01013,2025-03-02,03:01,3,Early Morning,Z02,Traffic,Low,3.0,10.12,22.32,Foggy,Phone,Resolved
+INC01014,2025-11-16,23:48,23,Late Night,Z05,Burglary,Medium,2.0,1.79,24.07,Clear,Mobile App,Pending
+INC01015,2025-05-19,22:58,22,Late Night,Z02,Disturbance,Low,4.0,10.2,34.09,Foggy,Phone,Resolved
+INC01016,2025-09-23,18:38,18,Evening,Z05,Theft,Medium,3.0,10.51,,Rainy,Police Patrol,Under Investigation
+INC01017,2025-06-22,05:41,5,Early Morning,Z03,Harassment,Medium,5.0,6.12,,Clear,Phone,Resolved
+INC01018,2025-03-18,01:05,1,Late Night,Z05,Theft,Low,1.0,11.62,,Clear,Phone,Pending
+INC01019,2025-12-01,19:47,19,Evening,Z03,Disturbance,Low,2.0,9.15,25.99,Rainy,Police Patrol,Resolved
+INC01020,2025-02-01,21:50,21,Evening,Z01,Theft,Medium,2.0,8.32,24.28,Rainy,Police Patrol,Resolved
+INC01021,2025-07-27,20:14,20,Evening,Z05,Disturbance,Low,4.0,0.94,10.23,Foggy,Police Patrol,Pending
+INC01022,2025-12-17,20:30,20,Evening,Z05,Traffic,Low,0.0,3.77,26.8,Foggy,Mobile App,Under Investigation
+INC01023,2025-04-04,19:12,19,Evening,Z05,Burglary,Medium,4.0,3.63,,Clear,Mobile App,Pending
+INC01024,2025-10-23,22:01,22,Late Night,Z02,Theft,Low,4.0,10.36,21.58,Foggy,Mobile App,Resolved
+INC01025,2025-07-14,20:34,20,Evening,Z03,Disturbance,Low,4.0,9.93,,Rainy,Mobile App,Resolved
+INC01026,2025-02-05,23:44,23,Late Night,Z02,Traffic,Low,3.0,4.33,15.36,Rainy,Police Patrol,Under Investigation
+INC01027,2025-01-21,22:25,22,Late Night,Z01,Traffic,Low,3.0,10.05,19.84,Foggy,Police Patrol,Under Investigation
+INC01028,2025-03-23,22:23,22,Late Night,Z02,Theft,Medium,3.0,10.19,25.81,Foggy,Mobile App,Under Investigation
+INC01029,2025-05-03,21:21,21,Evening,Z05,Harassment,Medium,0.0,6.89,33.26,Foggy,Phone,Under Investigation
+INC01030,2025-02-22,20:27,20,Evening,Z01,Theft,High,2.0,4.96,16.67,Foggy,Police Patrol,Pending
+INC01031,2025-12-19,23:31,23,Late Night,Z04,Harassment,Low,2.0,4.72,30.02,Clear,Police Patrol,Resolved
+INC01032,2025-04-07,21:17,21,Evening,Z02,Theft,Medium,1.0,10.68,36.84,Clear,Police Patrol,Pending
+INC01033,2025-12-02,18:20,18,Evening,Z03,Burglary,Low,5.0,2.08,6.13,Foggy,Mobile App,Pending
+INC01034,2025-08-28,23:46,23,Late Night,Z04,Disturbance,Low,4.0,11.72,,Clear,Phone,Resolved
+INC01035,2025-12-19,20:28,20,Evening,Z05,Harassment,Medium,0.0,8.68,42.39,Foggy,Mobile App,Resolved
+INC01036,2025-05-09,21:04,21,Evening,Z02,Theft,Low,2.0,7.11,21.06,Clear,Phone,Resolved
+INC01037,2025-03-24,20:53,20,Evening,Z02,Disturbance,Low,1.0,10.49,34.96,Clear,Police Patrol,Resolved
+INC01038,2025-11-11,19:06,19,Evening,Z02,Traffic,Low,4.0,10.29,22.25,Rainy,Phone,Resolved
+INC01039,2025-05-22,20:47,20,Evening,Z05,Burglary,High,2.0,5.13,39.17,Clear,Mobile App,Resolved
+INC01040,2025-07-10,18:14,18,Evening,Z01,Harassment,Medium,1.0,10.36,28.53,Rainy,Mobile App,Resolved
+INC01041,2025-10-12,19:46,19,Evening,Z02,Traffic,Medium,0.0,9.73,,Rainy,Mobile App,Resolved
+INC01042,2025-02-18,22:40,22,Late Night,Z04,Burglary,High,3.0,11.4,46.23,Foggy,Phone,Resolved
+INC01043,2025-04-27,22:05,22,Late Night,Z03,Harassment,Low,,3.24,19.76,Foggy,Police Patrol,Resolved
+INC01044,2025-08-22,22:32,22,Late Night,Z04,Disturbance,Low,4.0,11.69,29.12,Foggy,Mobile App,Under Investigation
+INC01045,2025-12-05,22:19,22,Late Night,Z05,Theft,Medium,2.0,4.94,24.84,Foggy,Phone,Resolved
+INC01046,2025-12-30,20:29,20,Evening,Z03,Traffic,Low,4.0,10.56,29.3,Foggy,Phone,Under Investigation
+INC01047,2025-09-02,00:52,0,Late Night,Z05,Traffic,Low,1.0,7.12,38.31,Clear,Police Patrol,Pending
+INC01048,2025-07-26,20:00,20,Evening,Z01,Disturbance,High,0.0,5.05,28.74,Foggy,Police Patrol,Under Investigation
+INC01049,2025-04-15,18:34,18,Evening,Z04,Theft,Low,1.0,1.16,5.36,Foggy,Police Patrol,Resolved
+INC01050,2025-07-07,21:09,21,Evening,Z04,Traffic,High,1.0,0.91,23.71,Foggy,Phone,Resolved
+INC01051,2025-09-20,18:00,18,Evening,Z03,Theft,Medium,0.0,8.74,31.5,Clear,Police Patrol,Under Investigation
+INC01052,2025-08-18,18:01,18,Evening,Z03,Harassment,Medium,0.0,0.53,15.01,Clear,Mobile App,Resolved
+INC01053,2025-04-24,20:11,20,Evening,Z03,Burglary,Low,5.0,2.05,9.15,Rainy,Mobile App,Resolved
+INC01054,2025-03-01,00:31,0,Late Night,Z03,Traffic,Low,2.0,8.11,23.99,Foggy,Police Patrol,Resolved
+INC01055,2025-01-17,21:33,21,Evening,Z04,Burglary,Medium,5.0,1.8,16.38,Rainy,Police Patrol,Resolved
+INC01056,2025-06-27,21:18,21,Evening,Z05,Traffic,Low,0.0,4.74,21.16,Rainy,Mobile App,Under Investigation
+INC01057,2025-07-15,03:04,3,Early Morning,Z01,Harassment,Low,0.0,1.47,20.91,Clear,Phone,Resolved
+INC01058,2025-04-22,21:17,21,Evening,Z02,Disturbance,Low,1.0,5.53,19.4,Clear,Police Patrol,Under Investigation
+INC01059,2025-09-28,21:55,21,Evening,Z01,Burglary,Low,0.0,6.72,28.61,Foggy,Mobile App,Resolved
+INC01060,2025-05-27,20:28,20,Evening,Z04,Theft,Low,1.0,6.84,27.69,Clear,Police Patrol,Resolved
+INC01061,2025-08-31,00:19,0,Late Night,Z02,Theft,Low,3.0,8.29,19.61,Foggy,Police Patrol,Resolved
+INC01062,2025-05-29,23:17,23,Late Night,Z03,Theft,Medium,3.0,4.54,33.43,Clear,Mobile App,Resolved
+INC01063,2025-04-11,01:35,1,Late Night,Z01,Disturbance,Low,4.0,8.88,26.57,Rainy,Police Patrol,Resolved
+INC01064,2025-09-30,00:10,0,Late Night,Z02,Harassment,Medium,2.0,2.54,,Rainy,Phone,Resolved
+INC01065,2025-02-05,01:35,1,Late Night,Z02,Disturbance,Low,0.0,1.13,18.32,Foggy,Phone,Under Investigation
+INC01066,2025-04-05,19:19,19,Evening,Z05,Traffic,Low,5.0,2.98,15.19,Foggy,Phone,Resolved
+INC01067,2025-01-30,22:46,22,Late Night,Z03,Traffic,Low,4.0,1.36,12.33,Foggy,Police Patrol,Resolved
+INC01068,2025-01-20,20:33,20,Evening,Z02,Harassment,Medium,5.0,10.58,37.65,Clear,Phone,Resolved
+INC01069,2025-02-14,04:34,4,Early Morning,Z03,Theft,Low,3.0,3.03,13.91,Rainy,Mobile App,Resolved
+INC01070,2025-02-21,21:24,21,Evening,Z05,Burglary,Low,4.0,3.1,18.47,Foggy,Police Patrol,Resolved
+INC01071,2025-11-28,20:30,20,Evening,Z05,Theft,Medium,0.0,6.4,25.03,Foggy,Police Patrol,Resolved
+INC01072,2025-12-09,02:22,2,Early Morning,Z03,Theft,High,5.0,4.81,21.8,Foggy,Mobile App,Resolved
+INC01073,2025-03-18,22:41,22,Late Night,Z02,Burglary,Low,4.0,2.16,3.6,Foggy,Police Patrol,Resolved
+INC01074,2025-09-21,21:55,21,Evening,Z03,Theft,Medium,1.0,4.08,16.97,Foggy,Phone,Under Investigation
+INC01075,2025-01-07,00:44,0,Late Night,Z03,Disturbance,Medium,5.0,10.14,38.43,Foggy,Phone,Pending
+INC01076,2025-09-07,18:16,18,Evening,Z02,Theft,Medium,1.0,9.69,33.46,Rainy,Mobile App,Resolved
+INC01077,2025-06-24,01:31,1,Late Night,Z02,Traffic,Low,2.0,4.77,16.47,Rainy,Mobile App,Under Investigation
+INC01078,2025-05-20,23:02,23,Late Night,Z02,Burglary,Low,4.0,6.2,17.19,Clear,Phone,Under Investigation
+INC01079,2025-08-30,01:33,1,Late Night,Z05,Harassment,Low,3.0,5.44,13.9,Rainy,Phone,Under Investigation
+INC01080,2025-12-03,22:29,22,Late Night,Z05,Theft,Low,2.0,2.6,15.87,Foggy,Police Patrol,Under Investigation
+INC01081,2025-11-01,23:28,23,Late Night,Z02,Disturbance,Low,4.0,6.06,14.72,Clear,Police Patrol,Under Investigation
+INC01082,2025-12-05,03:42,3,Early Morning,Z01,Theft,Low,5.0,1.14,2.0,Clear,Police Patrol,Resolved
+INC01083,2025-07-13,21:17,21,Evening,Z04,Traffic,Medium,0.0,8.91,32.69,Rainy,Phone,Under Investigation
+INC01084,2025-07-24,22:34,22,Late Night,Z05,Theft,Medium,2.0,2.55,18.06,Clear,Phone,Resolved
+INC01085,2025-05-28,23:13,23,Late Night,Z01,Harassment,Medium,1.0,6.83,25.83,Foggy,Police Patrol,Resolved
+INC01086,2025-09-30,21:31,21,Evening,Z04,Traffic,Low,1.0,11.24,33.73,Clear,Phone,Resolved
+INC01087,2025-06-06,19:12,19,Evening,Z01,Disturbance,Low,1.0,0.99,5.27,Clear,Police Patrol,Resolved
+INC01088,2025-10-29,21:23,21,Evening,Z02,Burglary,Low,1.0,6.56,17.29,Clear,Phone,Resolved
+INC01089,2025-04-04,03:53,3,Early Morning,Z01,Theft,Low,5.0,5.98,15.67,Clear,Police Patrol,Under Investigation
+INC01090,2025-11-26,21:48,21,Evening,Z02,Disturbance,Low,5.0,7.45,14.85,Foggy,Mobile App,Pending
+INC01091,2025-12-10,18:15,18,Evening,Z04,Traffic,Low,2.0,1.8,28.7,Clear,Mobile App,Resolved
+INC01092,2025-07-22,21:41,21,Evening,Z05,Disturbance,Low,0.0,9.13,38.1,Rainy,Mobile App,Pending
+INC01093,2025-05-10,21:06,21,Evening,Z03,Theft,Medium,4.0,9.02,14.48,Foggy,Phone,Pending
+INC01094,2025-05-22,18:26,18,Evening,Z01,Harassment,Medium,1.0,9.68,43.55,Foggy,Mobile App,Under Investigation
+INC01095,2025-02-17,22:24,22,Late Night,Z04,Harassment,Low,2.0,4.03,16.87,Foggy,Mobile App,Pending
+INC01096,2025-06-29,23:18,23,Late Night,Z03,Disturbance,High,2.0,,29.96,Foggy,Phone,Under Investigation
+INC01097,2025-03-25,21:28,21,Evening,Z05,Traffic,Low,1.0,6.02,25.69,Foggy,Phone,Resolved
+INC01098,2025-12-28,22:15,22,Late Night,Z01,Theft,High,4.0,8.99,29.29,Clear,Mobile App,Resolved
+INC01099,2025-10-10,19:54,19,Evening,Z02,Disturbance,High,1.0,3.87,17.28,Foggy,Mobile App,Pending
+INC01100,2025-02-11,03:50,3,Early Morning,Z05,Harassment,Medium,5.0,6.17,21.29,Clear,Police Patrol,Under Investigation
+INC01101,2025-02-10,18:31,18,Evening,Z01,Theft,Low,3.0,,17.12,Clear,Phone,Resolved
+INC01102,2025-06-12,22:17,22,Late Night,Z05,Traffic,Low,1.0,9.13,33.13,Rainy,Phone,Resolved
+INC01103,2025-06-21,01:00,1,Late Night,Z05,Burglary,Low,5.0,10.97,34.28,Foggy,Mobile App,Resolved
+INC01104,2025-05-14,20:10,20,Evening,Z04,Theft,Medium,,5.69,27.76,Clear,Phone,Resolved
+INC01105,2025-10-29,22:32,22,Late Night,Z03,Theft,Low,0.0,1.42,9.45,Rainy,Mobile App,Resolved
+INC01106,2025-12-27,00:00,0,Late Night,Z03,Harassment,Low,4.0,11.69,22.54,Foggy,Mobile App,Resolved
+INC01107,2025-09-21,02:57,2,Early Morning,Z02,Theft,Low,1.0,3.65,16.86,Rainy,Mobile App,Resolved
+INC01108,2025-11-28,23:21,23,Late Night,Z01,Disturbance,Medium,0.0,1.43,15.72,Clear,Police Patrol,Resolved
+INC01109,2025-05-15,22:42,22,Late Night,Z01,Harassment,Low,4.0,4.85,,Clear,Police Patrol,Resolved
+INC01110,2025-11-01,20:13,20,Evening,Z04,Harassment,High,5.0,4.14,20.19,Foggy,Phone,Under Investigation
+INC01111,2025-04-01,00:23,0,Late Night,Z04,Disturbance,High,3.0,10.1,,Clear,Mobile App,Pending
+INC01112,2025-02-05,00:47,0,Late Night,Z02,Theft,Medium,1.0,7.56,26.55,Rainy,Police Patrol,Resolved
+INC01113,2025-11-19,22:49,22,Late Night,Z01,Traffic,Medium,4.0,8.91,19.09,Clear,Mobile App,Under Investigation
+INC01114,2025-02-20,00:37,0,Late Night,Z04,Traffic,Medium,2.0,6.35,21.31,Rainy,Phone,Resolved
+INC01115,2025-09-26,22:26,22,Late Night,Z04,Theft,Low,4.0,7.88,25.08,Rainy,Police Patrol,Under Investigation
+INC01116,2025-05-13,00:23,0,Late Night,Z02,Disturbance,Low,4.0,10.37,37.54,Clear,Mobile App,Under Investigation
+INC01117,2025-07-30,20:22,20,Evening,Z05,Theft,Low,1.0,11.58,39.72,Clear,Police Patrol,Resolved
+INC01118,2025-09-23,01:45,1,Late Night,Z04,Burglary,Medium,1.0,7.09,26.65,Foggy,Phone,Under Investigation
+INC01119,2025-10-07,18:34,18,Evening,Z01,Traffic,Low,4.0,9.58,22.96,Clear,Police Patrol,Under Investigation
+INC01120,2025-09-27,18:49,18,Evening,Z04,Disturbance,High,1.0,4.41,31.26,Clear,Mobile App,Under Investigation
+INC01121,2025-08-28,22:24,22,Late Night,Z03,Traffic,Medium,5.0,6.57,21.45,Foggy,Police Patrol,Under Investigation
+INC01122,2025-07-31,20:37,20,Evening,Z02,Traffic,Low,4.0,6.71,23.84,Foggy,Mobile App,Resolved
+INC01123,2025-06-12,19:20,19,Evening,Z01,Theft,Low,1.0,4.4,10.64,Rainy,Police Patrol,Resolved
+INC01124,2025-01-14,21:05,21,Evening,Z02,Theft,Low,0.0,1.26,9.69,Foggy,Mobile App,Resolved
+INC01125,2025-01-21,20:38,20,Evening,Z05,Traffic,Medium,5.0,3.0,,Rainy,Police Patrol,Under Investigation
+INC01126,2025-01-23,22:44,22,Late Night,Z04,Traffic,Low,5.0,8.88,23.25,Rainy,Phone,Resolved
+INC01127,2025-07-25,21:05,21,Evening,Z01,Traffic,Medium,4.0,9.75,25.52,Rainy,Mobile App,Pending
+INC01128,2025-02-27,22:35,22,Late Night,Z03,Disturbance,Low,4.0,6.65,20.41,,Phone,Pending
+INC01129,2025-08-26,20:10,20,Evening,Z03,Traffic,Medium,3.0,9.55,28.31,Rainy,Phone,Resolved
+INC01130,2025-05-21,19:48,19,Evening,Z05,Traffic,Low,2.0,3.19,22.91,Rainy,Police Patrol,Resolved
+INC01131,2025-05-07,02:36,2,Early Morning,Z05,Traffic,Low,3.0,,29.06,Foggy,Phone,Resolved
+INC01132,2025-06-11,05:17,5,Early Morning,Z01,Traffic,Medium,5.0,5.93,14.76,Foggy,Police Patrol,Resolved
+INC01133,2025-12-14,21:48,21,Evening,Z01,Traffic,Low,4.0,3.32,2.35,Rainy,Police Patrol,Pending
+INC01134,2025-04-20,01:08,1,Late Night,Z02,Traffic,Low,5.0,11.96,28.93,Clear,Police Patrol,Resolved
+INC01135,2025-08-02,00:25,0,Late Night,Z01,Theft,Low,1.0,6.22,21.93,Foggy,Mobile App,Under Investigation
+INC01136,2025-09-18,01:07,1,Late Night,Z04,Harassment,Low,4.0,9.5,25.56,Rainy,Phone,Pending
+INC01137,2025-09-09,21:38,21,Evening,Z04,Theft,Medium,0.0,7.22,32.85,Foggy,Mobile App,Under Investigation
+INC01138,2025-04-11,18:14,18,Evening,Z01,Theft,Medium,0.0,1.2,21.88,Rainy,Police Patrol,Resolved
+INC01139,2025-11-18,02:29,2,Early Morning,Z05,Traffic,Low,0.0,11.23,40.77,Foggy,Mobile App,Under Investigation
+INC01140,2025-09-27,18:13,18,Evening,Z03,Burglary,Low,3.0,3.46,14.44,Clear,Police Patrol,Resolved
+INC01141,2025-10-30,21:59,21,Evening,Z04,Disturbance,Low,5.0,1.36,18.21,Clear,Mobile App,Resolved
+INC01142,2025-10-19,02:50,2,Early Morning,Z04,Traffic,Low,5.0,7.21,22.61,Rainy,Phone,Resolved
+INC01143,2025-11-12,21:42,21,Evening,Z03,Traffic,Medium,1.0,2.18,19.23,Foggy,Phone,Pending
+INC01144,2025-04-15,22:11,22,Late Night,Z02,Harassment,Medium,2.0,7.47,36.97,Clear,Mobile App,Under Investigation
+INC01145,2025-10-12,20:21,20,Evening,Z01,Harassment,Medium,2.0,0.93,18.92,Clear,Phone,Resolved
+INC01146,2025-11-08,19:42,19,Evening,Z03,Theft,Medium,5.0,1.99,8.54,Rainy,Phone,Under Investigation
+INC01147,2025-06-18,23:39,23,Late Night,Z04,Harassment,Low,2.0,9.84,31.39,Rainy,Police Patrol,Resolved
+INC01148,2025-03-25,21:20,21,Evening,Z02,Theft,Low,1.0,6.11,19.45,Clear,Mobile App,Resolved
+INC01149,2025-05-26,00:57,0,Late Night,Z05,Traffic,High,5.0,1.53,29.89,Foggy,Mobile App,Resolved
+INC01150,2025-10-10,19:14,19,Evening,Z04,Theft,Low,4.0,0.87,5.86,Foggy,Police Patrol,Resolved
+INC01151,2025-10-15,21:19,21,Evening,Z02,Burglary,Low,3.0,9.54,26.29,Foggy,Phone,Resolved
+INC01152,2025-08-01,00:19,0,Late Night,Z02,Harassment,Medium,0.0,2.13,22.04,Foggy,Phone,Under Investigation
+INC01153,2025-01-30,21:41,21,Evening,Z01,Traffic,High,0.0,2.9,31.51,Foggy,Mobile App,Under Investigation
+INC01154,2025-08-23,04:02,4,Early Morning,Z04,Theft,Medium,3.0,4.11,22.59,Rainy,Mobile App,Resolved
+INC01155,2025-03-30,19:23,19,Evening,Z01,Disturbance,Low,4.0,5.31,20.28,Clear,Mobile App,Pending
+INC01156,2025-03-14,22:23,22,Late Night,Z05,Traffic,Low,2.0,4.09,28.85,Rainy,Phone,Resolved
+INC01157,2025-01-16,23:41,23,Late Night,Z05,Burglary,Medium,3.0,1.59,22.33,Clear,Police Patrol,Pending
+INC01158,2025-06-09,21:13,21,Evening,Z01,Theft,Low,5.0,9.66,27.33,,Phone,Resolved
+INC01159,2025-10-07,20:02,20,Evening,Z03,Disturbance,High,3.0,4.1,21.87,Rainy,Mobile App,Resolved
+INC01160,2025-01-11,21:32,21,Evening,Z04,Traffic,High,4.0,5.71,21.54,Clear,Mobile App,Resolved
+INC01161,2025-05-29,19:35,19,Evening,Z03,Traffic,Medium,1.0,6.48,40.38,,Phone,Under Investigation
+INC01162,2025-05-17,23:38,23,Late Night,Z03,Traffic,Low,5.0,3.15,13.92,Foggy,Police Patrol,Resolved
+INC01163,2025-09-23,20:35,20,Evening,Z03,Traffic,Low,4.0,2.12,11.02,Rainy,Police Patrol,Pending
+INC01164,2025-10-13,01:09,1,Late Night,Z01,Traffic,Low,4.0,9.73,25.22,Foggy,Police Patrol,Under Investigation
+INC01165,2025-08-05,03:50,3,Early Morning,Z05,Disturbance,Medium,0.0,6.82,30.76,Rainy,Mobile App,Under Investigation
+INC01166,2025-11-24,22:32,22,Late Night,Z02,Burglary,Medium,1.0,8.65,27.33,Clear,Mobile App,Resolved
+INC01167,2025-11-27,00:56,0,Late Night,Z03,Traffic,Low,3.0,3.89,21.74,Foggy,Mobile App,Under Investigation
+INC01168,2025-09-10,19:52,19,Evening,Z02,Disturbance,Low,5.0,7.28,16.3,Rainy,Police Patrol,Resolved
+INC01169,2025-07-26,20:24,20,Evening,Z02,Harassment,Low,0.0,,26.35,Rainy,Mobile App,Resolved
+INC01170,2025-09-10,21:38,21,Evening,Z01,Harassment,Low,2.0,9.23,16.21,Foggy,Phone,Resolved
+INC01171,2025-11-08,21:00,21,Evening,Z02,Traffic,Medium,3.0,9.44,28.25,Foggy,Police Patrol,Under Investigation
+INC01172,2025-12-20,20:10,20,Evening,Z02,Harassment,Low,1.0,2.23,17.01,Rainy,Phone,Resolved
+INC01173,2025-07-18,21:15,21,Evening,Z04,Harassment,High,3.0,2.55,20.18,Foggy,Phone,Pending
+INC01174,2025-01-18,00:47,0,Late Night,Z01,Burglary,High,3.0,11.46,36.05,Rainy,Mobile App,Resolved
+INC01175,2025-03-16,01:07,1,Late Night,Z04,Harassment,Medium,1.0,7.33,24.49,Rainy,Phone,Under Investigation
+INC01176,2025-12-04,23:38,23,Late Night,Z01,Traffic,High,1.0,10.9,30.79,Clear,Phone,Resolved
+INC01177,2025-06-04,20:06,20,Evening,Z04,Disturbance,Medium,0.0,2.12,,Rainy,Mobile App,Pending
+INC01178,2025-05-20,03:27,3,Early Morning,Z05,Traffic,Low,4.0,10.49,32.74,Foggy,Phone,Under Investigation
+INC01179,2025-08-21,21:38,21,Evening,Z04,Traffic,Low,2.0,10.48,28.24,Clear,Phone,Resolved
+INC01180,2025-11-07,22:43,22,Late Night,Z05,Theft,High,1.0,6.43,35.48,Foggy,Mobile App,Under Investigation
+INC01181,2025-09-06,18:52,18,Evening,Z01,Harassment,Low,3.0,6.67,21.61,Foggy,Phone,Under Investigation
+INC01182,2025-10-25,19:18,19,Evening,Z05,Harassment,Low,4.0,4.06,20.03,Rainy,Mobile App,Pending
+INC01183,2025-01-31,23:01,23,Late Night,Z04,Harassment,High,4.0,10.49,44.21,Foggy,Police Patrol,Resolved
+INC01184,2025-10-26,19:17,19,Evening,Z05,Theft,Low,4.0,9.26,,Clear,Police Patrol,Pending
+INC01185,2025-09-27,05:23,5,Early Morning,Z02,Harassment,Medium,4.0,6.36,22.72,Rainy,Mobile App,Under Investigation
+INC01186,2025-11-20,21:15,21,Evening,Z02,Harassment,High,4.0,8.83,32.65,Rainy,Mobile App,Resolved
+INC01187,2025-11-06,00:04,0,Late Night,Z01,Traffic,High,5.0,6.13,24.06,Foggy,Phone,Resolved
+INC01188,2025-05-17,19:17,19,Evening,Z05,Theft,Low,4.0,7.98,25.28,Rainy,Phone,Resolved
+INC01189,2025-06-30,20:30,20,Evening,Z03,Harassment,Low,2.0,1.79,18.62,Rainy,Mobile App,Resolved
+INC01190,2025-01-28,22:04,22,Late Night,Z05,Traffic,Medium,2.0,2.88,27.2,Clear,Mobile App,Under Investigation
+INC01191,2025-03-12,03:52,3,Early Morning,Z02,Harassment,Low,4.0,5.59,14.29,Clear,Phone,Under Investigation
+INC01192,2025-10-21,23:44,23,Late Night,Z02,Harassment,Low,4.0,11.67,27.95,Rainy,Phone,Under Investigation
+INC01193,2025-05-12,02:00,2,Early Morning,Z04,Theft,Low,1.0,5.49,15.65,Rainy,Police Patrol,Pending
+INC01194,2025-07-16,23:53,23,Late Night,Z04,Traffic,High,5.0,2.93,19.7,Rainy,Phone,Resolved
+INC01195,2025-10-30,21:35,21,Evening,Z02,Harassment,High,5.0,9.75,31.29,Foggy,Police Patrol,Resolved
+INC01196,2025-12-05,22:19,22,Late Night,Z05,Disturbance,Medium,1.0,7.26,33.88,Clear,Police Patrol,Under Investigation
+INC01197,2025-11-29,19:14,19,Evening,Z01,Harassment,Low,0.0,8.12,23.22,Rainy,Mobile App,Resolved
+INC01198,2025-10-01,21:40,21,Evening,Z02,Theft,Medium,3.0,2.62,,Foggy,Phone,Under Investigation
+INC01199,2025-04-01,00:00,0,Late Night,Z01,Harassment,Low,3.0,4.56,8.49,Clear,Police Patrol,Resolved
+INC01200,2025-05-23,22:05,22,Late Night,Z02,Theft,Low,1.0,10.69,27.37,Rainy,Police Patrol,Resolved
+INC01201,2025-01-14,21:09,21,Evening,Z04,Traffic,Medium,4.0,1.04,13.55,Rainy,Police Patrol,Resolved
+INC01202,2025-11-23,22:19,22,Late Night,Z04,Burglary,Low,2.0,3.7,2.1,Clear,Police Patrol,Under Investigation
+INC01203,2025-12-06,19:26,19,Evening,Z04,Theft,Medium,1.0,8.01,,Clear,Phone,Resolved
+INC01204,2025-08-13,20:41,20,Evening,Z01,Theft,Low,3.0,9.2,25.77,Foggy,Police Patrol,Under Investigation
+INC01205,2025-01-06,20:44,20,Evening,Z03,Burglary,Medium,0.0,1.26,17.5,Clear,Phone,Pending
+INC01206,2025-01-31,00:28,0,Late Night,Z03,Traffic,High,5.0,0.67,25.08,Clear,Police Patrol,Resolved
+INC01207,2025-04-27,22:26,22,Late Night,Z01,Traffic,High,0.0,2.68,23.18,Clear,Police Patrol,Resolved
+INC01208,2025-11-08,21:02,21,Evening,Z04,Traffic,Low,4.0,0.88,,Clear,Phone,Resolved
+INC01209,2025-03-13,00:08,0,Late Night,Z04,Theft,High,2.0,2.55,,Foggy,Mobile App,Resolved
+INC01210,2025-04-15,22:50,22,Late Night,Z02,Theft,Low,3.0,8.64,20.33,Foggy,Police Patrol,Resolved
+INC01211,2025-01-19,00:02,0,Late Night,Z05,Theft,High,,5.63,32.58,Rainy,Police Patrol,Pending
+INC01212,2025-12-23,22:03,22,Late Night,Z04,Disturbance,Medium,4.0,10.64,32.72,Clear,Police Patrol,Resolved
+INC01213,2025-05-08,01:40,1,Late Night,Z01,Harassment,High,2.0,11.83,30.59,Rainy,Police Patrol,Resolved
+INC01214,2025-09-02,22:33,22,Late Night,Z03,Harassment,Medium,2.0,9.79,29.9,Rainy,Police Patrol,Resolved
+INC01215,2025-03-22,00:01,0,Late Night,Z05,Harassment,Low,,9.98,39.81,Rainy,Mobile App,Resolved
+INC01216,2025-03-13,21:17,21,Evening,Z04,Burglary,Medium,4.0,9.98,34.75,Foggy,Mobile App,Under Investigation
+INC01217,2025-12-15,21:48,21,Evening,Z04,Harassment,Medium,1.0,9.03,21.89,Foggy,Police Patrol,Resolved
+INC01218,2025-04-10,19:15,19,Evening,Z01,Disturbance,High,4.0,4.14,22.94,Clear,Phone,Resolved
+INC01219,2025-11-24,20:33,20,Evening,Z02,Traffic,High,0.0,2.51,26.93,Rainy,Phone,Resolved
+INC01220,2025-09-30,23:49,23,Late Night,Z01,Disturbance,Low,0.0,1.8,11.72,Foggy,Police Patrol,Resolved
+INC01221,2025-08-29,23:58,23,Late Night,Z05,Disturbance,Medium,4.0,2.41,26.41,Rainy,Police Patrol,Resolved
+INC01222,2025-01-08,18:19,18,Evening,Z05,Burglary,Medium,2.0,11.07,32.63,Rainy,Mobile App,Under Investigation
+INC01223,2025-04-22,20:24,20,Evening,Z02,Disturbance,Medium,0.0,4.57,32.48,Rainy,Police Patrol,Resolved
+INC01224,2025-01-14,01:35,1,Late Night,Z01,Burglary,Low,2.0,3.02,14.75,Foggy,Phone,Under Investigation
+INC01225,2025-04-14,02:22,2,Early Morning,Z01,Theft,High,1.0,4.33,25.71,Foggy,Police Patrol,Pending
+INC01226,2025-11-20,21:06,21,Evening,Z04,Traffic,High,4.0,0.67,18.31,Rainy,Police Patrol,Resolved
+INC01227,2025-02-07,22:01,22,Late Night,Z04,Burglary,Medium,2.0,7.54,28.19,Foggy,Police Patrol,Resolved
+INC01228,2025-06-06,22:16,22,Late Night,Z04,Harassment,Medium,5.0,3.74,17.69,Rainy,Phone,Resolved
+INC01229,2025-09-23,00:20,0,Late Night,Z03,Disturbance,Medium,0.0,11.07,39.85,Foggy,Mobile App,Under Investigation
+INC01230,2025-05-22,23:35,23,Late Night,Z05,Burglary,Medium,0.0,5.05,25.36,Clear,Police Patrol,Resolved
+INC01231,2025-03-01,22:31,22,Late Night,Z02,Burglary,High,2.0,0.52,15.75,Rainy,Mobile App,Under Investigation
+INC01232,2025-03-05,21:01,21,Evening,Z02,Burglary,Low,0.0,11.67,43.16,Clear,Mobile App,Resolved
+INC01233,2025-03-13,23:05,23,Late Night,Z04,Traffic,Low,4.0,2.2,11.09,Clear,Phone,Resolved
+INC01234,2025-07-14,20:35,20,Evening,Z05,Harassment,Medium,0.0,2.56,30.94,Clear,Mobile App,Resolved
+INC01235,2025-10-07,18:48,18,Evening,Z01,Burglary,Low,0.0,11.09,34.32,Clear,Mobile App,Under Investigation
+INC01236,2025-07-25,04:08,4,Early Morning,Z04,Theft,Medium,4.0,2.22,15.66,Rainy,Police Patrol,Resolved
+INC01237,2025-12-15,00:42,0,Late Night,Z03,Harassment,Medium,1.0,3.44,25.43,Clear,Phone,Under Investigation
+INC01238,2025-07-03,05:06,5,Early Morning,Z03,Theft,Medium,3.0,4.34,19.05,Clear,Phone,Resolved
+INC01239,2025-06-30,20:42,20,Evening,Z01,Traffic,Medium,2.0,11.65,25.58,Rainy,Phone,Pending
+INC01240,2025-05-01,23:15,23,Late Night,Z03,Harassment,Low,3.0,6.36,26.13,Clear,Police Patrol,Pending
+INC01241,2025-05-26,19:41,19,Evening,Z01,Harassment,Low,4.0,1.3,11.02,Rainy,Phone,Resolved
+INC01242,2025-02-06,21:55,21,Evening,Z03,Harassment,High,4.0,8.42,29.74,Foggy,Mobile App,Resolved
+INC01243,2025-03-14,22:19,22,Late Night,Z02,Burglary,Low,3.0,0.95,18.28,Clear,Mobile App,Under Investigation
+INC01244,2025-10-05,20:02,20,Evening,Z02,Disturbance,Medium,5.0,9.87,23.27,Clear,Phone,Under Investigation
+INC01245,2025-12-25,00:07,0,Late Night,Z01,Theft,Low,1.0,10.37,34.98,Rainy,Police Patrol,Resolved
+INC01246,2025-08-16,01:26,1,Late Night,Z01,Disturbance,Low,5.0,5.7,16.15,,Police Patrol,Pending
+INC01247,2025-03-15,19:42,19,Evening,Z04,Traffic,Low,0.0,6.74,23.63,Clear,Police Patrol,Under Investigation
+INC01248,2025-01-31,00:43,0,Late Night,Z05,Burglary,High,1.0,11.74,51.25,Rainy,Mobile App,Under Investigation
+INC01249,2025-10-07,19:16,19,Evening,Z03,Disturbance,High,0.0,4.05,33.73,Foggy,Phone,Under Investigation
+INC01250,2025-10-30,20:22,20,Evening,Z05,Traffic,High,4.0,5.79,33.17,Rainy,Mobile App,Under Investigation
+INC01251,2025-03-02,03:49,3,Early Morning,Z05,Harassment,Medium,0.0,2.72,28.75,Foggy,Mobile App,Pending
+INC01252,2025-09-09,22:17,22,Late Night,Z02,Disturbance,Low,1.0,4.1,24.8,Rainy,Police Patrol,Pending
+INC01253,2025-02-27,19:36,19,Evening,Z02,Burglary,Low,1.0,4.59,26.5,Rainy,Police Patrol,Pending
+INC01254,2025-01-02,21:58,21,Evening,Z02,Theft,Medium,5.0,9.84,25.68,Clear,Mobile App,Under Investigation
+INC01255,2025-10-12,04:02,4,Early Morning,Z01,Disturbance,Low,0.0,1.07,14.24,Foggy,Phone,Pending
+INC01256,2025-07-22,21:36,21,Evening,Z03,Harassment,Low,1.0,11.72,32.19,Rainy,Police Patrol,Resolved
+INC01257,2025-04-07,04:27,4,Early Morning,Z05,Harassment,Low,0.0,9.47,38.43,Rainy,Police Patrol,Under Investigation
+INC01258,2025-07-10,20:13,20,Evening,Z04,Harassment,Low,0.0,3.7,16.55,Rainy,Mobile App,Resolved
+INC01259,2025-03-26,21:23,21,Evening,Z01,Burglary,Medium,0.0,1.66,16.75,Foggy,Phone,Resolved
+INC01260,2025-10-08,05:11,5,Early Morning,Z01,Burglary,High,0.0,6.71,39.03,Clear,Mobile App,Resolved
+INC01261,2025-05-08,01:01,1,Late Night,Z02,Burglary,Medium,2.0,6.96,29.68,Foggy,Phone,Resolved
+INC01262,2025-02-20,23:23,23,Late Night,Z03,Disturbance,Low,2.0,9.3,29.26,Clear,Mobile App,Pending
+INC01263,2025-11-22,23:27,23,Late Night,Z04,Traffic,Low,2.0,1.67,12.17,Rainy,Phone,Under Investigation
+INC01264,2025-02-03,01:35,1,Late Night,Z01,Theft,Low,2.0,1.97,5.23,Foggy,Mobile App,Under Investigation
+INC01265,2025-10-05,23:25,23,Late Night,Z02,Traffic,High,1.0,1.22,23.37,Foggy,Mobile App,Resolved
+INC01266,2025-11-08,23:37,23,Late Night,Z01,Traffic,High,4.0,5.75,29.77,Rainy,Phone,Under Investigation
+INC01267,2025-04-22,01:06,1,Late Night,Z02,Burglary,Low,2.0,10.03,33.39,Clear,Police Patrol,Resolved
+INC01268,2025-06-26,01:04,1,Late Night,Z04,Traffic,Low,4.0,2.24,16.91,Rainy,Mobile App,Under Investigation
+INC01269,2025-06-15,21:37,21,Evening,Z02,Traffic,Medium,0.0,0.57,18.81,Clear,Mobile App,Resolved
+INC01270,2025-08-04,22:55,22,Late Night,Z05,Traffic,Low,4.0,10.43,26.16,Clear,Phone,Pending
+INC01271,2025-05-09,21:36,21,Evening,Z01,Disturbance,Low,,11.13,,Clear,Police Patrol,Resolved
+INC01272,2025-05-11,21:55,21,Evening,Z04,Disturbance,Medium,4.0,6.97,28.88,Clear,Police Patrol,Resolved
+INC01273,2025-12-16,02:48,2,Early Morning,Z01,Theft,Low,1.0,10.7,31.6,Foggy,Mobile App,Resolved
+INC01274,2025-04-18,23:07,23,Late Night,Z05,Burglary,Low,3.0,6.99,21.45,Rainy,Mobile App,Resolved
+INC01275,2025-03-30,19:06,19,Evening,Z04,Theft,High,1.0,,30.74,Clear,Mobile App,Resolved
+INC01276,2025-06-13,01:56,1,Late Night,Z02,Disturbance,Medium,2.0,7.02,29.37,Foggy,Mobile App,Resolved
+INC01277,2025-05-03,02:43,2,Early Morning,Z04,Traffic,Low,2.0,5.18,21.24,Clear,Mobile App,Resolved
+INC01278,2025-04-08,02:47,2,Early Morning,Z04,Harassment,Medium,4.0,2.41,23.43,Rainy,Mobile App,Resolved
+INC01279,2025-05-23,21:15,21,Evening,Z05,Burglary,Medium,2.0,10.53,36.85,Rainy,Mobile App,Resolved
+INC01280,2025-08-14,19:19,19,Evening,Z01,Traffic,Medium,2.0,11.84,47.17,Rainy,Mobile App,Under Investigation
+INC01281,2025-08-25,23:50,23,Late Night,Z04,Disturbance,Low,1.0,1.18,21.84,Foggy,Police Patrol,Under Investigation
+INC01282,2025-01-11,00:30,0,Late Night,Z04,Theft,Medium,,11.31,33.19,Foggy,Phone,Resolved
+INC01283,2025-11-25,00:02,0,Late Night,Z04,Theft,High,2.0,3.83,35.15,Rainy,Mobile App,Pending
+INC01284,2025-12-24,04:51,4,Early Morning,Z04,Traffic,High,4.0,6.53,33.32,Clear,Mobile App,Pending
+INC01285,2025-11-04,21:10,21,Evening,Z04,Disturbance,Low,,11.09,24.44,Foggy,Mobile App,Resolved
+INC01286,2025-05-21,20:19,20,Evening,Z05,Disturbance,Medium,3.0,5.26,25.81,Clear,Phone,Resolved
+INC01287,2025-05-03,00:05,0,Late Night,Z04,Disturbance,Medium,3.0,2.03,,Clear,Phone,Under Investigation
+INC01288,2025-08-09,22:58,22,Late Night,Z02,Burglary,Low,1.0,4.74,23.73,Clear,Police Patrol,Resolved
+INC01289,2025-08-04,21:50,21,Evening,Z01,Theft,Medium,5.0,0.54,12.8,Rainy,Mobile App,Resolved
+INC01290,2025-02-17,22:08,22,Late Night,Z05,Traffic,Medium,1.0,6.89,32.45,Foggy,Phone,Resolved
+INC01291,2025-01-13,19:40,19,Evening,Z04,Theft,Medium,4.0,2.65,14.06,Foggy,Police Patrol,Resolved
+INC01292,2025-08-03,21:37,21,Evening,Z01,Theft,Medium,0.0,3.71,14.56,Rainy,Police Patrol,Resolved
+INC01293,2025-03-23,23:37,23,Late Night,Z01,Harassment,Low,3.0,1.23,11.48,Clear,Mobile App,Pending
+INC01294,2025-07-18,23:40,23,Late Night,Z03,Disturbance,Low,2.0,11.89,30.0,Clear,Phone,Resolved
+INC01295,2025-11-17,22:00,22,Late Night,Z05,Theft,Medium,0.0,3.35,26.83,Foggy,Police Patrol,Under Investigation
+INC01296,2025-07-06,21:24,21,Evening,Z02,Theft,Low,5.0,1.06,4.73,Clear,Mobile App,Resolved
+INC01297,2025-06-03,21:14,21,Evening,Z04,Burglary,Low,5.0,8.8,32.55,Foggy,Police Patrol,Under Investigation
+INC01298,2025-05-19,19:59,19,Evening,Z04,Theft,Low,5.0,3.59,11.3,Clear,Police Patrol,Under Investigation
+INC01299,2025-08-30,21:59,21,Evening,Z04,Disturbance,High,2.0,1.33,27.96,Clear,Police Patrol,Resolved
+INC01300,2025-08-14,01:49,1,Late Night,Z01,Traffic,Low,1.0,2.62,21.76,Clear,Police Patrol,Resolved
+INC01301,2025-02-26,21:12,21,Evening,Z01,Theft,Medium,5.0,7.94,21.1,Rainy,Police Patrol,Pending
+INC01302,2025-01-11,00:14,0,Late Night,Z04,Traffic,Low,5.0,5.62,20.49,Foggy,Police Patrol,Resolved
+INC01303,2025-07-01,20:45,20,Evening,Z03,Burglary,Medium,2.0,3.51,18.98,,Police Patrol,Resolved
+INC01304,2025-12-28,23:09,23,Late Night,Z01,Theft,High,2.0,4.97,25.95,Rainy,Mobile App,Under Investigation
+INC01305,2025-09-03,18:08,18,Evening,Z02,Traffic,Medium,0.0,3.34,,Foggy,Police Patrol,Pending
+INC01306,2025-03-02,04:13,4,Early Morning,Z02,Disturbance,Low,5.0,10.17,18.99,Rainy,Mobile App,Resolved
+INC01307,2025-11-27,01:06,1,Late Night,Z03,Disturbance,Medium,2.0,,20.1,Rainy,Mobile App,Pending
+INC01308,2025-04-04,23:09,23,Late Night,Z02,Theft,Medium,3.0,11.63,38.24,Foggy,Phone,Pending
+INC01309,2025-07-28,20:16,20,Evening,Z05,Theft,Low,2.0,10.82,26.58,Clear,Police Patrol,Resolved
+INC01310,2025-07-25,00:25,0,Late Night,Z05,Harassment,Low,0.0,4.64,25.39,Foggy,Phone,Resolved
+INC01311,2025-12-16,22:03,22,Late Night,Z04,Disturbance,Low,3.0,8.25,21.9,Foggy,Mobile App,Resolved
+INC01312,2025-04-02,20:29,20,Evening,Z02,Theft,Medium,0.0,9.38,29.79,Foggy,Phone,Under Investigation
+INC01313,2025-05-07,22:12,22,Late Night,Z03,Traffic,High,4.0,9.56,34.94,Rainy,Police Patrol,Pending
+INC01314,2025-02-11,01:53,1,Late Night,Z05,Theft,Medium,1.0,1.26,20.8,Rainy,Police Patrol,Resolved
+INC01315,2025-03-23,19:57,19,Evening,Z04,Theft,Medium,4.0,6.66,31.22,Rainy,Mobile App,Pending
+INC01316,2025-07-09,19:17,19,Evening,Z05,Disturbance,Medium,0.0,6.21,20.42,Rainy,Mobile App,Pending
+INC01317,2025-06-26,18:33,18,Evening,Z05,Theft,Medium,0.0,11.07,33.85,Foggy,Phone,Under Investigation
+INC01318,2025-03-01,22:56,22,Late Night,Z03,Harassment,High,5.0,7.61,23.46,Clear,Police Patrol,Resolved
+INC01319,2025-02-14,22:37,22,Late Night,Z02,Traffic,Medium,1.0,1.3,14.35,Rainy,Police Patrol,Under Investigation
+INC01320,2025-05-10,02:46,2,Early Morning,Z01,Theft,Medium,3.0,1.96,12.5,Rainy,Police Patrol,Under Investigation
+INC01321,2025-12-18,18:27,18,Evening,Z01,Traffic,Medium,4.0,10.33,29.99,Foggy,Police Patrol,Resolved
+INC01322,2025-06-06,18:27,18,Evening,Z01,Theft,Medium,4.0,9.99,22.73,Foggy,Police Patrol,Under Investigation
+INC01323,2025-08-03,19:32,19,Evening,Z03,Theft,Medium,5.0,8.14,28.07,Clear,Phone,Resolved
+INC01324,2025-03-30,23:56,23,Late Night,Z05,Traffic,Medium,5.0,4.94,24.38,Rainy,Mobile App,Resolved
+INC01325,2025-08-14,21:30,21,Evening,Z02,Harassment,Low,,0.97,12.8,Clear,Mobile App,Under Investigation
+INC01326,2025-03-25,20:36,20,Evening,Z05,Traffic,Medium,1.0,11.6,36.47,Rainy,Mobile App,Resolved
+INC01327,2025-10-26,23:56,23,Late Night,Z01,Traffic,Medium,1.0,6.71,16.64,Rainy,Mobile App,Under Investigation
+INC01328,2025-11-17,22:00,22,Late Night,Z03,Theft,Medium,0.0,10.8,38.34,Foggy,Phone,Resolved
+INC01329,2025-08-27,21:10,21,Evening,Z02,Traffic,Low,0.0,7.72,24.7,Rainy,Phone,Under Investigation
+INC01330,2025-07-30,18:29,18,Evening,Z02,Disturbance,Low,4.0,9.57,23.52,Rainy,Mobile App,Resolved
+INC01331,2025-07-17,01:07,1,Late Night,Z01,Burglary,Low,4.0,4.35,19.67,Foggy,Mobile App,Resolved
+INC01332,2025-06-01,20:44,20,Evening,Z02,Harassment,Low,3.0,4.42,10.33,Foggy,Phone,Resolved
+INC01333,2025-10-22,22:16,22,Late Night,Z05,Burglary,High,2.0,9.35,38.44,Foggy,Police Patrol,Resolved
+INC01334,2025-02-12,04:51,4,Early Morning,Z04,Theft,Low,4.0,10.58,29.93,Clear,Police Patrol,Resolved
+INC01335,2025-11-03,03:09,3,Early Morning,Z05,Theft,Low,1.0,2.08,26.78,Foggy,Police Patrol,Resolved
+INC01336,2025-02-23,19:05,19,Evening,Z02,Disturbance,Low,5.0,10.39,24.35,Rainy,Mobile App,Under Investigation
+INC01337,2025-03-10,23:18,23,Late Night,Z02,Traffic,High,4.0,5.45,27.87,Rainy,Police Patrol,Resolved
+INC01338,2025-08-17,20:55,20,Evening,Z05,Harassment,Medium,5.0,4.05,27.9,Rainy,Mobile App,Pending
+INC01339,2025-03-01,23:12,23,Late Night,Z03,Disturbance,Low,4.0,6.89,15.44,Clear,Police Patrol,Resolved
+INC01340,2025-07-09,18:09,18,Evening,Z04,Theft,Low,0.0,3.76,17.69,Rainy,Police Patrol,Under Investigation
+INC01341,2025-06-03,19:07,19,Evening,Z02,Disturbance,High,5.0,9.21,35.71,Rainy,Phone,Pending
+INC01342,2025-08-29,23:52,23,Late Night,Z04,Burglary,Low,2.0,3.95,17.22,Rainy,Police Patrol,Resolved
+INC01343,2025-11-27,20:58,20,Evening,Z01,Theft,Medium,2.0,7.19,26.96,Clear,Mobile App,Resolved
+INC01344,2025-07-07,19:17,19,Evening,Z04,Traffic,Medium,0.0,7.71,34.69,Clear,Police Patrol,Under Investigation
+INC01345,2025-07-24,21:21,21,Evening,Z01,Harassment,High,5.0,6.41,21.18,Foggy,Phone,Under Investigation
+INC01346,2025-11-28,01:18,1,Late Night,Z05,Harassment,Low,0.0,4.19,21.54,Foggy,Police Patrol,Resolved
+INC01347,2025-06-10,21:06,21,Evening,Z02,Traffic,Medium,0.0,3.74,23.54,Clear,Police Patrol,Under Investigation
+INC01348,2025-07-21,21:33,21,Evening,Z03,Burglary,Medium,3.0,7.93,28.81,Rainy,Phone,Pending
+INC01349,2025-01-18,22:44,22,Late Night,Z04,Theft,Low,1.0,11.24,27.51,Rainy,Mobile App,Resolved
+INC01350,2025-12-12,22:02,22,Late Night,Z03,Traffic,Low,0.0,1.18,16.68,Rainy,Phone,Resolved
+INC01351,2025-09-07,19:13,19,Evening,Z02,Traffic,Medium,2.0,2.41,12.95,Clear,Police Patrol,Pending
+INC01352,2025-08-22,18:30,18,Evening,Z05,Traffic,High,2.0,6.14,36.81,Rainy,Police Patrol,Under Investigation
+INC01353,2025-01-22,19:28,19,Evening,Z05,Disturbance,High,2.0,1.79,18.43,Foggy,Phone,Resolved
+INC01354,2025-11-16,23:20,23,Late Night,Z04,Burglary,Low,1.0,3.91,21.57,Foggy,Mobile App,Under Investigation
+INC01355,2025-02-06,22:17,22,Late Night,Z01,Burglary,Low,5.0,0.81,2.0,Foggy,Mobile App,Resolved
+INC01356,2025-02-06,21:18,21,Evening,Z02,Traffic,Low,4.0,10.37,26.8,Clear,Phone,Pending
+INC01357,2025-08-24,00:48,0,Late Night,Z05,Burglary,High,5.0,1.98,17.31,Clear,Police Patrol,Under Investigation
+INC01358,2025-07-10,22:51,22,Late Night,Z05,Burglary,High,4.0,3.56,29.85,Clear,Mobile App,Under Investigation
+INC01359,2025-09-29,20:34,20,Evening,Z03,Traffic,Low,1.0,1.28,15.56,Rainy,Phone,Under Investigation
+INC01360,2025-08-19,21:38,21,Evening,Z03,Theft,Medium,3.0,1.73,10.75,Rainy,Phone,Resolved
+INC01361,2025-06-10,22:27,22,Late Night,Z02,Disturbance,Low,,4.46,12.36,Foggy,Phone,Resolved
+INC01362,2025-09-04,19:08,19,Evening,Z03,Disturbance,Low,3.0,5.81,23.88,Clear,Phone,Resolved
+INC01363,2025-07-02,23:38,23,Late Night,Z03,Theft,Medium,5.0,2.44,16.13,Foggy,Phone,Under Investigation
+INC01364,2025-02-17,00:01,0,Late Night,Z02,Disturbance,Medium,3.0,0.84,6.94,Foggy,Phone,Resolved
+INC01365,2025-01-22,21:09,21,Evening,Z05,Disturbance,High,0.0,10.7,50.75,Rainy,Police Patrol,Under Investigation
+INC01366,2025-09-18,20:18,20,Evening,Z02,Traffic,Medium,4.0,,11.32,Foggy,Police Patrol,Pending
+INC01367,2025-09-24,22:46,22,Late Night,Z02,Theft,Medium,5.0,7.69,22.77,Foggy,Phone,Under Investigation
+INC01368,2025-12-20,18:57,18,Evening,Z01,Harassment,Medium,1.0,5.23,15.6,Clear,Police Patrol,Resolved
+INC01369,2025-01-24,20:43,20,Evening,Z05,Theft,High,5.0,10.36,41.25,Clear,Police Patrol,Resolved
+INC01370,2025-09-01,21:35,21,Evening,Z05,Traffic,Medium,5.0,1.33,2.0,Clear,Mobile App,Under Investigation
+INC01371,2025-05-05,19:56,19,Evening,Z03,Theft,Low,3.0,5.3,128.12,Foggy,Mobile App,Under Investigation
+INC01372,2025-09-17,22:45,22,Late Night,Z03,Harassment,Medium,4.0,4.7,,Foggy,Police Patrol,Resolved
+INC01373,2025-04-24,19:30,19,Evening,Z03,Theft,Low,4.0,7.87,21.06,Rainy,Phone,Resolved
+INC01374,2025-03-30,20:01,20,Evening,Z04,Disturbance,Low,3.0,2.1,19.84,Rainy,Phone,Under Investigation
+INC01375,2025-09-21,23:47,23,Late Night,Z04,Disturbance,Low,0.0,6.88,26.56,Clear,Police Patrol,Resolved
+INC01376,2025-12-04,22:39,22,Late Night,Z05,Theft,Low,1.0,1.03,17.92,Rainy,Phone,Under Investigation
+INC01377,2025-01-01,01:35,1,Late Night,Z01,Harassment,Medium,4.0,11.16,22.57,Foggy,Phone,Under Investigation
+INC01378,2025-01-16,19:52,19,Evening,Z05,Traffic,Medium,2.0,11.61,34.86,Foggy,Phone,Resolved
+INC01379,2025-07-01,02:26,2,Early Morning,Z04,Traffic,Medium,5.0,1.75,15.41,Foggy,Phone,Resolved
+INC01380,2025-05-25,22:43,22,Late Night,Z01,Traffic,Low,5.0,0.68,6.48,Foggy,Mobile App,Resolved
+INC01381,2025-08-14,01:59,1,Late Night,Z03,Burglary,Low,0.0,0.67,17.41,Clear,Police Patrol,Resolved
+INC01382,2025-10-30,20:18,20,Evening,Z05,Theft,Medium,0.0,2.72,22.74,Clear,Police Patrol,Resolved
+INC01383,2025-01-18,19:05,19,Evening,Z02,Traffic,Low,4.0,11.6,,Clear,Police Patrol,Resolved
+INC01384,2025-04-15,23:24,23,Late Night,Z04,Disturbance,Low,0.0,10.9,34.95,Clear,Police Patrol,Resolved
+INC01385,2025-02-16,22:19,22,Late Night,Z01,Disturbance,Medium,2.0,2.6,,Foggy,Phone,Under Investigation
+INC01386,2025-11-12,18:49,18,Evening,Z01,Traffic,Medium,3.0,2.33,8.42,Foggy,Police Patrol,Resolved
+INC01387,2025-06-26,20:40,20,Evening,Z04,Theft,Low,0.0,1.65,7.28,Rainy,Mobile App,Under Investigation
+INC01388,2025-06-17,05:53,5,Early Morning,Z03,Theft,Medium,1.0,3.58,26.84,Clear,Phone,Under Investigation
+INC01389,2025-01-19,21:46,21,Evening,Z04,Traffic,Low,1.0,2.89,14.1,Foggy,Mobile App,Resolved
+INC01390,2025-02-21,03:33,3,Early Morning,Z05,Burglary,Low,0.0,2.27,22.39,Clear,Police Patrol,Under Investigation
+INC01391,2025-02-13,20:37,20,Evening,Z03,Disturbance,Low,4.0,7.67,20.01,Rainy,Police Patrol,Resolved
+INC01392,2025-05-19,20:36,20,Evening,Z05,Burglary,Medium,2.0,5.42,33.87,Rainy,Police Patrol,Resolved
+INC01393,2025-05-30,20:37,20,Evening,Z03,Burglary,Low,3.0,4.65,19.24,Rainy,Mobile App,Under Investigation
+INC01394,2025-12-23,18:41,18,Evening,Z03,Theft,Medium,0.0,8.44,32.32,Clear,Phone,Under Investigation
+INC01395,2025-06-28,20:20,20,Evening,Z01,Traffic,Medium,5.0,8.5,28.24,Rainy,Police Patrol,Pending
+INC01396,2025-10-13,01:39,1,Late Night,Z03,Disturbance,Low,4.0,7.62,22.09,Clear,Phone,Under Investigation
+INC01397,2025-02-24,19:19,19,Evening,Z03,Disturbance,Low,2.0,0.56,10.0,Rainy,Mobile App,Resolved
+INC01398,2025-01-01,22:13,22,Late Night,Z05,Theft,Medium,5.0,9.46,24.47,Rainy,Mobile App,Under Investigation
+INC01399,2025-02-26,20:30,20,Evening,Z03,Traffic,Low,3.0,11.23,32.68,Foggy,Phone,Resolved
+INC01400,2025-10-22,00:40,0,Late Night,Z03,Disturbance,High,0.0,1.11,27.45,Clear,Police Patrol,Resolved
+INC01401,2025-12-16,22:18,22,Late Night,Z01,Theft,Medium,5.0,5.35,18.43,Clear,Mobile App,Resolved
+INC01402,2025-05-05,19:38,19,Evening,Z01,Burglary,Medium,1.0,8.09,35.79,Rainy,Police Patrol,Resolved
+INC01403,2025-07-17,21:20,21,Evening,Z02,Traffic,Medium,1.0,1.16,12.22,Clear,Mobile App,Under Investigation
+INC01404,2025-07-29,02:39,2,Early Morning,Z04,Burglary,Medium,2.0,9.92,30.83,Clear,Mobile App,Pending
+INC01405,2025-10-27,00:38,0,Late Night,Z03,Disturbance,Medium,3.0,11.96,43.28,Rainy,Mobile App,Under Investigation
+INC01406,2025-02-22,21:28,21,Evening,Z04,Harassment,Medium,5.0,7.83,25.74,Clear,Police Patrol,Under Investigation
+INC01407,2025-03-24,19:21,19,Evening,Z02,Traffic,Low,5.0,2.87,7.54,Foggy,Police Patrol,Resolved
+INC01408,2025-03-14,23:54,23,Late Night,Z04,Burglary,Low,4.0,3.15,11.62,Rainy,Mobile App,Pending
+INC01409,2025-03-20,20:02,20,Evening,Z05,Disturbance,Low,4.0,2.42,,Clear,Phone,Resolved
+INC01410,2025-01-30,02:55,2,Early Morning,Z02,Theft,Medium,5.0,6.3,16.02,Rainy,Mobile App,Under Investigation
+INC01411,2025-08-31,22:23,22,Late Night,Z03,Disturbance,Low,4.0,4.88,19.28,Foggy,Mobile App,Under Investigation
+INC01412,2025-11-17,22:08,22,Late Night,Z02,Harassment,High,2.0,7.08,26.97,Rainy,Phone,Resolved
+INC01413,2025-02-05,18:39,18,Evening,Z05,Traffic,Low,1.0,4.43,26.25,Foggy,Phone,Under Investigation
+INC01414,2025-03-07,21:09,21,Evening,Z01,Traffic,Medium,5.0,10.52,24.55,Foggy,Phone,Resolved
+INC01415,2025-06-25,23:54,23,Late Night,Z05,Traffic,High,2.0,4.08,21.69,Clear,Mobile App,Under Investigation
+INC01416,2025-02-25,22:11,22,Late Night,Z05,Theft,Medium,5.0,10.51,32.1,Rainy,Mobile App,Resolved
+INC01417,2025-01-14,00:09,0,Late Night,Z02,Traffic,Low,0.0,,30.79,Rainy,Mobile App,Pending
+INC01418,2025-04-08,21:20,21,Evening,Z05,Traffic,Medium,1.0,0.53,18.85,Foggy,Police Patrol,Pending
+INC01419,2025-07-26,21:46,21,Evening,Z02,Theft,Medium,5.0,3.88,11.11,Clear,Phone,Resolved
+INC01420,2025-02-27,21:02,21,Evening,Z01,Theft,High,5.0,8.53,24.23,Foggy,Mobile App,Resolved
+INC01421,2025-07-01,20:30,20,Evening,Z03,Theft,Low,4.0,1.56,12.2,Rainy,Mobile App,Pending
+INC01422,2025-02-18,19:49,19,Evening,Z05,Harassment,Low,5.0,3.29,7.83,Clear,Mobile App,Under Investigation
+INC01423,2025-05-30,02:25,2,Early Morning,Z01,Disturbance,Medium,5.0,1.43,8.36,Foggy,Police Patrol,Under Investigation
+INC01424,2025-11-29,23:08,23,Late Night,Z05,Burglary,Low,0.0,1.04,11.55,Clear,Mobile App,Pending
+INC01425,2025-12-22,20:11,20,Evening,Z01,Disturbance,Low,,11.86,24.64,Foggy,Police Patrol,Resolved
+INC01426,2025-10-08,18:39,18,Evening,Z03,Theft,High,,6.47,25.04,Foggy,Police Patrol,Resolved
+INC01427,2025-11-11,18:44,18,Evening,Z03,Harassment,Low,1.0,8.16,30.43,Foggy,Police Patrol,Resolved
+INC01428,2025-03-09,22:39,22,Late Night,Z03,Theft,Low,5.0,7.47,24.23,Rainy,Phone,Resolved
+INC01429,2025-04-29,00:10,0,Late Night,Z01,Harassment,Low,4.0,1.34,17.55,Foggy,Mobile App,Resolved
+INC01430,2025-03-12,21:36,21,Evening,Z02,Disturbance,Low,1.0,4.84,20.44,Foggy,Mobile App,Resolved
+INC01431,2025-11-11,01:17,1,Late Night,Z03,Disturbance,Low,0.0,10.36,25.75,Rainy,Police Patrol,Under Investigation
+INC01432,2025-06-21,03:13,3,Early Morning,Z01,Theft,Low,2.0,4.05,14.4,Foggy,Phone,Resolved
+INC01433,2025-03-31,04:34,4,Early Morning,Z04,Harassment,Low,3.0,11.43,28.49,Foggy,Phone,Under Investigation
+INC01434,2025-06-23,19:40,19,Evening,Z05,Traffic,High,5.0,2.95,28.41,Foggy,Mobile App,Under Investigation
+INC01435,2025-01-08,21:25,21,Evening,Z01,Burglary,Low,4.0,6.08,13.14,Clear,Mobile App,Under Investigation
+INC01436,2025-03-13,20:38,20,Evening,Z04,Disturbance,Low,1.0,7.63,29.38,Clear,Mobile App,Pending
+INC01437,2025-09-12,19:32,19,Evening,Z03,Burglary,Medium,0.0,4.32,22.02,Rainy,Phone,Resolved
+INC01438,2025-06-14,20:59,20,Evening,Z04,Harassment,Low,1.0,0.83,8.97,Rainy,Police Patrol,Resolved
+INC01439,2025-07-10,18:01,18,Evening,Z02,Theft,Low,2.0,11.21,21.77,Rainy,Mobile App,Resolved
+INC01440,2025-04-05,19:52,19,Evening,Z01,Theft,Medium,0.0,5.53,25.49,Rainy,Mobile App,Resolved
+INC01441,2025-05-09,19:53,19,Evening,Z05,Burglary,Low,4.0,1.58,19.93,Clear,Phone,Under Investigation
+INC01442,2025-01-11,18:02,18,Evening,Z04,Harassment,Medium,3.0,5.64,26.97,Rainy,Mobile App,Under Investigation
+INC01443,2025-06-04,18:56,18,Evening,Z04,Harassment,Low,5.0,8.49,21.47,Foggy,Mobile App,Resolved
+INC01444,2025-01-10,20:14,20,Evening,Z02,Traffic,Low,5.0,7.43,19.59,Clear,Police Patrol,Resolved
+INC01445,2025-11-06,18:19,18,Evening,Z04,Disturbance,Low,4.0,4.61,17.93,Rainy,Mobile App,Under Investigation
+INC01446,2025-06-06,03:57,3,Early Morning,Z01,Harassment,Low,3.0,4.75,10.4,Clear,Phone,Resolved
+INC01447,2025-10-31,21:38,21,Evening,Z04,Theft,Medium,5.0,3.48,14.8,Clear,Phone,Under Investigation
+INC01448,2025-08-05,20:20,20,Evening,Z01,Theft,Low,2.0,5.31,15.64,Rainy,Police Patrol,Pending
+INC01449,2025-03-24,01:40,1,Late Night,Z01,Harassment,Low,5.0,10.07,17.65,Clear,Mobile App,Resolved
+INC01450,2025-06-21,01:04,1,Late Night,Z04,Disturbance,Low,5.0,9.5,16.77,Foggy,Phone,Resolved
+INC01451,2025-05-21,19:50,19,Evening,Z05,Harassment,High,3.0,1.9,28.1,Rainy,Police Patrol,Under Investigation
+INC01452,2025-02-23,22:38,22,Late Night,Z03,Theft,High,3.0,6.5,33.91,Clear,Mobile App,Pending
+INC01453,2025-07-13,18:11,18,Evening,Z01,Disturbance,Medium,3.0,10.0,32.47,Rainy,Mobile App,Pending
+INC01454,2025-07-28,20:59,20,Evening,Z05,Traffic,Medium,3.0,7.37,29.38,Foggy,Phone,Resolved
+INC01455,2025-05-14,05:16,5,Early Morning,Z02,Burglary,High,3.0,3.48,28.37,Rainy,Phone,Resolved
+INC01456,2025-01-07,22:29,22,Late Night,Z04,Harassment,High,3.0,1.36,31.01,Clear,Police Patrol,Under Investigation
+INC01457,2025-08-28,03:52,3,Early Morning,Z02,Traffic,Low,,8.65,25.88,Foggy,Police Patrol,Under Investigation
+INC01458,2025-03-05,21:15,21,Evening,Z04,Theft,Low,1.0,5.0,,Clear,Phone,Under Investigation
+INC01459,2025-07-05,19:38,19,Evening,Z01,Theft,Low,5.0,11.5,22.5,Clear,Phone,Under Investigation
+INC01460,2025-10-08,18:36,18,Evening,Z05,Burglary,High,4.0,6.08,27.66,Clear,Police Patrol,Resolved
+INC01461,2025-11-08,23:27,23,Late Night,Z04,Burglary,Low,4.0,7.43,14.05,Foggy,Mobile App,Resolved
+INC01462,2025-08-01,22:05,22,Late Night,Z02,Traffic,Low,4.0,5.99,23.42,Rainy,Police Patrol,Under Investigation
+INC01463,2025-08-21,01:13,1,Late Night,Z04,Disturbance,Low,2.0,0.77,24.8,Foggy,Phone,Resolved
+INC01464,2025-11-19,22:42,22,Late Night,Z04,Theft,Low,,6.59,27.6,Clear,Mobile App,Resolved
+INC01465,2025-01-02,03:52,3,Early Morning,Z02,Burglary,Medium,3.0,4.1,25.06,Rainy,Phone,Resolved
+INC01466,2025-11-10,22:53,22,Late Night,Z04,Disturbance,Medium,0.0,7.45,31.24,Foggy,Phone,Resolved
+INC01467,2025-06-26,02:27,2,Early Morning,Z03,Traffic,Medium,3.0,4.84,18.45,Foggy,Police Patrol,Resolved
+INC01468,2025-01-28,20:30,20,Evening,Z02,Traffic,Medium,1.0,9.12,39.96,Foggy,Mobile App,Resolved
+INC01469,2025-08-13,23:14,23,Late Night,Z02,Theft,High,2.0,4.05,29.13,Foggy,Phone,Pending
+INC01470,2025-10-17,20:18,20,Evening,Z03,Harassment,High,3.0,4.51,23.87,Rainy,Mobile App,Resolved
+INC01471,2025-12-23,01:10,1,Late Night,Z02,Harassment,Medium,1.0,2.69,13.39,Foggy,Police Patrol,Resolved
+INC01472,2025-06-20,19:47,19,Evening,Z05,Disturbance,Medium,1.0,9.38,31.53,Foggy,Mobile App,Under Investigation
+INC01473,2025-03-10,03:42,3,Early Morning,Z02,Theft,Medium,2.0,6.26,27.34,Foggy,Mobile App,Resolved
+INC01474,2025-08-26,19:05,19,Evening,Z01,Traffic,Low,1.0,7.69,18.68,Foggy,Phone,Resolved
+INC01475,2025-05-19,22:52,22,Late Night,Z02,Harassment,Low,3.0,6.21,23.25,Foggy,Mobile App,Resolved
+INC01476,2025-01-09,21:37,21,Evening,Z04,Disturbance,Medium,2.0,1.32,16.06,Foggy,Police Patrol,Resolved
+INC01477,2025-01-18,02:55,2,Early Morning,Z03,Harassment,Medium,0.0,1.57,15.34,Rainy,Police Patrol,Under Investigation
+INC01478,2025-02-25,21:17,21,Evening,Z05,Traffic,Medium,4.0,2.97,18.29,Clear,Police Patrol,Resolved
+INC01479,2025-03-06,05:18,5,Early Morning,Z04,Theft,Medium,1.0,3.35,28.33,Clear,Police Patrol,Under Investigation
+INC01480,2025-05-11,23:40,23,Late Night,Z02,Disturbance,Low,2.0,5.01,14.26,Clear,Mobile App,Resolved
+INC01481,2025-06-05,18:28,18,Evening,Z02,Traffic,Medium,0.0,9.74,40.61,Clear,Phone,Resolved
+INC01482,2025-09-25,23:26,23,Late Night,Z03,Traffic,Low,0.0,3.65,23.46,Rainy,Police Patrol,Under Investigation
+INC01483,2025-02-25,18:59,18,Evening,Z05,Disturbance,Low,2.0,1.47,17.58,Clear,Police Patrol,Resolved
+INC01484,2025-04-10,22:10,22,Late Night,Z04,Burglary,Medium,2.0,5.85,36.08,Clear,Mobile App,Pending
+INC01485,2025-08-04,01:33,1,Late Night,Z05,Theft,Medium,1.0,0.51,16.13,Rainy,Police Patrol,Pending
+INC01486,2025-12-06,00:00,0,Late Night,Z02,Theft,Low,2.0,9.08,25.32,Rainy,Mobile App,Under Investigation
+INC01487,2025-06-23,22:52,22,Late Night,Z04,Traffic,Medium,4.0,9.24,25.46,Clear,Mobile App,Pending
+INC01488,2025-02-27,01:42,1,Late Night,Z04,Harassment,Medium,5.0,,30.74,Rainy,Police Patrol,Under Investigation
+INC01489,2025-02-07,19:11,19,Evening,Z05,Theft,Medium,4.0,10.4,34.81,Foggy,Mobile App,Under Investigation
+INC01490,2025-03-20,18:41,18,Evening,Z02,Harassment,Low,5.0,7.07,18.92,Rainy,Police Patrol,Pending
+INC01491,2025-02-22,20:40,20,Evening,Z03,Disturbance,Low,2.0,6.95,31.82,Rainy,Phone,Resolved
+INC01492,2025-10-17,19:52,19,Evening,Z02,Traffic,Medium,3.0,8.83,34.76,Foggy,Mobile App,Resolved
+INC01493,2025-04-21,22:00,22,Late Night,Z02,Disturbance,High,0.0,10.57,38.83,Rainy,Mobile App,Under Investigation
+INC01494,2025-12-10,22:40,22,Late Night,Z05,Disturbance,Low,2.0,8.17,25.73,Foggy,Police Patrol,Resolved
+INC01495,2025-03-02,19:57,19,Evening,Z04,Theft,Low,5.0,10.25,23.89,,Mobile App,Resolved
+INC01496,2025-01-29,04:03,4,Early Morning,Z03,Harassment,Low,2.0,2.39,7.18,Foggy,Mobile App,Pending
+INC01497,2025-10-22,20:59,20,Evening,Z03,Traffic,Low,3.0,6.27,20.19,Clear,Phone,Resolved
+INC01498,2025-03-22,22:30,22,Late Night,Z03,Disturbance,Medium,0.0,6.11,32.3,Rainy,Mobile App,Resolved
+INC01499,2025-09-12,20:45,20,Evening,Z05,Burglary,Low,3.0,5.84,20.96,Rainy,Mobile App,Under Investigation
+INC01500,2025-03-07,04:53,4,Early Morning,Z04,Theft,Low,3.0,3.52,8.25,Foggy,Mobile App,Under Investigation
+INC00844,2025-11-26,05:29,5,Early Morning,Z01,Theft,Low,3.0,9.73,28.97,Foggy,Police Patrol,Under Investigation
+INC00618,2025-03-11,22:01,22,Late Night,Z01,Harassment,Medium,0.0,,20.93,Clear,Mobile App,Resolved
+INC00429,2025-05-15,20:50,20,Evening,Z01,Harassment,Medium,1.0,1.79,17.68,,Mobile App,Pending
+INC00033,2025-06-25,22:43,22,Late Night,Z04,Harassment,Low,5.0,10.96,36.62,Clear,Police Patrol,Pending
+INC01154,2025-08-23,04:02,4,Early Morning,Z04,Theft,Medium,3.0,4.11,22.59,Rainy,Mobile App,Resolved
+INC01366,2025-09-18,20:18,20,Evening,Z02,Traffic,Medium,4.0,,11.32,Foggy,Police Patrol,Pending
+INC00099,2025-02-05,19:57,19,Evening,Z03,Disturbance,Low,3.0,1.2,5.94,Clear,Phone,Resolved
+INC00287,2025-10-01,19:12,19,Evening,Z04,Theft,Medium,4.0,0.86,14.91,Rainy,Phone,Under Investigation

@@ -1,0 +1,29 @@
+ASSIGNMENT 1: NIGHT-TIME POLICING
+
+Student: Ranveer
+Roll Number: 12413026
+
+OVERALL SUMMARY
+Total incidents: 1500
+Average response time: 23.68 minutes
+
+SHIFT ANALYSIS
+               incidents  average_response
+shift                                     
+Early Morning        170             23.26
+Evening              759             23.73
+Late Night           571             23.73
+
+ZONE ANALYSIS
+         incidents  average_response
+zone_id                             
+Z01            313             21.21
+Z02            295             22.56
+Z03            281             22.99
+Z04            300             24.44
+Z05            311             27.10
+
+STATISTICAL RESULTS
+               Test  Statistic       P_Value
+Pearson Correlation   0.634125 1.578166e-169
+      One-Way ANOVA   0.189424  8.274553e-01

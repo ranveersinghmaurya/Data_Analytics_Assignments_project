@@ -1,0 +1,37 @@
+[
+    {
+        "zone_id": "Z01",
+        "zone_name": "Central Zone",
+        "area_type": "Commercial",
+        "population_density": 12500,
+        "street_lighting_pct": 82
+    },
+    {
+        "zone_id": "Z02",
+        "zone_name": "Residential Zone",
+        "area_type": "Residential",
+        "population_density": 9000,
+        "street_lighting_pct": 76
+    },
+    {
+        "zone_id": "Z03",
+        "zone_name": "Market Zone",
+        "area_type": "Market",
+        "population_density": 14500,
+        "street_lighting_pct": 70
+    },
+    {
+        "zone_id": "Z04",
+        "zone_name": "Industrial Zone",
+        "area_type": "Industrial",
+        "population_density": 5500,
+        "street_lighting_pct": 65
+    },
+    {
+        "zone_id": "Z05",
+        "zone_name": "Outer Zone",
+        "area_type": "Suburban",
+        "population_density": 3200,
+        "street_lighting_pct": 58
+    }
+]

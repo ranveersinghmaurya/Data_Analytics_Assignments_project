@@ -1,0 +1,35 @@
+ASSIGNMENT 2: ITMS AND PEDESTRIAN SAFETY
+Student: Ranveer
+Roll Number: 12413026
+
+Total records: 1200
+Intersections: 40
+Zones: 5
+
+ITMS STATUS COMPARISON
+                accidents  pedestrians  rate_per_10000
+itms_installed                                        
+False                2328    7553655.0           3.082
+True                  502    2101746.0           2.388
+
+ROAD TYPE ANALYSIS
+                  accidents  pedestrians  rate_per_10000
+road_type                                               
+Highway                 648    2186616.0           2.963
+Main Road               579    2169709.0           2.669
+Market Road             571    2135623.0           2.674
+Residential Road       1032    3163453.0           3.262
+
+STATISTICAL TESTS
+               Test  Statistic  P_Value
+Pearson Correlation   0.279768 0.000000
+      One-Way ANOVA   4.381083 0.004473
+
+Chi-square statistic: 23.7818
+Chi-square p-value: 6.8526102e-06
+PCA variance retained: 43.98%
+
+Regression R2: 0.0469
+Regression MAE: 1.7058
+
+Total charts: 8

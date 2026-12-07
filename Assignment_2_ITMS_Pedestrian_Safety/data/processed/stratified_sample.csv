@@ -1,0 +1,241 @@
+intersection_id,month,month_index,zone_id,road_type,itms_installed,installation_date,camera_type,pedestrian_volume,vehicle_volume,average_speed,red_light_violations,speeding_violations,pedestrian_accidents,cyclist_accidents,total_accidents,fatalities,street_lighting_pct,crossing_quality,speed_bin,smoothed_speed,zone_id_source,road_type_source,lighting_source,crossing_quality_source,camera_type_source,installation_date_source,itms_planned_source,accident_category,cluster
+INT031,2025-07-01,18,Z01,Main Road,False,,Not Installed,10120.0,51176,59.65,21,20,4,0,4,0,84.0,Good,"(56.97, 64.95]",60.89298449612403,Z01,Main Road,84,Good,,,False,Higher,0
+INT037,2024-03-01,2,Z02,Residential Road,False,,Not Installed,9378.0,55514,62.72,17,19,0,1,1,0,83.0,Fair,"(56.97, 64.95]",60.89298449612403,Z02,Residential Road,83,Fair,,,False,Lower,0
+INT028,2025-07-01,18,Z03,Market Road,False,,Not Installed,9668.0,41769,34.19,19,21,1,0,1,0,78.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,78,Good,,,False,Lower,0
+INT017,2025-03-01,14,Z02,Residential Road,False,2025-08-01,Not Installed,11440.0,36579,52.23,13,15,3,2,5,0,86.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Higher,2
+INT034,2024-09-01,8,Z04,Main Road,False,,Not Installed,9288.0,60094,42.66,19,14,1,3,4,0,87.0,Poor,"(41.01, 48.99]",45.09608870967742,Z04,Main Road,87,Poor,,,False,Higher,0
+INT036,2026-02-01,25,Z01,Residential Road,False,,Not Installed,8999.0,28994,29.18,22,27,3,0,3,0,56.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,56,Good,,,False,Lower,1
+INT016,2024-07-01,6,Z01,Residential Road,False,2025-02-01,Not Installed,11419.0,61223,26.8,24,17,5,0,5,1,71.0,Fair,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,71,Fair,Speed Camera,2025-02-01,True,Higher,1
+INT003,2024-05-01,4,Z03,Residential Road,False,2025-08-01,Not Installed,5915.0,45155,59.41,16,17,0,1,1,0,54.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,1
+INT030,2025-05-01,16,Z05,Main Road,False,,Not Installed,5972.0,55216,34.6,17,24,2,0,2,0,70.0,Poor,"(33.03, 41.01]",37.37434042553191,Z05,Main Road,70,Poor,,,False,Lower,1
+INT030,2024-02-01,1,Z05,Main Road,False,,Not Installed,4610.0,67428,37.02,16,16,1,0,1,1,70.0,Poor,"(33.03, 41.01]",37.37434042553191,Z05,Main Road,70,Poor,,,False,Lower,1
+INT022,2025-11-01,22,Z02,Market Road,False,,Not Installed,9848.0,31492,47.76,25,29,1,1,2,0,80.0,Fair,"(41.01, 48.99]",45.09608870967742,Z02,Market Road,55,Fair,,,False,Lower,0
+INT028,2025-06-01,17,Z03,Market Road,False,,Not Installed,7305.0,73500,30.02,29,18,3,0,3,0,78.0,Good,"(25.01, 33.03]",28.85174672489083,Z03,Market Road,78,Good,,,False,Lower,0
+INT037,2024-02-01,1,Z02,Residential Road,False,,Not Installed,8954.0,64347,62.89,17,32,5,1,6,2,83.0,Fair,"(56.97, 64.95]",60.89298449612403,Z02,Residential Road,83,Fair,,,False,Higher,0
+INT020,2025-01-01,12,Z05,Residential Road,False,2025-08-01,Not Installed,10666.0,25927,48.18,18,21,7,2,9,2,62.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Higher,1
+INT014,2024-11-01,10,Z04,Market Road,False,2025-03-01,Not Installed,10006.0,58619,58.72,13,18,2,1,3,0,65.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Lower,1
+INT027,2025-07-01,18,Z02,Residential Road,False,,Not Installed,5004.0,36942,60.34,12,19,1,2,3,0,81.0,Poor,"(56.97, 64.95]",60.89298449612403,Z02,Residential Road,81,Poor,,,False,Lower,2
+INT001,2025-03-01,14,Z01,Residential Road,False,2025-08-01,Not Installed,8686.0,38220,48.25,14,12,3,2,5,0,83.0,Fair,"(41.01, 48.99]",45.09608870967742,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Higher,2
+INT001,2025-04-01,15,Z01,Residential Road,False,2025-08-01,Not Installed,10091.0,47578,42.5,22,18,4,0,4,1,83.0,Fair,"(41.01, 48.99]",45.09608870967742,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Higher,0
+INT034,2025-12-01,23,Z04,Main Road,False,,Not Installed,10387.0,51016,34.49,21,23,2,0,2,0,87.0,Poor,"(33.03, 41.01]",37.37434042553191,Z04,Main Road,87,Poor,,,False,Lower,0
+INT039,2024-05-01,4,Z04,Residential Road,False,,Not Installed,8969.0,26110,37.91,17,18,5,0,5,0,80.0,Fair,"(33.03, 41.01]",37.37434042553191,Z04,Residential Road,80,Fair,,,False,Higher,0
+INT032,2024-12-01,11,Z02,Highway,False,,Not Installed,5653.0,36399,52.86,18,21,3,0,3,0,62.0,Poor,"(48.99, 56.97]",53.14195652173913,Z02,Highway,62,Poor,,,False,Lower,1
+INT030,2024-12-01,11,Z05,Main Road,False,,Not Installed,11946.0,33590,61.26,14,22,2,1,3,0,80.0,Poor,"(56.97, 64.95]",60.89298449612403,Z05,Main Road,70,Poor,,,False,Lower,0
+INT010,2024-02-01,1,Z05,Main Road,False,2025-09-01,Not Installed,6697.0,71268,64.33,17,17,4,1,5,0,80.0,Good,"(56.97, 64.95]",60.89298449612403,Z05,Main Road,80,Good,Speed Camera,2025-09-01,True,Higher,0
+INT026,2026-02-01,25,Z01,Highway,False,,Not Installed,7491.0,37549,61.62,20,18,1,1,2,0,97.0,Good,"(56.97, 64.95]",60.89298449612403,Z01,Highway,97,Good,,,False,Lower,0
+INT027,2024-01-01,0,Z02,Residential Road,False,,Not Installed,7269.0,64844,35.99,14,21,0,2,2,0,81.0,Poor,"(33.03, 41.01]",37.37434042553191,Z02,Residential Road,81,Poor,,,False,Lower,0
+INT024,2024-02-01,1,Z04,Highway,False,,Not Installed,9657.0,58336,31.09,17,23,2,0,2,0,68.0,Good,"(25.01, 33.03]",28.85174672489083,Z04,Highway,68,Good,,,False,Lower,1
+INT029,2025-09-01,20,Z04,Main Road,False,,Not Installed,4266.0,73944,51.74,19,25,3,0,3,0,99.0,Good,"(48.99, 56.97]",53.14195652173913,Z04,Main Road,99,Good,,,False,Lower,0
+INT003,2024-06-01,5,Z03,Residential Road,False,2025-08-01,Not Installed,11398.0,43592,45.36,20,21,10,1,11,2,54.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Higher,1
+INT028,2026-03-01,26,Z03,Market Road,False,,Not Installed,11913.0,76477,37.36,18,26,6,2,8,0,78.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,78,Good,,,False,Higher,1
+INT009,2025-03-01,14,Z04,Market Road,False,2025-07-01,Not Installed,10506.0,48325,57.01,12,15,4,4,8,0,99.0,Poor,"(56.97, 64.95]",60.89298449612403,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Higher,2
+INT027,2025-11-01,22,Z02,Residential Road,False,,Not Installed,8128.0,38053,48.8,16,16,2,0,2,0,81.0,Poor,"(41.01, 48.99]",45.09608870967742,Z02,Residential Road,81,Poor,,,False,Lower,2
+INT007,2024-04-01,3,Z02,Main Road,False,2025-03-01,Not Installed,5863.0,63636,50.25,8,24,1,2,3,0,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Main Road,96,Fair,Speed Camera,2025-03-01,True,Lower,0
+INT026,2024-04-01,3,Z01,Highway,False,,Not Installed,11410.0,64533,29.72,19,19,2,0,2,1,97.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Highway,97,Good,,,False,Lower,0
+INT039,2025-03-01,14,Z04,Residential Road,False,,Not Installed,6968.0,59667,30.49,25,15,1,0,1,0,80.0,Fair,"(25.01, 33.03]",28.85174672489083,Z04,Residential Road,80,Fair,,,False,Lower,0
+INT015,2024-02-01,1,Z05,Market Road,False,2025-08-01,Not Installed,11016.0,27917,25.48,19,19,0,0,0,0,96.0,Fair,"(25.01, 33.03]",28.85174672489083,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT033,2026-06-01,29,Z03,Market Road,False,,Not Installed,5778.0,69590,43.34,18,22,3,0,3,0,97.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Market Road,97,Fair,,,False,Lower,0
+INT029,2026-01-01,24,Z04,Main Road,False,,Not Installed,7979.0,38484,47.01,26,18,1,0,1,0,99.0,Good,"(41.01, 48.99]",45.09608870967742,Z04,Main Road,99,Good,,,False,Lower,0
+INT034,2025-09-01,20,Z04,Main Road,False,,Not Installed,9979.0,65832,60.51,15,24,6,1,7,2,87.0,Poor,"(56.97, 64.95]",60.89298449612403,Z04,Main Road,87,Poor,,,False,Higher,0
+INT024,2025-01-01,12,Z04,Highway,False,,Not Installed,11894.0,51785,59.75,23,30,5,0,5,0,68.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Highway,68,Good,,,False,Higher,1
+INT017,2024-05-01,4,Z02,Residential Road,False,2025-08-01,Not Installed,6727.0,35336,32.23,15,13,3,0,3,0,86.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT018,2024-05-01,4,Z03,Highway,False,2025-07-01,Not Installed,6985.0,36224,60.97,17,28,1,2,3,0,75.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Highway,75,Fair,Red-Light Camera,2025-07-01,True,Lower,0
+INT036,2024-06-01,5,Z01,Residential Road,False,,Not Installed,8995.0,54387,33.06,19,14,6,0,6,0,56.0,Good,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,56,Good,,,False,Higher,1
+INT027,2026-02-01,25,Z02,Residential Road,False,,Not Installed,8749.0,54237,35.91,21,20,2,0,2,0,81.0,Poor,"(33.03, 41.01]",37.37434042553191,Z02,Residential Road,81,Poor,,,False,Lower,0
+INT003,2025-04-01,15,Z03,Residential Road,False,2025-08-01,Not Installed,5476.0,37771,42.27,31,20,0,0,0,0,80.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,0
+INT033,2024-03-01,2,Z03,Market Road,False,,Not Installed,11170.0,47104,35.49,15,17,4,0,4,0,97.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,97,Fair,,,False,Higher,0
+INT021,2024-10-01,9,Z01,Main Road,False,,Not Installed,7367.0,74383,59.9,17,13,3,2,5,1,57.0,Good,"(56.97, 64.95]",60.89298449612403,Z01,Main Road,57,Good,,,False,Higher,1
+INT035,2024-02-01,1,Z05,Highway,False,,Not Installed,7024.0,27396,45.36,19,21,3,0,3,0,75.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Highway,75,Poor,,,False,Lower,0
+INT003,2025-02-01,13,Z03,Residential Road,False,2025-08-01,Not Installed,6006.0,61341,27.23,12,21,0,0,0,0,54.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,1
+INT018,2024-11-01,10,Z03,Highway,False,2025-07-01,Not Installed,4141.0,54030,29.32,21,17,0,0,0,0,75.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Highway,75,Fair,Red-Light Camera,2025-07-01,True,Lower,1
+INT014,2024-03-01,2,Z04,Market Road,False,2025-03-01,Not Installed,9717.0,79511,29.76,19,14,1,0,1,0,65.0,Good,"(25.01, 33.03]",28.85174672489083,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Lower,1
+INT019,2025-02-01,13,Z04,Highway,False,2025-04-01,Not Installed,6281.0,26916,44.31,15,24,1,0,1,0,99.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Lower,0
+INT031,2024-06-01,5,Z01,Main Road,False,,Not Installed,7652.0,28442,26.68,27,20,0,0,0,0,84.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Main Road,84,Good,,,False,Lower,0
+INT032,2024-06-01,5,Z02,Highway,False,,Not Installed,4733.0,52463,59.11,17,16,3,1,4,0,62.0,Poor,"(56.97, 64.95]",60.89298449612403,Z02,Highway,62,Poor,,,False,Higher,1
+INT019,2024-04-01,3,Z04,Highway,False,2025-04-01,Not Installed,7604.0,78596,45.36,21,24,1,0,1,0,99.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Lower,0
+INT022,2024-06-01,5,Z02,Market Road,False,,Not Installed,6020.0,51106,25.5,17,19,1,0,1,0,55.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Market Road,55,Fair,,,False,Lower,1
+INT034,2025-07-01,18,Z04,Main Road,False,,Not Installed,7977.0,25790,45.1,20,27,3,0,3,0,87.0,Poor,"(41.01, 48.99]",45.09608870967742,Z04,Main Road,87,Poor,,,False,Lower,0
+INT040,2025-01-01,12,Z05,Market Road,False,,Not Installed,9299.0,68795,45.03,28,21,3,1,4,0,80.0,Good,"(41.01, 48.99]",45.09608870967742,Z05,Market Road,71,Good,,,False,Higher,0
+INT004,2024-04-01,3,Z04,Residential Road,False,2025-09-01,Not Installed,11798.0,31893,25.92,17,25,5,0,5,1,56.0,Fair,"(25.01, 33.03]",28.85174672489083,Z04,Residential Road,56,Fair,Red-Light Camera,2025-09-01,True,Higher,1
+INT005,2025-07-01,18,Z05,Highway,False,2025-08-01,Not Installed,10628.0,60385,26.48,22,26,2,2,4,1,66.0,Good,"(25.01, 33.03]",28.85174672489083,Z05,Highway,66,Good,Both,2025-08-01,True,Higher,1
+INT022,2026-03-01,26,Z02,Market Road,False,,Not Installed,7465.0,43087,44.68,18,14,1,1,2,0,55.0,Fair,"(41.01, 48.99]",45.09608870967742,Z02,Market Road,55,Fair,,,False,Lower,1
+INT015,2024-06-01,5,Z05,Market Road,False,2025-08-01,Not Installed,6979.0,47627,57.31,16,23,2,0,2,0,96.0,Fair,"(56.97, 64.95]",60.89298449612403,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT015,2025-02-01,13,Z05,Market Road,False,2025-08-01,Not Installed,9477.0,47203,35.31,20,24,1,0,1,0,96.0,Fair,"(33.03, 41.01]",37.37434042553191,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT030,2026-01-01,24,Z05,Main Road,False,,Not Installed,6199.0,38696,54.77,15,18,3,1,4,0,70.0,Poor,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,70,Poor,,,False,Higher,1
+INT029,2026-04-01,27,Z04,Main Road,False,,Not Installed,11741.0,61833,49.68,24,25,4,1,5,0,99.0,Good,"(48.99, 56.97]",53.14195652173913,Z04,Main Road,99,Good,,,False,Higher,0
+INT017,2025-05-01,16,Z02,Residential Road,False,2025-08-01,Not Installed,5356.0,45948,39.1,20,17,1,1,2,0,86.0,Fair,"(33.03, 41.01]",37.37434042553191,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT002,2025-01-01,12,Z02,Highway,False,2025-02-01,Not Installed,9695.0,39560,57.89,19,17,8,1,9,0,81.0,Good,"(56.97, 64.95]",60.89298449612403,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Higher,0
+INT017,2025-04-01,15,Z02,Residential Road,False,2025-08-01,Not Installed,6956.0,43414,60.34,23,22,1,0,1,0,86.0,Fair,"(56.97, 64.95]",60.89298449612403,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT032,2026-02-01,25,Z02,Highway,False,,Not Installed,10871.0,50686,61.63,20,16,8,4,12,2,62.0,Poor,"(56.97, 64.95]",60.89298449612403,Z02,Highway,62,Poor,,,False,Higher,1
+INT040,2024-11-01,10,Z05,Market Road,False,,Not Installed,7358.0,69926,54.71,17,21,0,2,2,0,71.0,Good,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,71,Good,,,False,Lower,1
+INT020,2024-08-01,7,Z05,Residential Road,False,2025-08-01,Not Installed,8128.0,45311,40.03,22,16,3,2,5,0,62.0,Poor,"(33.03, 41.01]",37.37434042553191,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Higher,1
+INT002,2024-08-01,7,Z02,Highway,False,2025-02-01,Not Installed,7676.0,61943,35.62,21,15,1,2,3,1,81.0,Good,"(33.03, 41.01]",37.37434042553191,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,0
+INT026,2024-03-01,2,Z01,Highway,False,,Not Installed,10211.0,35591,53.37,18,18,3,1,4,0,97.0,Good,"(48.99, 56.97]",53.14195652173913,Z01,Highway,97,Good,,,False,Higher,0
+INT022,2025-10-01,21,Z02,Market Road,False,,Not Installed,10936.0,33783,56.19,18,18,4,1,5,0,55.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Market Road,55,Fair,,,False,Higher,1
+INT033,2025-09-01,20,Z03,Market Road,False,,Not Installed,7226.0,60368,45.36,19,23,2,0,2,0,97.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Market Road,97,Fair,,,False,Lower,0
+INT025,2025-08-01,19,Z05,Main Road,False,,Not Installed,4607.0,51744,41.92,18,23,1,0,1,0,61.0,Fair,"(41.01, 48.99]",45.09608870967742,Z05,Main Road,61,Fair,,,False,Lower,1
+INT024,2024-03-01,2,Z04,Highway,False,,Not Installed,10831.0,44626,40.54,18,16,2,0,2,0,68.0,Good,"(33.03, 41.01]",37.37434042553191,Z04,Highway,68,Good,,,False,Lower,1
+INT004,2024-08-01,7,Z04,Residential Road,False,2025-09-01,Not Installed,11999.0,38000,43.51,17,19,6,1,7,0,56.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Residential Road,56,Fair,Red-Light Camera,2025-09-01,True,Higher,1
+INT034,2025-11-01,22,Z04,Main Road,False,,Not Installed,10859.0,47743,63.5,12,13,1,0,1,0,87.0,Poor,"(56.97, 64.95]",60.89298449612403,Z04,Main Road,87,Poor,,,False,Lower,2
+INT023,2026-02-01,25,Z03,Residential Road,False,,Not Installed,9790.0,50983,60.18,26,13,5,0,5,0,61.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Residential Road,61,Fair,,,False,Higher,1
+INT034,2026-05-01,28,Z04,Main Road,False,,Not Installed,8094.0,71184,55.85,18,21,4,0,4,1,87.0,Poor,"(48.99, 56.97]",53.14195652173913,Z04,Main Road,87,Poor,,,False,Higher,0
+INT009,2024-07-01,6,Z04,Market Road,False,2025-07-01,Not Installed,7770.0,32383,51.21,17,24,4,0,4,0,99.0,Poor,"(48.99, 56.97]",53.14195652173913,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Higher,0
+INT016,2024-12-01,11,Z01,Residential Road,False,2025-02-01,Not Installed,7649.0,57721,54.72,21,18,1,1,2,0,71.0,Fair,"(48.99, 56.97]",53.14195652173913,Z01,Residential Road,71,Fair,Speed Camera,2025-02-01,True,Lower,1
+INT024,2024-10-01,9,Z04,Highway,False,,Not Installed,11584.0,64818,47.42,27,19,5,2,7,2,68.0,Good,"(41.01, 48.99]",45.09608870967742,Z04,Highway,68,Good,,,False,Higher,1
+INT009,2024-06-01,5,Z04,Market Road,False,2025-07-01,Not Installed,7009.0,35123,40.6,12,21,3,1,4,0,99.0,Poor,"(33.03, 41.01]",37.37434042553191,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Higher,0
+INT034,2024-07-01,6,Z04,Main Road,False,,Not Installed,8662.0,79837,37.94,25,27,1,2,3,0,87.0,Poor,"(33.03, 41.01]",37.37434042553191,Z04,Main Road,87,Poor,,,False,Lower,0
+INT020,2024-07-01,6,Z05,Residential Road,False,2025-08-01,Not Installed,4281.0,26498,25.65,17,23,1,1,2,0,62.0,Poor,"(25.01, 33.03]",28.85174672489083,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Lower,1
+INT025,2025-11-01,22,Z05,Main Road,False,,Not Installed,9463.0,34904,60.59,15,15,3,2,5,0,61.0,Fair,"(56.97, 64.95]",60.89298449612403,Z05,Main Road,61,Fair,,,False,Higher,1
+INT022,2025-06-01,17,Z02,Market Road,False,,Not Installed,4746.0,32965,58.42,17,14,2,0,2,0,55.0,Fair,"(56.97, 64.95]",60.89298449612403,Z02,Market Road,55,Fair,,,False,Lower,1
+INT024,2024-08-01,7,Z04,Highway,False,,Not Installed,7966.0,63576,40.91,13,21,2,2,4,0,68.0,Good,"(33.03, 41.01]",37.37434042553191,Z04,Highway,68,Good,,,False,Higher,1
+INT013,2024-06-01,5,Z03,Residential Road,False,2025-02-01,Not Installed,11272.0,61179,58.73,11,14,5,1,6,1,87.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Higher,2
+INT012,2024-11-01,10,Z02,Market Road,False,2025-05-01,Not Installed,10716.0,26181,60.83,18,17,3,0,3,0,88.0,Good,"(56.97, 64.95]",60.89298449612403,Z02,Market Road,88,Good,Speed Camera,2025-05-01,True,Lower,0
+INT001,2024-08-01,7,Z01,Residential Road,False,2025-08-01,Not Installed,6245.0,46449,25.41,14,16,0,0,0,0,83.0,Fair,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,0
+INT014,2024-06-01,5,Z04,Market Road,False,2025-03-01,Not Installed,4851.0,66801,62.22,16,20,2,1,3,0,65.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Lower,1
+INT039,2025-12-01,23,Z04,Residential Road,False,,Not Installed,5309.0,40561,59.84,15,21,0,0,0,0,80.0,Fair,"(56.97, 64.95]",60.89298449612403,Z04,Residential Road,80,Fair,,,False,Lower,0
+INT006,2025-05-01,16,Z01,Residential Road,False,2025-08-01,Not Installed,8774.0,28936,32.49,21,18,1,0,1,0,63.0,Poor,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Lower,1
+INT015,2024-07-01,6,Z05,Market Road,False,2025-08-01,Not Installed,9185.0,70224,37.14,9,16,1,1,2,0,96.0,Fair,"(33.03, 41.01]",37.37434042553191,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT032,2024-01-01,0,Z02,Highway,False,,Not Installed,6928.0,66761,63.72,13,19,5,2,7,0,62.0,Poor,"(56.97, 64.95]",60.89298449612403,Z02,Highway,62,Poor,,,False,Higher,1
+INT031,2025-11-01,22,Z01,Main Road,False,,Not Installed,11798.0,44823,25.81,15,29,0,1,1,0,84.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Main Road,84,Good,,,False,Lower,0
+INT018,2024-06-01,5,Z03,Highway,False,2025-07-01,Not Installed,4676.0,44757,31.92,16,19,0,0,0,0,75.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Highway,75,Fair,Red-Light Camera,2025-07-01,True,Lower,1
+INT023,2024-02-01,1,Z03,Residential Road,False,,Not Installed,5297.0,40825,53.46,21,20,1,0,1,0,61.0,Fair,"(48.99, 56.97]",53.14195652173913,Z03,Residential Road,61,Fair,,,False,Lower,1
+INT035,2026-01-01,24,Z05,Highway,False,,Not Installed,5071.0,34648,33.62,29,17,2,0,2,0,75.0,Poor,"(33.03, 41.01]",37.37434042553191,Z05,Highway,75,Poor,,,False,Lower,1
+INT006,2024-08-01,7,Z01,Residential Road,False,2025-08-01,Not Installed,4354.0,41775,35.65,16,21,2,1,3,0,63.0,Poor,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Lower,1
+INT022,2026-04-01,27,Z02,Market Road,False,,Not Installed,6063.0,72268,29.6,9,18,1,0,1,0,55.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Market Road,55,Fair,,,False,Lower,2
+INT038,2026-05-01,28,Z03,Market Road,False,,Not Installed,8150.0,29549,43.9,23,17,1,0,1,0,92.0,Good,"(41.01, 48.99]",45.09608870967742,Z03,Market Road,92,Good,,,False,Lower,0
+INT025,2024-07-01,6,Z05,Main Road,False,,Not Installed,4102.0,74593,36.43,16,15,0,0,0,0,61.0,Fair,"(33.03, 41.01]",37.37434042553191,Z05,Main Road,61,Fair,,,False,Lower,1
+INT035,2025-11-01,22,Z05,Highway,False,,Not Installed,8004.0,33935,41.73,26,18,1,2,3,0,75.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Highway,75,Poor,,,False,Lower,1
+INT036,2025-07-01,18,Z01,Residential Road,False,,Not Installed,9372.0,44442,30.46,17,18,5,1,6,1,56.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,56,Good,,,False,Higher,1
+INT035,2024-06-01,5,Z05,Highway,False,,Not Installed,6019.0,77293,56.2,14,23,0,1,1,0,75.0,Poor,"(48.99, 56.97]",53.14195652173913,Z05,Highway,75,Poor,,,False,Lower,0
+INT027,2026-05-01,28,Z02,Residential Road,False,,Not Installed,6401.0,34056,27.24,16,20,3,1,4,0,81.0,Poor,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,81,Poor,,,False,Higher,0
+INT033,2025-10-01,21,Z03,Market Road,False,,Not Installed,8117.0,30655,35.02,16,28,0,1,1,0,97.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,97,Fair,,,False,Lower,0
+INT013,2024-08-01,7,Z03,Residential Road,False,2025-02-01,Not Installed,8417.0,70089,31.91,14,19,2,2,4,0,87.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Higher,0
+INT031,2024-05-01,4,Z01,Main Road,False,,Not Installed,4393.0,60533,57.52,28,18,0,0,0,0,84.0,Good,"(56.97, 64.95]",60.89298449612403,Z01,Main Road,84,Good,,,False,Lower,0
+INT033,2024-06-01,5,Z03,Market Road,False,,Not Installed,8586.0,29525,35.41,16,25,1,0,1,0,97.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,97,Fair,,,False,Lower,0
+INT007,2024-08-01,7,Z02,Main Road,False,2025-03-01,Not Installed,8499.0,34461,45.36,14,23,0,1,1,0,96.0,Fair,"(41.01, 48.99]",45.09608870967742,Z02,Main Road,96,Fair,Speed Camera,2025-03-01,True,Lower,0
+INT005,2024-03-01,2,Z05,Highway,False,2025-08-01,Not Installed,9866.0,67010,25.95,17,24,1,0,1,0,66.0,Good,"(25.01, 33.03]",28.85174672489083,Z05,Highway,66,Good,Both,2025-08-01,True,Lower,1
+INT040,2026-05-01,28,Z05,Market Road,False,,Not Installed,11942.0,52882,29.48,15,18,1,0,1,0,71.0,Good,"(25.01, 33.03]",28.85174672489083,Z05,Market Road,71,Good,,,False,Lower,2
+INT030,2025-12-01,23,Z05,Main Road,False,,Not Installed,8661.0,31519,56.29,14,22,3,0,3,0,70.0,Poor,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,70,Poor,,,False,Lower,1
+INT034,2026-03-01,26,Z04,Main Road,False,,Not Installed,9674.0,69398,57.44,21,16,5,2,7,0,87.0,Poor,"(56.97, 64.95]",60.89298449612403,Z04,Main Road,87,Poor,,,False,Higher,0
+INT030,2026-05-01,28,Z05,Main Road,False,,Not Installed,9507.0,26971,56.7,16,20,5,1,6,0,70.0,Poor,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,70,Poor,,,False,Higher,1
+INT029,2024-11-01,10,Z04,Main Road,False,,Not Installed,9753.0,44672,58.58,17,20,2,2,4,0,99.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Main Road,99,Good,,,False,Higher,0
+INT034,2025-01-01,12,Z04,Main Road,False,,Not Installed,10158.0,25402,44.48,16,12,2,1,3,0,87.0,Poor,"(41.01, 48.99]",45.09608870967742,Z04,Main Road,87,Poor,,,False,Lower,2
+INT038,2024-02-01,1,Z03,Market Road,False,,Not Installed,8763.0,62527,36.21,19,17,1,0,1,0,92.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,92,Good,,,False,Lower,0
+INT025,2025-02-01,13,Z05,Main Road,False,,Not Installed,8409.0,35190,42.51,21,18,4,1,5,1,61.0,Fair,"(41.01, 48.99]",45.09608870967742,Z05,Main Road,61,Fair,,,False,Higher,1
+INT004,2025-05-01,16,Z04,Residential Road,False,2025-09-01,Not Installed,11702.0,59377,55.85,21,29,6,1,7,0,56.0,Fair,"(48.99, 56.97]",53.14195652173913,Z04,Residential Road,56,Fair,Red-Light Camera,2025-09-01,True,Higher,1
+INT027,2025-08-01,19,Z02,Residential Road,False,,Not Installed,5114.0,68519,58.58,17,34,0,2,2,0,81.0,Poor,"(56.97, 64.95]",60.89298449612403,Z02,Residential Road,81,Poor,,,False,Lower,0
+INT021,2025-11-01,22,Z01,Main Road,False,,Not Installed,7141.0,41348,31.0,23,18,2,1,3,0,57.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Main Road,57,Good,,,False,Lower,1
+INT037,2025-12-01,23,Z02,Residential Road,False,,Not Installed,8267.0,66897,26.08,13,23,2,0,2,0,83.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,83,Fair,,,False,Lower,0
+INT006,2024-06-01,5,Z01,Residential Road,False,2025-08-01,Not Installed,9466.0,66328,42.39,10,30,6,2,8,1,63.0,Poor,"(41.01, 48.99]",45.09608870967742,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Higher,1
+INT008,2024-10-01,9,Z03,Highway,False,2025-07-01,Not Installed,7839.0,46257,59.38,14,15,4,3,7,1,68.0,Good,"(56.97, 64.95]",60.89298449612403,Z03,Highway,68,Good,Both,2025-07-01,True,Higher,1
+INT002,2024-12-01,11,Z02,Highway,False,2025-02-01,Not Installed,7990.0,64553,37.09,20,17,1,1,2,0,81.0,Good,"(33.03, 41.01]",37.37434042553191,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,0
+INT003,2024-09-01,8,Z03,Residential Road,False,2025-08-01,Not Installed,9639.0,38178,25.62,21,17,2,1,3,0,54.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,1
+INT022,2024-11-01,10,Z02,Market Road,False,,Not Installed,11396.0,61971,40.96,13,25,3,1,4,0,55.0,Fair,"(33.03, 41.01]",37.37434042553191,Z02,Market Road,55,Fair,,,False,Higher,1
+INT037,2025-09-01,20,Z02,Residential Road,False,,Not Installed,11028.0,65440,48.28,19,13,0,1,1,0,83.0,Fair,"(41.01, 48.99]",45.09608870967742,Z02,Residential Road,83,Fair,,,False,Lower,0
+INT009,2024-03-01,2,Z04,Market Road,False,2025-07-01,Not Installed,8562.0,41137,51.75,18,21,8,3,11,1,99.0,Poor,"(48.99, 56.97]",53.14195652173913,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Higher,0
+INT036,2024-11-01,10,Z01,Residential Road,False,,Not Installed,11802.0,25613,52.82,19,18,5,2,7,0,56.0,Good,"(48.99, 56.97]",53.14195652173913,Z01,Residential Road,56,Good,,,False,Higher,1
+INT011,2024-07-01,6,Z01,Main Road,False,2025-01-01,Not Installed,5689.0,56619,36.6,17,15,0,0,0,0,98.0,Good,"(33.03, 41.01]",37.37434042553191,Z01,Main Road,98,Good,Both,2025-01-01,True,Lower,0
+INT040,2025-02-01,13,Z05,Market Road,False,,Not Installed,10383.0,50308,27.41,19,19,2,0,2,0,71.0,Good,"(25.01, 33.03]",28.85174672489083,Z05,Market Road,71,Good,,,False,Lower,1
+INT038,2024-07-01,6,Z03,Market Road,False,,Not Installed,4586.0,53728,49.99,18,21,0,0,0,0,92.0,Good,"(48.99, 56.97]",53.14195652173913,Z03,Market Road,92,Good,,,False,Lower,0
+INT036,2025-06-01,17,Z01,Residential Road,False,,Not Installed,6398.0,31278,41.92,16,24,4,2,6,0,56.0,Good,"(41.01, 48.99]",45.09608870967742,Z01,Residential Road,56,Good,,,False,Higher,1
+INT001,2024-06-01,5,Z01,Residential Road,False,2025-08-01,Not Installed,10877.0,48046,39.12,26,17,0,1,1,0,83.0,Fair,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,0
+INT036,2024-12-01,11,Z01,Residential Road,False,,Not Installed,5987.0,31568,52.19,20,23,0,0,0,0,56.0,Good,"(48.99, 56.97]",53.14195652173913,Z01,Residential Road,56,Good,,,False,Lower,1
+INT026,2025-12-01,23,Z01,Highway,False,,Not Installed,5863.0,38786,37.12,19,20,1,0,1,0,97.0,Good,"(33.03, 41.01]",37.37434042553191,Z01,Highway,97,Good,,,False,Lower,0
+INT037,2025-10-01,21,Z02,Residential Road,False,,Not Installed,5689.0,26176,33.08,15,20,1,0,1,0,83.0,Fair,"(33.03, 41.01]",37.37434042553191,Z02,Residential Road,83,Fair,,,False,Lower,0
+INT004,2024-07-01,6,Z04,Residential Road,False,2025-09-01,Not Installed,9832.0,27613,34.84,18,12,2,0,2,0,56.0,Fair,"(33.03, 41.01]",37.37434042553191,Z04,Residential Road,56,Fair,Red-Light Camera,2025-09-01,True,Lower,1
+INT017,2024-02-01,1,Z02,Residential Road,False,2025-08-01,Not Installed,10726.0,32698,56.84,19,20,4,1,5,0,86.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Higher,0
+INT028,2026-04-01,27,Z03,Market Road,False,,Not Installed,8918.0,55736,45.36,28,21,3,1,4,0,78.0,Good,"(41.01, 48.99]",45.09608870967742,Z03,Market Road,78,Good,,,False,Higher,0
+INT032,2025-10-01,21,Z02,Highway,False,,Not Installed,6460.0,28785,49.89,9,29,3,0,3,0,62.0,Poor,"(48.99, 56.97]",53.14195652173913,Z02,Highway,62,Poor,,,False,Lower,1
+INT023,2025-05-01,16,Z03,Residential Road,False,,Not Installed,6380.0,38482,31.23,16,14,0,0,0,0,61.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,61,Fair,,,False,Lower,1
+INT014,2024-01-01,0,Z04,Market Road,False,2025-03-01,Not Installed,10914.0,76352,54.6,26,26,3,1,4,1,65.0,Good,"(48.99, 56.97]",53.14195652173913,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Higher,1
+INT024,2025-05-01,16,Z04,Highway,False,,Not Installed,7862.0,37857,54.04,12,23,2,0,2,0,68.0,Good,"(48.99, 56.97]",53.14195652173913,Z04,Highway,68,Good,,,False,Lower,1
+INT019,2024-03-01,2,Z04,Highway,False,2025-04-01,Not Installed,11597.0,39165,60.84,17,16,9,0,9,0,99.0,Fair,"(56.97, 64.95]",60.89298449612403,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Higher,0
+INT038,2025-01-01,12,Z03,Market Road,False,,Not Installed,8128.0,44109,40.05,18,7,1,0,1,0,92.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,92,Good,,,False,Lower,2
+INT034,2024-01-01,0,Z04,Main Road,False,,Not Installed,5511.0,71407,39.2,16,18,2,0,2,0,87.0,Poor,"(33.03, 41.01]",37.37434042553191,Z04,Main Road,87,Poor,,,False,Lower,0
+INT018,2025-04-01,15,Z03,Highway,False,2025-07-01,Not Installed,7050.0,39693,29.33,17,21,0,0,0,0,75.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Highway,75,Fair,Red-Light Camera,2025-07-01,True,Lower,1
+INT023,2025-02-01,13,Z03,Residential Road,False,,Not Installed,8719.0,68576,34.58,13,23,5,0,5,0,61.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Residential Road,61,Fair,,,False,Higher,1
+INT006,2024-04-01,3,Z01,Residential Road,False,2025-08-01,Not Installed,6858.0,26782,37.92,15,18,1,1,2,0,63.0,Poor,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Lower,1
+INT029,2026-05-01,28,Z04,Main Road,False,,Not Installed,7547.0,58938,50.72,24,22,1,1,2,0,99.0,Good,"(48.99, 56.97]",53.14195652173913,Z04,Main Road,99,Good,,,False,Lower,0
+INT034,2026-01-01,24,Z04,Main Road,False,,Not Installed,11433.0,39422,54.16,18,16,4,0,4,0,87.0,Poor,"(48.99, 56.97]",53.14195652173913,Z04,Main Road,87,Poor,,,False,Higher,0
+INT017,2025-02-01,13,Z02,Residential Road,False,2025-08-01,Not Installed,5443.0,57055,52.37,24,22,4,1,5,0,86.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Higher,0
+INT010,2024-07-01,6,Z05,Main Road,False,2025-09-01,Not Installed,4396.0,65325,62.72,21,28,0,0,0,0,80.0,Good,"(56.97, 64.95]",60.89298449612403,Z05,Main Road,80,Good,Speed Camera,2025-09-01,True,Lower,0
+INT002,2024-02-01,1,Z02,Highway,False,2025-02-01,Not Installed,8128.0,31144,57.13,17,15,3,3,6,0,81.0,Good,"(56.97, 64.95]",60.89298449612403,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Higher,0
+INT036,2025-08-01,19,Z01,Residential Road,False,,Not Installed,8041.0,74563,34.69,18,17,2,1,3,1,56.0,Good,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,56,Good,,,False,Lower,1
+INT017,2024-12-01,11,Z02,Residential Road,False,2025-08-01,Not Installed,11233.0,52412,34.36,14,17,2,0,2,0,86.0,Fair,"(33.03, 41.01]",37.37434042553191,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT008,2024-01-01,0,Z03,Highway,False,2025-07-01,Not Installed,5434.0,38307,56.82,17,23,1,0,1,0,68.0,Good,"(48.99, 56.97]",53.14195652173913,Z03,Highway,68,Good,Both,2025-07-01,True,Lower,1
+INT024,2026-02-01,25,Z04,Highway,False,,Not Installed,5147.0,33541,31.95,17,22,0,0,0,0,68.0,Good,"(25.01, 33.03]",28.85174672489083,Z04,Highway,68,Good,,,False,Lower,1
+INT037,2024-01-01,0,Z02,Residential Road,False,,Not Installed,7773.0,32090,30.01,12,17,3,0,3,2,83.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,83,Fair,,,False,Lower,0
+INT016,2024-09-01,8,Z01,Residential Road,False,2025-02-01,Not Installed,10299.0,78966,57.33,20,33,4,0,4,0,71.0,Fair,"(56.97, 64.95]",60.89298449612403,Z01,Residential Road,71,Fair,Speed Camera,2025-02-01,True,Higher,1
+INT001,2025-06-01,17,Z01,Residential Road,False,2025-08-01,Not Installed,5076.0,28037,52.55,20,24,0,0,0,0,83.0,Fair,"(48.99, 56.97]",53.14195652173913,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,0
+INT015,2025-03-01,14,Z05,Market Road,False,2025-08-01,Not Installed,5198.0,54183,51.02,14,28,2,1,3,0,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,0
+INT028,2025-01-01,12,Z03,Market Road,False,,Not Installed,10738.0,78172,33.68,17,15,1,0,1,0,78.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,78,Good,,,False,Lower,1
+INT009,2024-01-01,0,Z04,Market Road,False,2025-07-01,Not Installed,7868.0,58595,53.56,17,18,6,1,7,0,99.0,Poor,"(48.99, 56.97]",53.14195652173913,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Higher,0
+INT003,2024-01-01,0,Z03,Residential Road,False,2025-08-01,Not Installed,6098.0,71405,40.97,14,21,3,2,5,1,54.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Higher,1
+INT025,2025-05-01,16,Z05,Main Road,False,,Not Installed,4809.0,68211,64.52,28,22,4,0,4,0,61.0,Fair,"(56.97, 64.95]",60.89298449612403,Z05,Main Road,61,Fair,,,False,Higher,1
+INT025,2024-11-01,10,Z05,Main Road,False,,Not Installed,6889.0,68838,54.1,20,18,0,0,0,0,61.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,61,Fair,,,False,Lower,1
+INT020,2024-12-01,11,Z05,Residential Road,False,2025-08-01,Not Installed,7596.0,27152,39.4,17,24,0,2,2,1,62.0,Poor,"(33.03, 41.01]",37.37434042553191,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Lower,1
+INT024,2025-06-01,17,Z04,Highway,False,,Not Installed,7887.0,25231,28.67,14,20,2,1,3,1,68.0,Good,"(25.01, 33.03]",28.85174672489083,Z04,Highway,68,Good,,,False,Lower,1
+INT033,2024-01-01,0,Z03,Market Road,False,,Not Installed,5574.0,46851,40.6,15,21,0,1,1,0,97.0,Fair,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,97,Fair,,,False,Lower,0
+INT007,2024-07-01,6,Z02,Main Road,False,2025-03-01,Not Installed,8128.0,52487,38.85,25,17,1,0,1,0,96.0,Fair,"(33.03, 41.01]",37.37434042553191,Z02,Main Road,96,Fair,Speed Camera,2025-03-01,True,Lower,0
+INT010,2024-10-01,9,Z05,Main Road,False,2025-09-01,Not Installed,8433.0,51342,54.99,17,19,4,1,5,0,80.0,Good,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,80,Good,Speed Camera,2025-09-01,True,Higher,0
+INT018,2024-10-01,9,Z03,Highway,False,2025-07-01,Not Installed,7469.0,78026,45.36,10,24,3,0,3,0,75.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Highway,75,Fair,Red-Light Camera,2025-07-01,True,Lower,1
+INT020,2025-06-01,17,Z05,Residential Road,False,2025-08-01,Not Installed,8655.0,76168,55.75,16,20,4,1,5,0,62.0,Poor,"(48.99, 56.97]",53.14195652173913,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Higher,1
+INT029,2025-06-01,17,Z04,Main Road,False,,Not Installed,9311.0,31581,60.89,18,18,2,0,2,0,99.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Main Road,99,Good,,,False,Lower,0
+INT002,2024-09-01,8,Z02,Highway,False,2025-02-01,Not Installed,10512.0,50975,33.8,12,27,1,0,1,0,81.0,Good,"(33.03, 41.01]",37.37434042553191,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,0
+INT016,2024-10-01,9,Z01,Residential Road,False,2025-02-01,Not Installed,6872.0,40181,53.54,17,22,2,1,3,1,71.0,Fair,"(48.99, 56.97]",53.14195652173913,Z01,Residential Road,71,Fair,Speed Camera,2025-02-01,True,Lower,1
+INT038,2024-06-01,5,Z03,Market Road,False,,Not Installed,8554.0,45306,37.48,14,12,4,0,4,1,80.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Market Road,92,Good,,,False,Higher,2
+INT028,2025-12-01,23,Z03,Market Road,False,,Not Installed,11659.0,64439,60.79,23,14,3,0,3,0,78.0,Good,"(56.97, 64.95]",60.89298449612403,Z03,Market Road,78,Good,,,False,Lower,0
+INT019,2024-02-01,1,Z04,Highway,False,2025-04-01,Not Installed,6440.0,75239,58.76,14,20,4,0,4,0,99.0,Fair,"(56.97, 64.95]",60.89298449612403,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Higher,0
+INT005,2026-02-01,25,Z05,Highway,True,2025-08-01,Both,4555.0,28598,28.31,15,17,3,0,3,0,66.0,Good,"(25.01, 33.03]",28.85174672489083,Z05,Highway,66,Good,Both,2025-08-01,True,Lower,1
+INT008,2026-05-01,28,Z03,Highway,True,2025-07-01,Both,10383.0,79658,54.96,14,15,3,1,4,0,68.0,Good,"(48.99, 56.97]",53.14195652173913,Z03,Highway,68,Good,Both,2025-07-01,True,Higher,2
+INT019,2025-12-01,23,Z04,Highway,True,2025-04-01,Speed Camera,4257.0,71381,42.33,13,11,1,0,1,0,99.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Lower,2
+INT009,2026-04-01,27,Z04,Market Road,True,2025-07-01,Speed Camera,9193.0,46822,47.07,16,8,2,0,2,1,99.0,Poor,"(41.01, 48.99]",45.09608870967742,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Lower,2
+INT009,2025-11-01,22,Z04,Market Road,True,2025-07-01,Speed Camera,10799.0,63057,34.41,10,16,2,0,2,0,99.0,Poor,"(33.03, 41.01]",37.37434042553191,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Lower,2
+INT001,2025-10-01,21,Z01,Residential Road,True,2025-08-01,Both,6828.0,49518,58.78,9,8,0,3,3,0,83.0,Fair,"(56.97, 64.95]",60.89298449612403,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,2
+INT002,2025-09-01,20,Z02,Highway,True,2025-02-01,Speed Camera,4361.0,61122,39.21,8,19,0,0,0,0,81.0,Good,"(33.03, 41.01]",37.37434042553191,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,2
+INT003,2025-10-01,21,Z03,Residential Road,True,2025-08-01,Red-Light Camera,7503.0,39655,47.31,13,16,3,0,3,1,54.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,1
+INT017,2026-02-01,25,Z02,Residential Road,True,2025-08-01,Speed Camera,10648.0,62427,50.09,9,21,4,0,4,0,86.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Higher,2
+INT011,2026-04-01,27,Z01,Main Road,True,2025-01-01,Both,7675.0,72833,62.68,8,7,0,0,0,0,98.0,Good,"(56.97, 64.95]",60.89298449612403,Z01,Main Road,98,Good,Both,2025-01-01,True,Lower,2
+INT015,2025-10-01,21,Z05,Market Road,True,2025-08-01,Speed Camera,5759.0,40459,53.0,16,8,1,0,1,0,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT015,2026-04-01,27,Z05,Market Road,True,2025-08-01,Speed Camera,5032.0,56305,25.71,11,6,0,0,0,0,96.0,Fair,"(25.01, 33.03]",28.85174672489083,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT020,2026-03-01,26,Z05,Residential Road,True,2025-08-01,Both,11931.0,56402,45.36,10,6,3,0,3,0,62.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Lower,2
+INT013,2026-05-01,28,Z03,Residential Road,True,2025-02-01,Both,5107.0,44166,25.05,10,23,0,0,0,0,87.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT014,2026-06-01,29,Z04,Market Road,True,2025-03-01,Speed Camera,7700.0,40484,48.98,13,12,0,1,1,0,65.0,Good,"(41.01, 48.99]",45.09608870967742,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Lower,2
+INT013,2026-01-01,24,Z03,Residential Road,True,2025-02-01,Both,10411.0,70017,60.23,9,12,2,1,3,0,87.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT013,2025-12-01,23,Z03,Residential Road,True,2025-02-01,Both,9014.0,39234,29.43,10,8,2,1,3,0,87.0,Fair,"(25.01, 33.03]",28.85174672489083,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT020,2026-06-01,29,Z05,Residential Road,True,2025-08-01,Both,11223.0,78266,46.53,10,16,4,1,5,0,62.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Higher,2
+INT006,2026-05-01,28,Z01,Residential Road,True,2025-08-01,Speed Camera,8861.0,36883,63.11,10,14,5,2,7,0,63.0,Poor,"(56.97, 64.95]",60.89298449612403,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Higher,2
+INT006,2025-10-01,21,Z01,Residential Road,True,2025-08-01,Speed Camera,8419.0,42124,58.09,14,10,4,1,5,1,63.0,Poor,"(56.97, 64.95]",60.89298449612403,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Higher,2
+INT020,2026-01-01,24,Z05,Residential Road,True,2025-08-01,Both,10175.0,73555,43.8,11,7,2,0,2,0,62.0,Poor,"(41.01, 48.99]",45.09608870967742,Z05,Residential Road,62,Poor,Both,2025-08-01,True,Lower,2
+INT008,2025-12-01,23,Z03,Highway,True,2025-07-01,Both,11385.0,72456,48.39,10,9,3,1,4,0,68.0,Good,"(41.01, 48.99]",45.09608870967742,Z03,Highway,68,Good,Both,2025-07-01,True,Higher,2
+INT017,2026-03-01,26,Z02,Residential Road,True,2025-08-01,Speed Camera,4053.0,70596,29.44,11,7,0,0,0,0,86.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT006,2026-04-01,27,Z01,Residential Road,True,2025-08-01,Speed Camera,4776.0,59041,59.98,10,9,2,2,4,0,63.0,Poor,"(56.97, 64.95]",60.89298449612403,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Higher,2
+INT001,2025-11-01,22,Z01,Residential Road,True,2025-08-01,Both,4420.0,28650,27.61,15,12,0,0,0,0,83.0,Fair,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,2
+INT017,2026-05-01,28,Z02,Residential Road,True,2025-08-01,Speed Camera,4746.0,78743,49.64,7,7,0,0,0,0,86.0,Fair,"(48.99, 56.97]",53.14195652173913,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT001,2026-04-01,27,Z01,Residential Road,True,2025-08-01,Both,11367.0,25062,36.89,11,16,1,2,3,0,83.0,Fair,"(33.03, 41.01]",37.37434042553191,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,2
+INT002,2026-03-01,26,Z02,Highway,True,2025-02-01,Speed Camera,6630.0,68301,41.26,11,17,0,0,0,0,81.0,Good,"(41.01, 48.99]",45.09608870967742,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,2
+INT001,2026-06-01,29,Z01,Residential Road,True,2025-08-01,Both,11397.0,59163,27.17,7,16,2,1,3,0,83.0,Fair,"(25.01, 33.03]",28.85174672489083,Z01,Residential Road,83,Fair,Both,2025-08-01,True,Lower,2
+INT003,2026-05-01,28,Z03,Residential Road,True,2025-08-01,Red-Light Camera,7507.0,38700,42.46,12,10,6,0,6,1,54.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Higher,2
+INT006,2025-12-01,23,Z01,Residential Road,True,2025-08-01,Speed Camera,6861.0,40655,42.45,14,13,4,3,7,1,63.0,Poor,"(41.01, 48.99]",45.09608870967742,Z01,Residential Road,63,Poor,Speed Camera,2025-08-01,True,Higher,2
+INT019,2025-05-01,16,Z04,Highway,True,2025-04-01,Speed Camera,11064.0,37790,43.49,11,11,1,0,1,0,99.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Lower,2
+INT008,2026-03-01,26,Z03,Highway,True,2025-07-01,Both,6414.0,38106,38.4,8,9,2,0,2,1,68.0,Good,"(33.03, 41.01]",37.37434042553191,Z03,Highway,68,Good,Both,2025-07-01,True,Lower,2
+INT013,2025-09-01,20,Z03,Residential Road,True,2025-02-01,Both,4954.0,77997,41.45,8,12,0,0,0,0,87.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT019,2025-04-01,15,Z04,Highway,True,2025-04-01,Speed Camera,6105.0,25341,42.85,8,11,3,1,4,0,99.0,Fair,"(41.01, 48.99]",45.09608870967742,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Higher,2
+INT003,2026-06-01,29,Z03,Residential Road,True,2025-08-01,Red-Light Camera,5429.0,62948,50.26,4,12,2,0,2,0,54.0,Fair,"(48.99, 56.97]",53.14195652173913,Z03,Residential Road,54,Fair,Red-Light Camera,2025-08-01,True,Lower,2
+INT011,2025-03-01,14,Z01,Main Road,True,2025-01-01,Both,5548.0,36260,32.83,18,10,0,0,0,0,98.0,Good,"(25.01, 33.03]",28.85174672489083,Z01,Main Road,98,Good,Both,2025-01-01,True,Lower,0
+INT010,2026-01-01,24,Z05,Main Road,True,2025-09-01,Speed Camera,11417.0,66866,56.82,7,17,3,0,3,0,80.0,Good,"(48.99, 56.97]",53.14195652173913,Z05,Main Road,80,Good,Speed Camera,2025-09-01,True,Lower,2
+INT002,2025-08-01,19,Z02,Highway,True,2025-02-01,Speed Camera,9936.0,40698,42.76,12,16,2,1,3,0,81.0,Good,"(41.01, 48.99]",45.09608870967742,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,2
+INT015,2025-11-01,22,Z05,Market Road,True,2025-08-01,Speed Camera,7352.0,57025,49.6,8,9,0,0,0,0,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT009,2025-10-01,21,Z04,Market Road,True,2025-07-01,Speed Camera,5099.0,37671,48.05,10,10,1,0,1,0,99.0,Poor,"(41.01, 48.99]",45.09608870967742,Z04,Market Road,99,Poor,Speed Camera,2025-07-01,True,Lower,2
+INT017,2025-11-01,22,Z02,Residential Road,True,2025-08-01,Speed Camera,11519.0,33596,25.23,10,14,1,0,1,0,86.0,Fair,"(25.01, 33.03]",28.85174672489083,Z02,Residential Road,86,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT013,2025-03-01,14,Z03,Residential Road,True,2025-02-01,Both,10059.0,62794,63.92,7,12,2,1,3,0,87.0,Fair,"(56.97, 64.95]",60.89298449612403,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT008,2025-09-01,20,Z03,Highway,True,2025-07-01,Both,5891.0,35413,57.68,18,11,3,0,3,0,68.0,Good,"(56.97, 64.95]",60.89298449612403,Z03,Highway,68,Good,Both,2025-07-01,True,Lower,2
+INT015,2026-03-01,26,Z05,Market Road,True,2025-08-01,Speed Camera,9135.0,63531,49.21,9,7,2,1,3,1,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Lower,2
+INT013,2026-06-01,29,Z03,Residential Road,True,2025-02-01,Both,8128.0,48749,46.71,10,13,2,1,3,0,87.0,Fair,"(41.01, 48.99]",45.09608870967742,Z03,Residential Road,87,Fair,Both,2025-02-01,True,Lower,2
+INT008,2025-10-01,21,Z03,Highway,True,2025-07-01,Both,7092.0,26319,28.83,15,12,0,0,0,0,68.0,Good,"(25.01, 33.03]",28.85174672489083,Z03,Highway,68,Good,Both,2025-07-01,True,Lower,2
+INT011,2025-07-01,18,Z01,Main Road,True,2025-01-01,Both,7605.0,65891,45.36,13,13,0,2,2,0,98.0,Good,"(41.01, 48.99]",45.09608870967742,Z01,Main Road,98,Good,Both,2025-01-01,True,Lower,2
+INT015,2026-01-01,24,Z05,Market Road,True,2025-08-01,Speed Camera,8950.0,70429,52.71,11,10,3,1,4,0,96.0,Fair,"(48.99, 56.97]",53.14195652173913,Z05,Market Road,96,Fair,Speed Camera,2025-08-01,True,Higher,2
+INT011,2026-02-01,25,Z01,Main Road,True,2025-01-01,Both,10856.0,71485,54.28,11,8,4,1,5,2,98.0,Good,"(48.99, 56.97]",53.14195652173913,Z01,Main Road,98,Good,Both,2025-01-01,True,Higher,2
+INT019,2026-02-01,25,Z04,Highway,True,2025-04-01,Speed Camera,11556.0,36128,64.63,11,12,2,0,2,0,99.0,Fair,"(56.97, 64.95]",60.89298449612403,Z04,Highway,99,Fair,Speed Camera,2025-04-01,True,Lower,2
+INT014,2026-05-01,28,Z04,Market Road,True,2025-03-01,Speed Camera,8128.0,40811,57.9,6,11,3,0,3,0,65.0,Good,"(56.97, 64.95]",60.89298449612403,Z04,Market Road,65,Good,Speed Camera,2025-03-01,True,Lower,2
+INT002,2025-12-01,23,Z02,Highway,True,2025-02-01,Speed Camera,6664.0,54980,45.36,10,16,1,0,1,0,81.0,Good,"(41.01, 48.99]",45.09608870967742,Z02,Highway,81,Good,Speed Camera,2025-02-01,True,Lower,2

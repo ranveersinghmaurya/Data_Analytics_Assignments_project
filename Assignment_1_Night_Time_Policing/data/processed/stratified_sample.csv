@@ -1,0 +1,301 @@
+incident_id,incident_date,incident_time,hour,shift,zone_id,incident_type,severity,patrol_units,patrol_distance_km,response_time_min,weather,reporting_channel,resolution_status,response_bin,response_time_smoothed,zone_name,area_type,population_density,street_lighting_pct,available_patrol_units,average_patrol_distance_km,cluster
+INC00782,2025-08-03,19:04,19,Evening,Z04,Disturbance,High,2.0,8.82,40.72,Rainy,Phone,Resolved,"(39.259, 48.574]",43.278212025316456,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00280,2025-03-21,21:48,21,Evening,Z02,Disturbance,High,0.0,11.59,48.53,Rainy,Mobile App,Resolved,"(39.259, 48.574]",43.278212025316456,Residential Zone,Residential,9000,76,6,6.42,1
+INC01313,2025-05-07,22:12,22,Late Night,Z03,Traffic,High,4.0,9.56,34.94,Rainy,Police Patrol,Pending,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00197,2025-02-11,23:26,23,Late Night,Z01,Harassment,High,4.0,8.81,19.23,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00771,2025-07-03,19:16,19,Evening,Z03,Disturbance,High,4.0,6.89,23.58,Rainy,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00996,2025-10-16,19:26,19,Evening,Z04,Burglary,High,1.0,11.14,40.14,Rainy,Police Patrol,Resolved,"(39.259, 48.574]",43.278212025316456,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00668,2025-02-19,21:12,21,Evening,Z05,Harassment,High,1.0,7.22,35.99,Clear,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01284,2025-12-24,04:51,4,Early Morning,Z04,Traffic,High,4.0,6.53,33.32,Clear,Mobile App,Pending,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,6,3.43,2
+INC00442,2025-09-15,23:57,23,Late Night,Z03,Traffic,High,5.0,2.89,22.46,Foggy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC00012,2025-11-09,18:42,18,Evening,Z05,Disturbance,High,1.0,5.01,30.17,Clear,Phone,Pending,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01174,2025-01-18,00:47,0,Late Night,Z01,Burglary,High,3.0,11.46,36.05,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC00289,2025-04-01,19:46,19,Evening,Z01,Disturbance,High,4.0,3.45,33.52,Rainy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,3,2.22,0
+INC01110,2025-11-01,20:13,20,Evening,Z04,Harassment,High,5.0,4.14,20.19,Foggy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00441,2025-04-01,22:24,22,Late Night,Z05,Harassment,High,0.0,3.31,44.89,Clear,Police Patrol,Resolved,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00356,2025-06-15,02:12,2,Early Morning,Z02,Traffic,High,2.0,11.61,23.58,Rainy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,4.71,1
+INC01072,2025-12-09,02:22,2,Early Morning,Z03,Theft,High,5.0,4.81,21.8,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,4,4.03,0
+INC01365,2025-01-22,21:09,21,Evening,Z05,Disturbance,High,0.0,10.7,48.57375,Rainy,Police Patrol,Under Investigation,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00010,2025-04-06,02:00,2,Early Morning,Z01,Traffic,High,0.0,6.31,28.63,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,9.2,1
+INC01042,2025-02-18,22:40,22,Late Night,Z04,Burglary,High,3.0,11.4,46.23,Foggy,Phone,Resolved,"(39.259, 48.574]",43.278212025316456,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01248,2025-01-31,00:43,0,Late Night,Z05,Burglary,High,1.0,11.74,48.57375,Rainy,Mobile App,Under Investigation,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00309,2025-08-06,20:53,20,Evening,Z04,Theft,High,3.0,0.74,15.42,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01006,2025-11-02,19:55,19,Evening,Z01,Theft,High,5.0,1.02,9.91,Rainy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC01219,2025-11-24,20:33,20,Evening,Z02,Traffic,High,0.0,2.51,26.93,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00633,2025-04-09,01:49,1,Late Night,Z02,Traffic,High,3.0,8.28,29.84,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC01012,2025-04-21,19:27,19,Evening,Z03,Traffic,High,5.0,10.12,41.95,Clear,Mobile App,Under Investigation,"(39.259, 48.574]",43.278212025316456,Market Zone,Market,14500,70,7,9.8,1
+INC00123,2025-04-22,20:33,20,Evening,Z03,Disturbance,High,3.0,10.3,40.83,Foggy,Mobile App,Resolved,"(39.259, 48.574]",43.278212025316456,Market Zone,Market,14500,70,7,9.8,1
+INC01187,2025-11-06,00:04,0,Late Night,Z01,Traffic,High,5.0,6.13,24.06,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC01455,2025-05-14,05:16,5,Early Morning,Z02,Burglary,High,3.0,3.48,28.37,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,4.71,1
+INC00175,2025-09-08,03:03,3,Early Morning,Z01,Traffic,High,0.0,2.88,18.89,Rainy,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,9.2,1
+INC00414,2025-11-05,04:15,4,Early Morning,Z05,Disturbance,High,1.0,7.72,40.1,Foggy,Police Patrol,Pending,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,7,7.12,2
+INC01153,2025-01-30,21:41,21,Evening,Z01,Traffic,High,0.0,2.9,31.51,Foggy,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,3,2.22,0
+INC00949,2025-09-08,21:19,21,Evening,Z04,Traffic,High,0.0,1.89,21.13,Clear,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01004,2025-10-16,04:16,4,Early Morning,Z01,Disturbance,High,2.0,6.64,19.35,Rainy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,9.2,1
+INC01160,2025-01-11,21:32,21,Evening,Z04,Traffic,High,4.0,5.71,21.54,Clear,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00675,2025-08-16,21:02,21,Evening,Z02,Disturbance,High,3.0,0.72,23.58,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00642,2025-03-23,21:23,21,Evening,Z03,Harassment,High,3.0,11.13,37.15,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,7,9.8,1
+INC01159,2025-10-07,20:02,20,Evening,Z03,Disturbance,High,3.0,4.1,21.87,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC01452,2025-02-23,22:38,22,Late Night,Z03,Theft,High,3.0,6.5,33.91,Clear,Mobile App,Pending,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00724,2025-02-22,23:56,23,Late Night,Z02,Theft,High,1.0,5.3,40.13,Rainy,Police Patrol,Under Investigation,"(39.259, 48.574]",43.278212025316456,Residential Zone,Residential,9000,76,6,7.0,1
+INC00221,2025-12-03,19:07,19,Evening,Z03,Theft,High,1.0,10.21,33.31,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,7,9.8,1
+INC00958,2025-09-10,20:45,20,Evening,Z04,Disturbance,High,5.0,6.26,31.1,Foggy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00121,2025-07-09,23:28,23,Late Night,Z05,Traffic,High,0.0,7.09,43.73,Foggy,Phone,Pending,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00069,2025-10-15,19:41,19,Evening,Z04,Theft,High,5.0,5.05,22.65,Clear,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00790,2025-08-06,22:43,22,Late Night,Z03,Disturbance,High,0.0,7.16,33.62,Rainy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC01369,2025-01-24,20:43,20,Evening,Z05,Theft,High,5.0,10.36,41.25,Clear,Police Patrol,Resolved,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01371,2025-05-05,19:56,19,Evening,Z03,Theft,Low,3.0,5.3,48.57375,Foggy,Mobile App,Under Investigation,"(39.259, 48.574]",43.278212025316456,Market Zone,Market,14500,70,7,9.8,1
+INC00969,2025-08-13,01:57,1,Late Night,Z02,Harassment,Low,1.0,2.09,8.86,Rainy,Police Patrol,Under Investigation,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,7.0,1
+INC00299,2025-07-15,18:22,18,Evening,Z01,Harassment,Low,4.0,9.19,21.74,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC01193,2025-05-12,02:00,2,Early Morning,Z04,Theft,Low,1.0,5.49,15.65,Rainy,Police Patrol,Pending,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,6,3.43,0
+INC00407,2025-02-05,18:06,18,Evening,Z04,Harassment,Low,3.0,2.12,13.28,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01197,2025-11-29,19:14,19,Evening,Z01,Harassment,Low,0.0,8.12,23.22,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00564,2025-12-01,23:16,23,Late Night,Z02,Theft,Low,4.0,11.58,23.04,Rainy,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC00046,2025-11-16,01:57,1,Late Night,Z01,Theft,Low,0.0,10.66,34.76,Foggy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC00095,2025-08-06,22:38,22,Late Night,Z02,Theft,Low,5.0,3.66,2.0,Clear,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,7.0,1
+INC00709,2025-12-30,23:26,23,Late Night,Z01,Traffic,Low,4.0,1.92,11.61,Clear,Police Patrol,Pending,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC01441,2025-05-09,19:53,19,Evening,Z05,Burglary,Low,4.0,1.58,19.93,Clear,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00013,2025-05-05,18:13,18,Evening,Z01,Theft,Low,3.0,8.0,24.05,Clear,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00177,2025-05-19,18:42,18,Evening,Z04,Traffic,Low,3.0,9.07,26.4,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01070,2025-02-21,21:24,21,Evening,Z05,Burglary,Low,4.0,3.1,18.47,Foggy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01362,2025-09-04,19:08,19,Evening,Z03,Disturbance,Low,3.0,5.81,23.88,Clear,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00646,2025-06-12,19:21,19,Evening,Z05,Traffic,Low,1.0,9.37,32.4,Rainy,Police Patrol,Pending,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01273,2025-12-16,02:48,2,Early Morning,Z01,Theft,Low,1.0,10.7,31.6,Foggy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,9.2,1
+INC00742,2025-08-10,18:35,18,Evening,Z03,Burglary,Low,0.0,10.79,29.74,Clear,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC01150,2025-10-10,19:14,19,Evening,Z04,Theft,Low,4.0,0.87,5.86,Foggy,Police Patrol,Resolved,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00297,2025-06-04,01:04,1,Late Night,Z02,Traffic,Low,0.0,8.78,26.23,Clear,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC01134,2025-04-20,01:08,1,Late Night,Z02,Traffic,Low,5.0,11.96,28.93,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC01139,2025-11-18,02:29,2,Early Morning,Z05,Traffic,Low,0.0,11.23,40.77,Foggy,Mobile App,Under Investigation,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00409,2025-07-23,20:31,20,Evening,Z04,Disturbance,Low,4.0,5.84,13.84,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00450,2025-11-15,22:42,22,Late Night,Z04,Traffic,Low,3.0,1.45,5.64,Rainy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01133,2025-12-14,21:48,21,Evening,Z01,Traffic,Low,4.0,3.32,2.35,Rainy,Police Patrol,Pending,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC01407,2025-03-24,19:21,19,Evening,Z02,Traffic,Low,5.0,2.87,7.54,Foggy,Police Patrol,Resolved,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,6.42,1
+INC00910,2025-02-13,18:18,18,Evening,Z01,Traffic,Low,2.0,5.85,10.83,Clear,Mobile App,Pending,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC00726,2025-05-25,00:53,0,Late Night,Z01,Burglary,Low,3.0,3.21,11.12,Foggy,Police Patrol,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,6.18,1
+INC01117,2025-07-30,20:22,20,Evening,Z05,Theft,Low,1.0,11.58,39.72,Clear,Police Patrol,Resolved,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00339,2025-02-04,18:40,18,Evening,Z04,Disturbance,Low,0.0,5.88,24.94,Rainy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00974,2025-06-25,05:27,5,Early Morning,Z05,Theft,Low,1.0,11.03,35.83,Rainy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00486,2025-12-04,20:10,20,Evening,Z02,Harassment,Low,1.0,11.52,29.97,Clear,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,6.42,1
+INC01128,2025-02-27,22:35,22,Late Night,Z03,Disturbance,Low,4.0,6.65,20.41,Rainy,Phone,Pending,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00658,2025-11-11,18:13,18,Evening,Z02,Disturbance,Low,5.0,11.23,14.67,Rainy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC01135,2025-08-02,00:25,0,Late Night,Z01,Theft,Low,1.0,6.22,21.93,Foggy,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC01172,2025-12-20,20:10,20,Evening,Z02,Harassment,Low,1.0,2.23,17.01,Rainy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC00955,2025-05-14,18:37,18,Evening,Z05,Traffic,Low,1.0,9.6,34.28,Clear,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01325,2025-08-14,21:30,21,Evening,Z02,Harassment,Low,3.0,0.97,12.8,Clear,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC01300,2025-08-14,01:49,1,Late Night,Z01,Traffic,Low,1.0,2.62,21.76,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC00467,2025-09-24,21:29,21,Evening,Z03,Traffic,Low,0.0,2.42,18.03,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC01446,2025-06-06,03:57,3,Early Morning,Z01,Harassment,Low,3.0,4.75,10.4,Clear,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,9.2,1
+INC00316,2025-10-09,18:59,18,Evening,Z03,Traffic,Low,0.0,11.05,38.03,Foggy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,7,9.8,1
+INC00897,2025-07-04,20:48,20,Evening,Z01,Harassment,Low,2.0,0.8,10.36,Rainy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC00426,2025-02-23,23:20,23,Late Night,Z03,Harassment,Low,3.0,1.82,13.52,Foggy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00927,2025-08-11,02:46,2,Early Morning,Z02,Traffic,Low,1.0,7.87,27.01,Clear,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,4.71,1
+INC00859,2025-01-29,21:46,21,Evening,Z02,Theft,Low,5.0,7.11,20.97,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00436,2025-07-15,02:35,2,Early Morning,Z05,Disturbance,Low,1.0,1.6,13.49,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00613,2025-03-14,00:00,0,Late Night,Z05,Theft,Low,5.0,11.53,33.48,Foggy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00253,2025-06-07,22:47,22,Late Night,Z01,Disturbance,Low,0.0,10.88,35.23,Clear,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC00774,2025-07-01,23:42,23,Late Night,Z05,Traffic,Low,1.0,0.76,27.24,Foggy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00924,2025-08-22,00:01,0,Late Night,Z03,Traffic,Low,2.0,4.01,14.65,Clear,Police Patrol,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00403,2025-02-27,00:02,0,Late Night,Z01,Disturbance,Low,5.0,8.62,11.92,Rainy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00056,2025-08-13,21:19,21,Evening,Z02,Burglary,Low,2.0,7.3,24.9,Rainy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC01088,2025-10-29,21:23,21,Evening,Z02,Burglary,Low,1.0,6.56,17.29,Clear,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC01356,2025-02-06,21:18,21,Evening,Z02,Traffic,Low,4.0,10.37,26.8,Clear,Phone,Pending,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC01339,2025-03-01,23:12,23,Late Night,Z03,Disturbance,Low,4.0,6.89,15.44,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC01202,2025-11-23,22:19,22,Late Night,Z04,Burglary,Low,2.0,3.7,2.1,Clear,Police Patrol,Under Investigation,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01141,2025-10-30,21:59,21,Evening,Z04,Disturbance,Low,5.0,1.36,18.21,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00735,2025-07-06,00:56,0,Late Night,Z03,Theft,Low,1.0,9.55,31.39,Rainy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00067,2025-11-07,21:07,21,Evening,Z05,Harassment,Low,3.0,1.69,18.77,Clear,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00773,2025-07-14,20:18,20,Evening,Z04,Theft,Low,3.0,6.63,18.01,Rainy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00071,2025-01-19,22:08,22,Late Night,Z01,Traffic,Low,4.0,9.29,20.17,Rainy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00796,2025-04-10,21:46,21,Evening,Z05,Harassment,Low,3.0,5.18,24.0,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00789,2025-02-02,03:03,3,Early Morning,Z04,Theft,Low,1.0,3.4,16.8,Foggy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,6,3.43,0
+INC00133,2025-02-14,21:02,21,Evening,Z04,Traffic,Low,5.0,3.34,13.93,Foggy,Police Patrol,Under Investigation,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01245,2025-12-25,00:07,0,Late Night,Z01,Theft,Low,1.0,10.37,34.98,Rainy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC01053,2025-04-24,20:11,20,Evening,Z03,Burglary,Low,5.0,2.05,9.15,Rainy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,7,9.8,1
+INC01122,2025-07-31,20:37,20,Evening,Z02,Traffic,Low,4.0,6.71,23.84,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC01241,2025-05-26,19:41,19,Evening,Z01,Harassment,Low,4.0,1.3,11.02,Rainy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC00008,2025-05-14,22:54,22,Late Night,Z02,Theft,Low,0.0,2.58,19.81,Foggy,Police Patrol,Under Investigation,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC00032,2025-12-04,22:42,22,Late Night,Z02,Burglary,Low,2.0,4.7,17.83,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC01043,2025-04-27,22:05,22,Late Night,Z03,Harassment,Low,3.0,3.24,19.76,Foggy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00802,2025-08-24,03:36,3,Early Morning,Z03,Burglary,Low,3.0,0.75,4.06,Rainy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,4,4.03,0
+INC01381,2025-08-14,01:59,1,Late Night,Z03,Burglary,Low,0.0,0.67,17.41,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00179,2025-12-21,19:13,19,Evening,Z05,Theft,Low,5.0,4.91,17.33,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01056,2025-06-27,21:18,21,Evening,Z05,Traffic,Low,0.0,4.74,21.16,Rainy,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00070,2025-03-01,21:48,21,Evening,Z03,Theft,Low,2.0,1.68,6.75,Clear,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,7,9.8,1
+INC00765,2025-02-13,20:52,20,Evening,Z01,Theft,Low,2.0,3.45,19.88,Foggy,Police Patrol,Pending,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00963,2025-05-12,05:49,5,Early Morning,Z05,Theft,Low,3.0,3.9,25.88,Clear,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00847,2025-08-17,23:43,23,Late Night,Z03,Theft,Low,4.0,0.91,5.58,Foggy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,6,6.67,1
+INC01500,2025-03-07,04:53,4,Early Morning,Z04,Theft,Low,3.0,3.52,8.25,Foggy,Mobile App,Under Investigation,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,6,3.43,0
+INC01038,2025-11-11,19:06,19,Evening,Z02,Traffic,Low,4.0,10.29,22.25,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00957,2025-10-20,02:21,2,Early Morning,Z03,Theft,Low,5.0,6.47,13.08,Clear,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,4,4.03,0
+INC00031,2025-03-19,19:54,19,Evening,Z02,Disturbance,Low,1.0,10.25,30.93,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,6.42,1
+INC00930,2025-12-02,03:12,3,Early Morning,Z04,Harassment,Low,4.0,2.95,6.91,Rainy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,6,3.43,0
+INC01232,2025-03-05,21:01,21,Evening,Z02,Burglary,Low,0.0,11.67,43.16,Clear,Mobile App,Resolved,"(39.259, 48.574]",43.278212025316456,Residential Zone,Residential,9000,76,6,6.42,1
+INC00665,2025-08-05,19:59,19,Evening,Z03,Burglary,Low,4.0,8.84,23.58,Clear,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00164,2025-07-30,18:29,18,Evening,Z01,Traffic,Low,0.0,5.45,12.84,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00912,2025-10-23,20:01,20,Evening,Z05,Burglary,Low,3.0,2.28,16.63,Rainy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00550,2025-07-29,01:13,1,Late Night,Z05,Theft,Low,2.0,3.07,23.58,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00720,2025-07-20,22:51,22,Late Night,Z02,Theft,Low,5.0,9.16,4.17,Rainy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,7.0,1
+INC01147,2025-06-18,23:39,23,Late Night,Z04,Harassment,Low,2.0,9.84,31.39,Rainy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00530,2025-05-06,04:56,4,Early Morning,Z03,Burglary,Low,3.0,6.87,33.94,Rainy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,4,4.03,0
+INC00240,2025-10-12,20:54,20,Evening,Z03,Theft,Low,5.0,3.58,15.02,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC00503,2025-12-11,23:42,23,Late Night,Z02,Disturbance,Low,4.0,4.27,11.74,Clear,Police Patrol,Pending,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC00255,2025-05-30,21:01,21,Evening,Z05,Disturbance,Low,2.0,4.02,22.66,Foggy,Phone,Pending,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00041,2025-07-16,18:35,18,Evening,Z03,Theft,Low,1.0,7.31,24.48,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00200,2025-08-12,18:19,18,Evening,Z03,Disturbance,Low,0.0,3.21,14.69,Foggy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC00433,2025-06-19,18:53,18,Evening,Z01,Disturbance,Low,4.0,4.32,6.56,Clear,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC00940,2025-11-28,22:48,22,Late Night,Z01,Harassment,Low,3.0,1.81,4.67,Rainy,Mobile App,Under Investigation,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,6.18,1
+INC00466,2025-07-27,00:04,0,Late Night,Z01,Burglary,Low,0.0,2.6,18.1,Foggy,Phone,Pending,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00373,2025-04-11,18:03,18,Evening,Z03,Traffic,Low,1.0,4.85,21.52,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00354,2025-06-13,21:05,21,Evening,Z03,Theft,Low,4.0,7.44,29.34,Foggy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC01298,2025-05-19,19:59,19,Evening,Z04,Theft,Low,5.0,3.59,11.3,Clear,Police Patrol,Under Investigation,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00283,2025-09-12,01:19,1,Late Night,Z02,Theft,Low,4.0,7.04,17.67,Rainy,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC01428,2025-03-09,22:39,22,Late Night,Z03,Theft,Low,5.0,7.47,24.23,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC01389,2025-01-19,21:46,21,Evening,Z04,Traffic,Low,1.0,2.89,14.1,Foggy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01411,2025-08-31,22:23,22,Late Night,Z03,Disturbance,Low,4.0,4.88,19.28,Foggy,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00091,2025-07-29,23:35,23,Late Night,Z05,Theft,Low,3.0,11.81,25.68,Rainy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00727,2025-01-10,23:50,23,Late Night,Z01,Traffic,Low,4.0,4.3,8.73,Foggy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,6.18,1
+INC00308,2025-06-22,20:07,20,Evening,Z04,Disturbance,Low,3.0,4.26,24.97,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01162,2025-05-17,23:38,23,Late Night,Z03,Traffic,Low,5.0,3.15,13.92,Foggy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00533,2025-10-16,22:14,22,Late Night,Z05,Harassment,Low,3.0,2.86,7.52,Clear,Police Patrol,Under Investigation,"(1.953, 11.315]",7.502123287671233,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01024,2025-10-23,22:01,22,Late Night,Z02,Theft,Low,4.0,10.36,21.58,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC00109,2025-10-01,21:24,21,Evening,Z05,Disturbance,Low,4.0,6.99,18.57,Rainy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00978,2025-08-19,05:51,5,Early Morning,Z05,Disturbance,Low,4.0,5.87,19.31,Clear,Phone,Pending,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00320,2025-01-14,22:01,22,Late Night,Z01,Theft,Low,4.0,4.66,12.07,Rainy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC01163,2025-09-23,20:35,20,Evening,Z03,Traffic,Low,4.0,2.12,11.02,Rainy,Police Patrol,Pending,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,7,9.8,1
+INC01220,2025-09-30,23:49,23,Late Night,Z01,Disturbance,Low,0.0,1.8,11.72,Foggy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00204,2025-03-23,22:18,22,Late Night,Z05,Disturbance,Low,2.0,10.27,32.94,Foggy,Phone,Pending,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00481,2025-03-30,18:36,18,Evening,Z05,Traffic,Low,0.0,7.12,29.4,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01091,2025-12-10,18:15,18,Evening,Z04,Traffic,Low,2.0,1.8,28.7,Clear,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01008,2025-03-03,23:52,23,Late Night,Z04,Disturbance,Low,5.0,5.02,19.99,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01294,2025-07-18,23:40,23,Late Night,Z03,Disturbance,Low,2.0,11.89,30.0,Clear,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00569,2025-11-30,22:04,22,Late Night,Z03,Traffic,Low,0.0,3.24,23.58,Rainy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC01003,2025-01-27,23:50,23,Late Night,Z05,Disturbance,Low,0.0,2.35,20.62,Clear,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00596,2025-09-08,18:35,18,Evening,Z01,Theft,Low,1.0,5.87,24.06,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00881,2025-11-01,22:12,22,Late Night,Z01,Traffic,Low,4.0,10.92,25.6,Clear,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC01090,2025-11-26,21:48,21,Evening,Z02,Disturbance,Low,5.0,7.45,14.85,Foggy,Mobile App,Pending,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC01436,2025-03-13,20:38,20,Evening,Z04,Disturbance,Low,1.0,7.63,29.38,Clear,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01393,2025-05-30,20:37,20,Evening,Z03,Burglary,Low,3.0,4.65,19.24,Rainy,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC01274,2025-04-18,23:07,23,Late Night,Z05,Burglary,Low,3.0,6.99,21.45,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01155,2025-03-30,19:23,19,Evening,Z01,Disturbance,Low,4.0,5.31,20.28,Clear,Mobile App,Pending,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00459,2025-02-11,02:17,2,Early Morning,Z05,Theft,Low,4.0,6.96,16.84,Rainy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,7.12,2
+INC01262,2025-02-20,23:23,23,Late Night,Z03,Disturbance,Low,2.0,9.3,29.26,Clear,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC01015,2025-05-19,22:58,22,Late Night,Z02,Disturbance,Low,4.0,10.2,34.09,Foggy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,7.0,1
+INC00277,2025-05-17,20:29,20,Evening,Z04,Burglary,Low,4.0,4.29,7.52,Rainy,Police Patrol,Resolved,"(1.953, 11.315]",7.502123287671233,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00223,2025-06-28,22:25,22,Late Night,Z03,Disturbance,Low,5.0,5.47,9.41,Rainy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Market Zone,Market,14500,70,6,6.67,1
+INC01281,2025-08-25,23:50,23,Late Night,Z04,Disturbance,Low,1.0,1.18,21.84,Foggy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00115,2025-07-17,21:24,21,Evening,Z02,Theft,Low,3.0,9.03,28.89,Rainy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00061,2025-04-13,20:24,20,Evening,Z02,Traffic,Low,4.0,10.49,24.74,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC01253,2025-02-27,19:36,19,Evening,Z02,Burglary,Low,1.0,4.59,26.5,Rainy,Police Patrol,Pending,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00538,2025-10-12,21:52,21,Evening,Z01,Traffic,Low,2.0,1.02,3.77,Foggy,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC01059,2025-09-28,21:55,21,Evening,Z01,Burglary,Low,0.0,6.72,28.61,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00188,2025-01-07,21:44,21,Evening,Z03,Theft,Low,1.0,3.61,16.49,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC00819,2025-08-19,23:15,23,Late Night,Z05,Disturbance,Low,3.0,10.08,30.84,Clear,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00625,2025-03-28,18:09,18,Evening,Z02,Burglary,Low,5.0,3.03,14.69,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC00536,2025-08-20,00:33,0,Late Night,Z01,Burglary,Low,5.0,5.07,10.21,Rainy,Police Patrol,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,6.18,1
+INC00215,2025-06-03,20:33,20,Evening,Z03,Disturbance,Low,1.0,8.2,29.91,Clear,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC01276,2025-06-13,01:56,1,Late Night,Z02,Disturbance,Medium,2.0,7.02,29.37,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC00967,2025-09-29,23:56,23,Late Night,Z01,Burglary,Medium,5.0,0.74,2.68,Clear,Phone,Under Investigation,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,6.18,1
+INC00249,2025-07-22,03:38,3,Early Morning,Z01,Harassment,Medium,3.0,4.34,22.29,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,9.2,1
+INC00251,2025-02-25,23:55,23,Late Night,Z05,Theft,Medium,5.0,6.7,30.77,Clear,Police Patrol,Pending,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01196,2025-12-05,22:19,22,Late Night,Z05,Disturbance,Medium,1.0,7.26,33.88,Clear,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00604,2025-01-19,01:55,1,Late Night,Z01,Harassment,Medium,0.0,10.29,37.2,Foggy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC00968,2025-06-21,00:34,0,Late Night,Z01,Burglary,Medium,2.0,6.52,23.58,Rainy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC00948,2025-05-24,00:39,0,Late Night,Z02,Traffic,Medium,2.0,10.12,27.32,Clear,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC00088,2025-10-16,23:35,23,Late Night,Z05,Harassment,Medium,5.0,6.54,28.97,Foggy,Police Patrol,Pending,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01328,2025-11-17,22:00,22,Late Night,Z03,Theft,Medium,0.0,10.8,38.34,Foggy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC01272,2025-05-11,21:55,21,Evening,Z04,Disturbance,Medium,4.0,6.97,28.88,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00605,2025-05-29,21:24,21,Evening,Z03,Theft,Medium,0.0,2.6,18.73,Rainy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC01062,2025-05-29,23:17,23,Late Night,Z03,Theft,Medium,3.0,4.54,33.43,Clear,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00821,2025-09-08,05:47,5,Early Morning,Z05,Harassment,Medium,4.0,2.22,12.76,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00335,2025-11-11,20:43,20,Evening,Z04,Theft,Medium,0.0,10.46,30.38,Rainy,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00423,2025-08-13,01:12,1,Late Night,Z02,Disturbance,Medium,5.0,2.76,11.16,Foggy,Mobile App,Resolved,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,7.0,1
+INC00805,2025-12-04,19:09,19,Evening,Z01,Traffic,Medium,2.0,1.33,15.94,Clear,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC01368,2025-12-20,18:57,18,Evening,Z01,Harassment,Medium,1.0,5.23,15.6,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00455,2025-03-20,23:01,23,Late Night,Z05,Burglary,Medium,1.0,11.65,37.8,Foggy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01137,2025-09-09,21:38,21,Evening,Z04,Theft,Medium,0.0,7.22,32.85,Foggy,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01498,2025-03-22,22:30,22,Late Night,Z03,Disturbance,Medium,0.0,6.11,32.3,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00254,2025-09-17,20:22,20,Evening,Z02,Theft,Medium,5.0,9.2,28.97,Rainy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00295,2025-04-21,00:39,0,Late Night,Z03,Burglary,Medium,1.0,7.81,32.83,Foggy,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00643,2025-07-01,20:31,20,Evening,Z04,Traffic,Medium,0.0,8.52,39.55,Rainy,Mobile App,Resolved,"(39.259, 48.574]",43.278212025316456,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00449,2025-04-12,02:02,2,Early Morning,Z03,Disturbance,Medium,2.0,3.83,20.09,Foggy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,4,4.03,0
+INC00936,2025-07-16,21:57,21,Evening,Z04,Traffic,Medium,4.0,7.43,23.74,Rainy,Police Patrol,Pending,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00284,2025-08-31,01:53,1,Late Night,Z03,Harassment,Medium,0.0,7.7,30.21,Rainy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00290,2025-12-12,00:36,0,Late Night,Z02,Traffic,Medium,5.0,1.54,8.34,Rainy,Phone,Under Investigation,"(1.953, 11.315]",7.502123287671233,Residential Zone,Residential,9000,76,6,7.0,1
+INC01465,2025-01-02,03:52,3,Early Morning,Z02,Burglary,Medium,3.0,4.1,25.06,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,4.71,1
+INC01198,2025-10-01,21:40,21,Evening,Z02,Theft,Medium,3.0,2.62,23.58,Foggy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00203,2025-05-01,19:58,19,Evening,Z04,Burglary,Medium,4.0,2.52,23.06,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00484,2025-12-20,20:57,20,Evening,Z01,Disturbance,Medium,1.0,10.56,39.91,Clear,Phone,Pending,"(39.259, 48.574]",43.278212025316456,Central Zone,Commercial,12500,82,3,2.22,0
+INC00170,2025-07-03,20:26,20,Evening,Z03,Burglary,Medium,3.0,10.57,37.05,Foggy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,7,9.8,1
+INC00092,2025-11-09,23:58,23,Late Night,Z05,Burglary,Medium,0.0,11.46,42.69,Foggy,Phone,Under Investigation,"(39.259, 48.574]",43.278212025316456,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00578,2025-01-13,01:51,1,Late Night,Z03,Burglary,Medium,0.0,1.25,21.4,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC00232,2025-10-05,21:26,21,Evening,Z04,Theft,Medium,5.0,4.38,23.58,Foggy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00862,2025-07-17,23:42,23,Late Night,Z04,Harassment,Medium,2.0,2.51,18.15,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00402,2025-05-05,22:11,22,Late Night,Z03,Burglary,Medium,2.0,1.28,23.58,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC00676,2025-11-15,23:29,23,Late Night,Z04,Disturbance,Medium,1.0,9.51,34.76,Rainy,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01016,2025-09-23,18:38,18,Evening,Z05,Theft,Medium,3.0,10.51,23.58,Rainy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00132,2025-03-21,22:09,22,Late Night,Z02,Harassment,Medium,4.0,8.81,25.42,Foggy,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC01017,2025-06-22,05:41,5,Early Morning,Z03,Harassment,Medium,5.0,6.12,23.58,Clear,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,4,4.03,0
+INC00908,2025-10-27,21:35,21,Evening,Z04,Disturbance,Medium,4.0,11.33,31.37,Rainy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01338,2025-08-17,20:55,20,Evening,Z05,Harassment,Medium,5.0,4.05,27.9,Rainy,Mobile App,Pending,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00047,2025-02-12,00:59,0,Late Night,Z05,Disturbance,Medium,0.0,6.46,27.49,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00899,2025-07-16,21:25,21,Evening,Z05,Disturbance,Medium,5.0,2.63,23.75,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01351,2025-09-07,19:13,19,Evening,Z02,Traffic,Medium,2.0,2.41,12.95,Clear,Police Patrol,Pending,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC00464,2025-03-03,18:35,18,Evening,Z01,Traffic,Medium,2.0,5.3,21.56,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00572,2025-01-22,18:55,18,Evening,Z05,Disturbance,Medium,5.0,6.39,23.58,Rainy,Mobile App,Under Investigation,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC01118,2025-09-23,01:45,1,Late Night,Z04,Burglary,Medium,1.0,7.09,26.65,Foggy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00659,2025-09-08,20:15,20,Evening,Z02,Burglary,Medium,0.0,4.58,14.23,Rainy,Phone,Pending,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC00030,2025-12-26,18:51,18,Evening,Z02,Harassment,Medium,5.0,3.53,22.41,Rainy,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC01440,2025-04-05,19:52,19,Evening,Z01,Theft,Medium,0.0,5.53,25.49,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00311,2025-05-16,01:01,1,Late Night,Z03,Theft,Medium,3.0,2.03,16.55,Rainy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,6,6.67,1
+INC00011,2025-07-14,23:17,23,Late Night,Z05,Theft,Medium,2.0,7.12,26.66,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,5,9.89,2
+INC01476,2025-01-09,21:37,21,Evening,Z04,Disturbance,Medium,2.0,1.32,16.06,Foggy,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01395,2025-06-28,20:20,20,Evening,Z01,Traffic,Medium,5.0,8.5,28.24,Rainy,Police Patrol,Pending,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC01414,2025-03-07,21:09,21,Evening,Z01,Traffic,Medium,5.0,10.52,24.55,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00757,2025-08-01,19:47,19,Evening,Z04,Burglary,Medium,1.0,6.7,23.58,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00901,2025-03-18,21:57,21,Evening,Z01,Harassment,Medium,4.0,2.21,19.45,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00582,2025-11-14,19:09,19,Evening,Z04,Harassment,Medium,1.0,8.18,29.06,Clear,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00325,2025-11-13,18:48,18,Evening,Z01,Harassment,Medium,5.0,10.86,20.12,Rainy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00655,2025-12-26,01:30,1,Late Night,Z04,Harassment,Medium,0.0,7.01,32.64,Foggy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00661,2025-06-26,23:10,23,Late Night,Z01,Traffic,Medium,3.0,7.45,26.92,Foggy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,4,6.18,1
+INC00966,2025-02-24,18:26,18,Evening,Z01,Traffic,Medium,4.0,5.49,23.73,Clear,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00715,2025-07-27,20:22,20,Evening,Z05,Traffic,Medium,5.0,6.79,30.13,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00857,2025-02-14,23:58,23,Late Night,Z03,Harassment,Medium,1.0,9.14,21.25,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC00836,2025-10-14,03:16,3,Early Morning,Z05,Theft,Medium,0.0,5.64,38.8,Clear,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00746,2025-09-13,18:44,18,Evening,Z01,Harassment,Medium,5.0,11.63,32.6,Clear,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,3,2.22,0
+INC00076,2025-06-13,19:32,19,Evening,Z04,Disturbance,Medium,0.0,1.83,23.58,Foggy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC01308,2025-04-04,23:09,23,Late Night,Z02,Theft,Medium,3.0,11.63,38.24,Foggy,Phone,Pending,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,7.0,1
+INC00338,2025-04-18,18:43,18,Evening,Z01,Theft,Medium,0.0,0.8,8.08,Clear,Phone,Resolved,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,3,2.22,0
+INC00227,2025-06-14,22:39,22,Late Night,Z04,Traffic,Medium,0.0,0.83,24.37,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00848,2025-12-18,23:23,23,Late Night,Z01,Theft,Medium,5.0,9.28,34.78,Clear,Police Patrol,Pending,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,4,6.18,1
+INC00192,2025-04-25,04:20,4,Early Morning,Z01,Theft,Medium,3.0,3.06,8.94,Rainy,Phone,Pending,"(1.953, 11.315]",7.502123287671233,Central Zone,Commercial,12500,82,4,9.2,1
+INC00882,2025-10-05,22:34,22,Late Night,Z02,Burglary,Medium,5.0,5.93,14.65,Foggy,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC00828,2025-10-23,20:58,20,Evening,Z02,Theft,Medium,4.0,5.67,24.38,Clear,Phone,Under Investigation,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,6.42,1
+INC00607,2025-12-28,20:35,20,Evening,Z01,Theft,Medium,3.0,8.11,28.75,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Central Zone,Commercial,12500,82,3,2.22,0
+INC00601,2025-08-26,18:06,18,Evening,Z03,Theft,Medium,2.0,7.1,29.18,Rainy,Police Patrol,Under Investigation,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC01372,2025-09-17,22:45,22,Late Night,Z03,Harassment,Medium,4.0,4.7,23.58,Foggy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,6,6.67,1
+INC01052,2025-08-18,18:01,18,Evening,Z03,Harassment,Medium,0.0,0.53,15.01,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Market Zone,Market,14500,70,7,9.8,1
+INC01144,2025-04-15,22:11,22,Late Night,Z02,Harassment,Medium,2.0,7.47,36.97,Clear,Mobile App,Under Investigation,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,7.0,1
+INC00639,2025-02-11,22:47,22,Late Night,Z04,Harassment,Medium,4.0,9.01,29.71,Clear,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC01320,2025-05-10,02:46,2,Early Morning,Z01,Theft,Medium,3.0,1.96,12.5,Rainy,Police Patrol,Under Investigation,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,9.2,1
+INC01279,2025-05-23,21:15,21,Evening,Z05,Burglary,Medium,2.0,10.53,36.85,Rainy,Mobile App,Resolved,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00264,2025-05-16,23:11,23,Late Night,Z01,Burglary,Medium,2.0,1.26,14.6,Foggy,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,6.18,1
+INC00769,2025-11-14,22:25,22,Late Night,Z05,Traffic,Medium,1.0,11.58,37.63,Foggy,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Outer Zone,Suburban,3200,58,5,9.89,2
+INC00306,2025-10-17,02:57,2,Early Morning,Z01,Burglary,Medium,4.0,6.07,16.42,Clear,Phone,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,4,9.2,1
+INC01282,2025-01-11,00:30,0,Late Night,Z04,Theft,Medium,3.0,11.31,33.19,Foggy,Phone,Resolved,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,2,3.57,0
+INC00853,2025-03-21,21:05,21,Evening,Z01,Traffic,Medium,1.0,1.78,13.65,Clear,Mobile App,Resolved,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00834,2025-10-05,19:43,19,Evening,Z04,Disturbance,Medium,2.0,6.26,25.32,Rainy,Mobile App,Resolved,"(20.63, 29.944]",24.968131313131316,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00081,2025-04-13,19:07,19,Evening,Z02,Traffic,Medium,2.0,2.05,18.99,Clear,Police Patrol,Resolved,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,6.42,1
+INC00520,2025-06-03,05:49,5,Early Morning,Z05,Theft,Medium,4.0,1.7,19.92,Foggy,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Outer Zone,Suburban,3200,58,7,7.12,2
+INC00028,2025-02-04,23:05,23,Late Night,Z03,Harassment,Medium,1.0,11.11,33.52,Rainy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Market Zone,Market,14500,70,6,6.67,1
+INC00079,2025-07-08,19:38,19,Evening,Z05,Disturbance,Medium,4.0,7.61,27.36,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00760,2025-12-28,00:45,0,Late Night,Z02,Theft,Medium,5.0,4.19,18.05,Rainy,Mobile App,Under Investigation,"(11.315, 20.63]",16.406275510204082,Residential Zone,Residential,9000,76,6,7.0,1
+INC00103,2025-02-25,21:51,21,Evening,Z05,Traffic,Medium,4.0,7.06,21.95,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Outer Zone,Suburban,3200,58,7,5.21,2
+INC00982,2025-10-26,02:15,2,Early Morning,Z02,Traffic,Medium,0.0,5.46,24.1,Foggy,Phone,Pending,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,4.71,1
+INC01402,2025-05-05,19:38,19,Evening,Z01,Burglary,Medium,1.0,8.09,35.79,Rainy,Police Patrol,Resolved,"(29.944, 39.259]",33.69692041522492,Central Zone,Commercial,12500,82,3,2.22,0
+INC00173,2025-08-25,19:58,19,Evening,Z02,Disturbance,Medium,1.0,9.15,35.31,Clear,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Residential Zone,Residential,9000,76,6,6.42,1
+INC01437,2025-09-12,19:32,19,Evening,Z03,Burglary,Medium,0.0,4.32,22.02,Rainy,Phone,Resolved,"(20.63, 29.944]",24.968131313131316,Market Zone,Market,14500,70,7,9.8,1
+INC00876,2025-02-10,18:12,18,Evening,Z01,Traffic,Medium,2.0,2.06,19.76,Clear,Phone,Under Investigation,"(11.315, 20.63]",16.406275510204082,Central Zone,Commercial,12500,82,3,2.22,0
+INC00883,2025-05-11,01:02,1,Late Night,Z02,Disturbance,Medium,5.0,6.3,25.72,Rainy,Police Patrol,Resolved,"(20.63, 29.944]",24.968131313131316,Residential Zone,Residential,9000,76,6,7.0,1
+INC01083,2025-07-13,21:17,21,Evening,Z04,Traffic,Medium,0.0,8.91,32.69,Rainy,Phone,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0
+INC00118,2025-05-20,03:05,3,Early Morning,Z02,Burglary,Medium,2.0,10.71,45.19,Clear,Phone,Under Investigation,"(39.259, 48.574]",43.278212025316456,Residential Zone,Residential,9000,76,6,4.71,1
+INC01344,2025-07-07,19:17,19,Evening,Z04,Traffic,Medium,0.0,7.71,34.69,Clear,Police Patrol,Under Investigation,"(29.944, 39.259]",33.69692041522492,Industrial Zone,Industrial,5500,65,3,2.49,0

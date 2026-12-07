@@ -1,0 +1,16 @@
+zone_id,shift,available_patrol_units,average_patrol_distance_km
+Z01,Evening,3,2.22
+Z01,Late Night,4,6.18
+Z01,Early Morning,4,9.2
+Z02,Evening,6,6.42
+Z02,Late Night,6,7.0
+Z02,Early Morning,6,4.71
+Z03,Evening,7,9.8
+Z03,Late Night,6,6.67
+Z03,Early Morning,4,4.03
+Z04,Evening,3,2.49
+Z04,Late Night,2,3.57
+Z04,Early Morning,6,3.43
+Z05,Evening,7,5.21
+Z05,Late Night,5,9.89
+Z05,Early Morning,7,7.12

@@ -1,0 +1,282 @@
+[
+    {
+        "intersection_id": "INT001",
+        "zone_id": "Z01",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 83,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT002",
+        "zone_id": "Z02",
+        "road_type": "Highway",
+        "street_lighting_pct": 81,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT003",
+        "zone_id": "Z03",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 54,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT004",
+        "zone_id": "Z04",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 56,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT005",
+        "zone_id": "Z05",
+        "road_type": "Highway",
+        "street_lighting_pct": 66,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT006",
+        "zone_id": "Z01",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 63,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT007",
+        "zone_id": "Z02",
+        "road_type": "Main Road",
+        "street_lighting_pct": 96,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT008",
+        "zone_id": "Z03",
+        "road_type": "Highway",
+        "street_lighting_pct": 68,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT009",
+        "zone_id": "Z04",
+        "road_type": "Market Road",
+        "street_lighting_pct": 99,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT010",
+        "zone_id": "Z05",
+        "road_type": "Main Road",
+        "street_lighting_pct": 80,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT011",
+        "zone_id": "Z01",
+        "road_type": "Main Road",
+        "street_lighting_pct": 98,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT012",
+        "zone_id": "Z02",
+        "road_type": "Market Road",
+        "street_lighting_pct": 88,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT013",
+        "zone_id": "Z03",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 87,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT014",
+        "zone_id": "Z04",
+        "road_type": "Market Road",
+        "street_lighting_pct": 65,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT015",
+        "zone_id": "Z05",
+        "road_type": "Market Road",
+        "street_lighting_pct": 96,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT016",
+        "zone_id": "Z01",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 71,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT017",
+        "zone_id": "Z02",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 86,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT018",
+        "zone_id": "Z03",
+        "road_type": "Highway",
+        "street_lighting_pct": 75,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT019",
+        "zone_id": "Z04",
+        "road_type": "Highway",
+        "street_lighting_pct": 99,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT020",
+        "zone_id": "Z05",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 62,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT021",
+        "zone_id": "Z01",
+        "road_type": "Main Road",
+        "street_lighting_pct": 57,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT022",
+        "zone_id": "Z02",
+        "road_type": "Market Road",
+        "street_lighting_pct": 55,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT023",
+        "zone_id": "Z03",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 61,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT024",
+        "zone_id": "Z04",
+        "road_type": "Highway",
+        "street_lighting_pct": 68,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT025",
+        "zone_id": "Z05",
+        "road_type": "Main Road",
+        "street_lighting_pct": 61,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT026",
+        "zone_id": "Z01",
+        "road_type": "Highway",
+        "street_lighting_pct": 97,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT027",
+        "zone_id": "Z02",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 81,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT028",
+        "zone_id": "Z03",
+        "road_type": "Market Road",
+        "street_lighting_pct": 78,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT029",
+        "zone_id": "Z04",
+        "road_type": "Main Road",
+        "street_lighting_pct": 99,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT030",
+        "zone_id": "Z05",
+        "road_type": "Main Road",
+        "street_lighting_pct": 70,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT031",
+        "zone_id": "Z01",
+        "road_type": "Main Road",
+        "street_lighting_pct": 84,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT032",
+        "zone_id": "Z02",
+        "road_type": "Highway",
+        "street_lighting_pct": 62,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT033",
+        "zone_id": "Z03",
+        "road_type": "Market Road",
+        "street_lighting_pct": 97,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT034",
+        "zone_id": "Z04",
+        "road_type": "Main Road",
+        "street_lighting_pct": 87,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT035",
+        "zone_id": "Z05",
+        "road_type": "Highway",
+        "street_lighting_pct": 75,
+        "crossing_quality": "Poor"
+    },
+    {
+        "intersection_id": "INT036",
+        "zone_id": "Z01",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 56,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT037",
+        "zone_id": "Z02",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 83,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT038",
+        "zone_id": "Z03",
+        "road_type": "Market Road",
+        "street_lighting_pct": 92,
+        "crossing_quality": "Good"
+    },
+    {
+        "intersection_id": "INT039",
+        "zone_id": "Z04",
+        "road_type": "Residential Road",
+        "street_lighting_pct": 80,
+        "crossing_quality": "Fair"
+    },
+    {
+        "intersection_id": "INT040",
+        "zone_id": "Z05",
+        "road_type": "Market Road",
+        "street_lighting_pct": 71,
+        "crossing_quality": "Good"
+    }
+]

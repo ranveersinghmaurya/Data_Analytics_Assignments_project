@@ -1,0 +1,41 @@
+intersection_id,camera_type,installation_date,itms_planned
+INT001,Both,2025-08,True
+INT002,Speed Camera,2025-02,True
+INT003,Red-Light Camera,2025-08,True
+INT004,Red-Light Camera,2025-09,True
+INT005,Both,2025-08,True
+INT006,Speed Camera,2025-08,True
+INT007,Speed Camera,2025-03,True
+INT008,Both,2025-07,True
+INT009,Speed Camera,2025-07,True
+INT010,Speed Camera,2025-09,True
+INT011,Both,2025-01,True
+INT012,Speed Camera,2025-05,True
+INT013,Both,2025-02,True
+INT014,Speed Camera,2025-03,True
+INT015,Speed Camera,2025-08,True
+INT016,Speed Camera,2025-02,True
+INT017,Speed Camera,2025-08,True
+INT018,Red-Light Camera,2025-07,True
+INT019,Speed Camera,2025-04,True
+INT020,Both,2025-08,True
+INT021,None,,False
+INT022,None,,False
+INT023,None,,False
+INT024,None,,False
+INT025,None,,False
+INT026,None,,False
+INT027,None,,False
+INT028,None,,False
+INT029,None,,False
+INT030,None,,False
+INT031,None,,False
+INT032,None,,False
+INT033,None,,False
+INT034,None,,False
+INT035,None,,False
+INT036,None,,False
+INT037,None,,False
+INT038,None,,False
+INT039,None,,False
+INT040,None,,False
